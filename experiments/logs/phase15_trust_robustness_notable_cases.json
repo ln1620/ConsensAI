@@ -1,0 +1,340 @@
+{
+  "decayed_h10": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0015",
+        "sequence_position": 10,
+        "b4_margin": null,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": null,
+        "candidate_winning_cluster": [
+          "agent_c"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0272",
+        "sequence_position": 141,
+        "b4_margin": 0.11888111888111885,
+        "b4_correct": true,
+        "candidate_correct": true,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0288",
+        "sequence_position": 150,
+        "b4_margin": 0.11184210526315796,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0331",
+        "sequence_position": 176,
+        "b4_margin": 0.1179775280898876,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_c"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0354",
+        "sequence_position": 190,
+        "b4_margin": 0.11458333333333326,
+        "b4_correct": true,
+        "candidate_correct": true,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0363",
+        "sequence_position": 195,
+        "b4_margin": 0.1116751269035533,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      }
+    ],
+    "n_qwen_correct_overridden": 19,
+    "n_qwen_wrong_rescued": 5
+  },
+  "decayed_h25": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0015",
+        "sequence_position": 10,
+        "b4_margin": null,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": null,
+        "candidate_winning_cluster": [
+          "agent_c"
+        ]
+      }
+    ],
+    "n_qwen_correct_overridden": 15,
+    "n_qwen_wrong_rescued": 5
+  },
+  "decayed_h50": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0015",
+        "sequence_position": 10,
+        "b4_margin": null,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": null,
+        "candidate_winning_cluster": [
+          "agent_c"
+        ]
+      }
+    ],
+    "n_qwen_correct_overridden": 15,
+    "n_qwen_wrong_rescued": 5
+  },
+  "decayed_h100": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0015",
+        "sequence_position": 10,
+        "b4_margin": null,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": null,
+        "candidate_winning_cluster": [
+          "agent_c"
+        ]
+      }
+    ],
+    "n_qwen_correct_overridden": 15,
+    "n_qwen_wrong_rescued": 5
+  },
+  "windowed_h10": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0145",
+        "sequence_position": 82,
+        "b4_margin": 0.11904761904761907,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0190",
+        "sequence_position": 104,
+        "b4_margin": 0.14150943396226423,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0195",
+        "sequence_position": 106,
+        "b4_margin": 0.12962962962962954,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0232",
+        "sequence_position": 123,
+        "b4_margin": 0.136,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0244",
+        "sequence_position": 129,
+        "b4_margin": 0.1297709923664122,
+        "b4_correct": true,
+        "candidate_correct": true,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0288",
+        "sequence_position": 150,
+        "b4_margin": 0.11184210526315796,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0331",
+        "sequence_position": 176,
+        "b4_margin": 0.1179775280898876,
+        "b4_correct": true,
+        "candidate_correct": true,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0354",
+        "sequence_position": 190,
+        "b4_margin": 0.11458333333333326,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0363",
+        "sequence_position": 195,
+        "b4_margin": 0.1116751269035533,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": [
+          "agent_a"
+        ]
+      },
+      {
+        "example_id": "ramdocs_0481",
+        "sequence_position": 242,
+        "b4_margin": 0.11475409836065575,
+        "b4_correct": false,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      }
+    ],
+    "n_qwen_correct_overridden": 22,
+    "n_qwen_wrong_rescued": 5
+  },
+  "windowed_h25": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0232",
+        "sequence_position": 123,
+        "b4_margin": 0.136,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0244",
+        "sequence_position": 129,
+        "b4_margin": 0.1297709923664122,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0272",
+        "sequence_position": 141,
+        "b4_margin": 0.11888111888111885,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0288",
+        "sequence_position": 150,
+        "b4_margin": 0.11184210526315796,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      },
+      {
+        "example_id": "ramdocs_0363",
+        "sequence_position": 195,
+        "b4_margin": 0.1116751269035533,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      }
+    ],
+    "n_qwen_correct_overridden": 20,
+    "n_qwen_wrong_rescued": 5
+  },
+  "windowed_h50": {
+    "changed_examples": [
+      {
+        "example_id": "ramdocs_0288",
+        "sequence_position": 150,
+        "b4_margin": 0.11184210526315796,
+        "b4_correct": true,
+        "candidate_correct": false,
+        "b4_winning_cluster": [
+          "agent_b"
+        ],
+        "candidate_winning_cluster": null
+      }
+    ],
+    "n_qwen_correct_overridden": 16,
+    "n_qwen_wrong_rescued": 5
+  },
+  "windowed_h100": {
+    "changed_examples": [],
+    "n_qwen_correct_overridden": 15,
+    "n_qwen_wrong_rescued": 5
+  }
+}

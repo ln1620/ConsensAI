@@ -1,0 +1,8 @@
+{
+  "n": 92,
+  "records_byte_identical_across_two_runs": true,
+  "trust_store_final_state_identical_across_two_runs": true,
+  "per_field_mismatch_counts": {},
+  "evaluation_reproducible": true,
+  "note": "This checks EVALUATION reproducibility (clustering+B1+B4) from already-frozen agent claims, not LLM generation reproducibility -- generation happened once and was frozen."
+}

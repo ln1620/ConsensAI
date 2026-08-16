@@ -1,0 +1,11 @@
+{
+  "n": 250,
+  "accuracy": 0.712,
+  "parse_error_rate": 0.0,
+  "mean_gold_coverage": 0.392,
+  "mean_latency_s": 17.38543532848358,
+  "total_input_tokens": 251026,
+  "total_output_tokens": 19710,
+  "total_cost_usd": 0.0,
+  "mean_confidence_self_reported": 8.42
+}

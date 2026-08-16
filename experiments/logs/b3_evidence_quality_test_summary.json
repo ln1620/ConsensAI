@@ -1,0 +1,84 @@
+{
+  "n": 250,
+  "b3_accuracy": 0.732,
+  "mean_gold_coverage": 0.411333333333332,
+  "n_no_decision": 0,
+  "no_decision_rate": 0.0,
+  "n_ties": 0,
+  "n_all_abstained": 0,
+  "n_clear_decisions": 250,
+  "decision_type_counts": {
+    "unanimous": 121,
+    "weighted_decision": 129
+  },
+  "individual_accuracy": {
+    "agent_a": 0.712,
+    "agent_b": 0.832,
+    "agent_c": 0.68
+  },
+  "b1_accuracy": 0.744,
+  "b2_accuracy": 0.752,
+  "b3_minus_agent_a_llama": 0.020000000000000018,
+  "b3_minus_agent_b_qwen": -0.09999999999999998,
+  "b3_minus_agent_c_gemma": 0.051999999999999935,
+  "b3_minus_b1": -0.01200000000000001,
+  "b3_minus_b2": -0.020000000000000018,
+  "confusion_vs_each_agent": {
+    "agent_a": {
+      "correct_b3_correct": 158,
+      "correct_b3_wrong": 20,
+      "wrong_b3_correct": 25,
+      "wrong_b3_wrong": 47,
+      "net_gain": 5,
+      "implied_accuracy_delta": 0.02
+    },
+    "agent_b": {
+      "correct_b3_correct": 174,
+      "correct_b3_wrong": 34,
+      "wrong_b3_correct": 9,
+      "wrong_b3_wrong": 33,
+      "net_gain": -25,
+      "implied_accuracy_delta": -0.1
+    },
+    "agent_c": {
+      "correct_b3_correct": 159,
+      "correct_b3_wrong": 11,
+      "wrong_b3_correct": 24,
+      "wrong_b3_wrong": 56,
+      "net_gain": 13,
+      "implied_accuracy_delta": 0.052
+    }
+  },
+  "confusion_vs_b1": {
+    "correct_b3_correct": 167,
+    "correct_b3_wrong": 19,
+    "wrong_b3_correct": 16,
+    "wrong_b3_wrong": 48,
+    "net_gain": -3,
+    "implied_accuracy_delta": -0.012
+  },
+  "confusion_vs_b2": {
+    "correct_b3_correct": 169,
+    "correct_b3_wrong": 19,
+    "wrong_b3_correct": 14,
+    "wrong_b3_wrong": 48,
+    "net_gain": -5,
+    "implied_accuracy_delta": -0.02
+  },
+  "n_b3_beats_b1": 16,
+  "n_b3_loses_to_b1": 19,
+  "n_b3_beats_b2": 14,
+  "n_b3_loses_to_b2": 19,
+  "n_qwen_differs_from_b3": 76,
+  "n_qwen_wrong_rescued_by_b3": 9,
+  "n_minority_wins_by_evidence": 50,
+  "minority_wins_by_evidence_accuracy": 0.4,
+  "n_evidence_misfire_cases": 11,
+  "n_low_evidence_everywhere": 187,
+  "mean_evidence_score_active_agents": 0.14166478814886857,
+  "wall_time_s": 74.74078798294067,
+  "n_new_model_calls": 0,
+  "n_new_nli_calls": 1285,
+  "n_new_cost_usd": 0.0,
+  "note_on_cost": "Zero LLM calls. NLI calls are new (evidence-vs-claim, not computed by Phase 5) but reuse the already-installed Phase 5 model -- no new download."
+}

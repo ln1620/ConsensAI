@@ -1,0 +1,45 @@
+{
+  "n_challenge_events": 127,
+  "verdict_counts": {
+    "UNRESOLVED": 113,
+    "VERIFIED_LEADER": 7,
+    "VERIFIED_CHALLENGER": 7
+  },
+  "verdict_percentages": {
+    "UNRESOLVED": 0.8898,
+    "VERIFIED_LEADER": 0.0551,
+    "VERIFIED_CHALLENGER": 0.0551
+  },
+  "unresolved_reason_counts": {
+    "weak_or_neutral": 92,
+    "conflicting_strong_evidence": 10,
+    "no_new_evidence": 11
+  },
+  "stance_category_counts": {
+    "contradicts_both": 58,
+    "contradicts_leader_only": 7,
+    "supports_neither": 17,
+    "supports_both": 12,
+    "supports_leader": 8,
+    "no_new_evidence": 11,
+    "supports_challenger": 10,
+    "contradicts_challenger_only": 4
+  },
+  "entailment_floor_used": 0.6476,
+  "threshold_methodology": "pooled 95th percentile of Phase 11's 804 entailment scores; exploratory/distribution-derived, NOT tuned against correctness labels",
+  "precision_when_verified_challenger": 0.2857142857142857,
+  "precision_when_verified_leader": 0.7142857142857143,
+  "n_verified_challenger": 7,
+  "n_verified_leader": 7,
+  "n_unresolved": 113,
+  "baseline_challenger_correct_rate_all_events": 0.4409448818897638,
+  "baseline_leader_correct_rate_all_events": 0.6850393700787402,
+  "n_false_positives_verified_challenger_but_wrong": 5,
+  "n_false_positives_verified_leader_but_wrong": 2,
+  "n_false_negatives_unresolved_but_leaned_correct": 44,
+  "phase10_alignment": {
+    "verified_matches_phase10_outcome": 2,
+    "verified_conflicts_phase10_outcome": 5
+  },
+  "n_phase8_comparable": 127
+}

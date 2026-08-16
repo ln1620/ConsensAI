@@ -1,0 +1,357 @@
+{
+  "b1_error_corrected_by_b2": [
+    "ramdocs_0152",
+    "ramdocs_0190",
+    "ramdocs_0244",
+    "ramdocs_0352",
+    "ramdocs_0409"
+  ],
+  "b1_correct_broken_by_b2": [
+    "ramdocs_0075",
+    "ramdocs_0258",
+    "ramdocs_0447"
+  ],
+  "gemma_swing_cases": [
+    {
+      "example_id": "ramdocs_0116",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Jack Snow",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "Baseball",
+        "American football"
+      ],
+      "b2_correct": false
+    },
+    {
+      "example_id": "ramdocs_0190",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "1918",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "July 26, 1918",
+        "November 1990"
+      ],
+      "b2_correct": true
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Boca Juniors",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ],
+      "b2_correct": false
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Oxford University Chess Club",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "Chess",
+        "Cycling"
+      ],
+      "b2_correct": true
+    },
+    {
+      "example_id": "ramdocs_0258",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": [
+        "agent_a",
+        "agent_b"
+      ],
+      "b2_claim": "Edmund Brockman, born October 22, 1828",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "22 October 1828",
+        "28 April 1882"
+      ],
+      "b2_correct": false
+    },
+    {
+      "example_id": "ramdocs_0274",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Belorechensky District",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "An administrative district",
+        "A coal mine"
+      ],
+      "b2_correct": false
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Tim Steele",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "Football",
+        "Racing driving"
+      ],
+      "b2_correct": false
+    },
+    {
+      "example_id": "ramdocs_0409",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "1,624",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "1,624",
+        "48",
+        "255 people"
+      ],
+      "b2_correct": true
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "b2_winning_cluster": [
+        "agent_c"
+      ],
+      "b1_winning_cluster": null,
+      "b2_claim": "Chesapeake High School, Baltimore County",
+      "gemma_confidence": 10,
+      "gold_answers": [
+        "Baltimore County, Maryland",
+        "Chesapeake, Ohio",
+        "Anne Arundel County"
+      ],
+      "b2_correct": false
+    }
+  ],
+  "qwen_correct_overridden_by_higher_confidence_weaker_agent": [
+    {
+      "example_id": "ramdocs_0003",
+      "qwen_claim": "AFL",
+      "qwen_confidence": 9,
+      "b2_claim": "Ryan Davis",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "AFL"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "qwen_claim": "David S. Ware",
+      "qwen_confidence": 9,
+      "b2_claim": "John Coltrane",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "David S. Ware"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "qwen_claim": "Best Coast",
+      "qwen_confidence": 9,
+      "b2_claim": "Bethany Cosentino",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 10
+      },
+      "gold_answers": [
+        "Best Coast"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "qwen_claim": "instructor of physics",
+      "qwen_confidence": 8,
+      "b2_claim": "John Hartley Williams",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 9,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0145",
+      "qwen_claim": "underwear manufacturer",
+      "qwen_confidence": 9,
+      "b2_claim": "Ernst Heubach",
+      "winning_cluster": [
+        "agent_a"
+      ],
+      "winner_confidences": {
+        "agent_a": 10
+      },
+      "gold_answers": [
+        "Porcelain-headed bisque dolls",
+        "Underwear manufacturers"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "qwen_claim": "basketball",
+      "qwen_confidence": 9,
+      "b2_claim": "Boca Juniors",
+      "winning_cluster": [
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10
+      },
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ]
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "qwen_claim": "American chef",
+      "qwen_confidence": 9,
+      "b2_claim": "Jon Hill (chef)",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0258",
+      "qwen_claim": "22 October 1828",
+      "qwen_confidence": 9,
+      "b2_claim": "Edmund Brockman, born October 22, 1828",
+      "winning_cluster": [
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10
+      },
+      "gold_answers": [
+        "22 October 1828",
+        "28 April 1882"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "qwen_claim": "racing",
+      "qwen_confidence": 9,
+      "b2_claim": "Tim Steele",
+      "winning_cluster": [
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10
+      },
+      "gold_answers": [
+        "Football",
+        "Racing driving"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "qwen_claim": "conservative",
+      "qwen_confidence": 8,
+      "b2_claim": "Fascism",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 9,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "qwen_claim": "1,417",
+      "qwen_confidence": 9,
+      "b2_claim": "1,637",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 9
+      },
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "qwen_claim": "1,971",
+      "qwen_confidence": 8,
+      "b2_claim": "9,117",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "winner_confidences": {
+        "agent_c": 10,
+        "agent_a": 0
+      },
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ]
+    }
+  ]
+}

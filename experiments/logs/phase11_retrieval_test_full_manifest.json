@@ -1,0 +1,22 @@
+{
+  "experiment_name": "phase11_targeted_retrieval",
+  "created_at": "2026-08-13T00:17:15.329159+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "methodology_version": "phase11_v1 -- new_evidence_pool = all_documents - cited(challenger) - cited(leader); NLI hypothesis = claim text only, no query construction; diagnostic only, no decision feedback",
+  "nli_model": "cross-encoder/nli-deberta-v3-base",
+  "nli_snapshot": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "challenge_event_source": "experiments/logs/b5_challenge_test.jsonl",
+  "n_challenge_events_in_source": 127,
+  "n_challenge_events_processed": 127,
+  "input_files_sha256": {
+    "phase4_agent_a": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_agent_b": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_agent_c": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "b5_challenge": "1a29ef3c9b3581d2d2d830ef4bbc80eccae37a9c3f3d96d26bf338142295b092",
+    "b3_evidence_quality_for_diagnostic_only": "d8b13ba5a6ee8e5fa1bc38ce392e2cdf97dbea6ed7ab36a55a17cb99f100ab91",
+    "ramdocs_test": "c67f699c97349f00cf1bd08d1dbf8ca1d0cc38c306715c93a10a4f961dcf28b7"
+  },
+  "output_file": "experiments/logs/phase11_retrieval_test_full.jsonl"
+}

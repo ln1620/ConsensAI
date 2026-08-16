@@ -1,0 +1,512 @@
+{
+  "minority_wins_by_trust": [
+    {
+      "example_id": "ramdocs_0004",
+      "sequence_position": 3,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "No clear establishment date",
+      "b5_correct": false,
+      "gold_answers": [
+        "1856"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0025",
+      "sequence_position": 16,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Republican",
+      "b5_correct": true,
+      "gold_answers": [
+        "Republican"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0111",
+      "sequence_position": 63,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1974",
+      "b5_correct": false,
+      "gold_answers": [
+        "1898",
+        "1855"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0116",
+      "sequence_position": 66,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "point guard, quarterback",
+      "b5_correct": false,
+      "gold_answers": [
+        "Baseball",
+        "American football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0145",
+      "sequence_position": 82,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "underwear manufacturer",
+      "b5_correct": true,
+      "gold_answers": [
+        "Porcelain-headed bisque dolls",
+        "Underwear manufacturers"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0190",
+      "sequence_position": 104,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1920",
+      "b5_correct": false,
+      "gold_answers": [
+        "July 26, 1918",
+        "November 1990"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "sequence_position": 106,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "basketball",
+      "b5_correct": true,
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ]
+    },
+    {
+      "example_id": "ramdocs_0227",
+      "sequence_position": 120,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Juan Dela Cruz",
+      "b5_correct": false,
+      "gold_answers": [
+        "Hilario Davide Jr",
+        "Jejomar Binay"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0232",
+      "sequence_position": 123,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Republican",
+      "b5_correct": true,
+      "gold_answers": [
+        "Democrat",
+        "Republican"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "sequence_position": 129,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Chess Club activities",
+      "b5_correct": true,
+      "gold_answers": [
+        "Chess",
+        "Cycling"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0268",
+      "sequence_position": 139,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Not applicable",
+      "b5_correct": false,
+      "gold_answers": [
+        "Thriller film",
+        "Death metal band"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0272",
+      "sequence_position": 141,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "rear admiral",
+      "b5_correct": true,
+      "gold_answers": [
+        "Rear admiral",
+        "Vice Admiral"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0274",
+      "sequence_position": 143,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Belorechensky Municipal District",
+      "b5_correct": false,
+      "gold_answers": [
+        "An administrative district",
+        "A coal mine"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "sequence_position": 150,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "racing",
+      "b5_correct": true,
+      "gold_answers": [
+        "Football",
+        "Racing driving"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0331",
+      "sequence_position": 176,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "24 January 1993",
+      "b5_correct": true,
+      "gold_answers": [
+        "24 January 1993",
+        "16 November 1997",
+        "1978"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0348",
+      "sequence_position": 186,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "World War II",
+      "b5_correct": true,
+      "gold_answers": [
+        "Italo-Turkish War",
+        "World War II",
+        "1982 Lebanon War"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0354",
+      "sequence_position": 190,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "the Beatles",
+      "b5_correct": true,
+      "gold_answers": [
+        "The Beatles",
+        "Joe Cocker",
+        "Lu Elliott"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "sequence_position": 195,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "American football",
+      "b5_correct": true,
+      "gold_answers": [
+        "Football",
+        "Basketball",
+        "Cricket"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0409",
+      "sequence_position": 212,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "2,500",
+      "b5_correct": false,
+      "gold_answers": [
+        "1,624",
+        "48",
+        "255 people"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "sequence_position": 242,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Pasadena, Maryland",
+      "b5_correct": false,
+      "gold_answers": [
+        "Baltimore County, Maryland",
+        "Chesapeake, Ohio",
+        "Anne Arundel County"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0497",
+      "sequence_position": 249,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "First Period",
+      "b5_correct": true,
+      "gold_answers": [
+        "First Period",
+        "1860s, Italianate style",
+        "1870s-1880s"
+      ]
+    }
+  ],
+  "qwen_correct_overridden_by_b5": [
+    {
+      "example_id": "ramdocs_0003",
+      "sequence_position": 2,
+      "qwen_claim": "AFL",
+      "qwen_trust": 0.75,
+      "b5_claim": "Ryan Davis",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "AFL"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0015",
+      "sequence_position": 10,
+      "qwen_claim": "football",
+      "qwen_trust": 0.7692307692307693,
+      "b5_claim": "",
+      "winning_cluster": null,
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "sequence_position": 14,
+      "qwen_claim": "David S. Ware",
+      "qwen_trust": 0.7647058823529411,
+      "b5_claim": "John Coltrane",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "David S. Ware"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "sequence_position": 32,
+      "qwen_claim": "Best Coast",
+      "qwen_trust": 0.8055555555555556,
+      "b5_claim": "Bethany Cosentino",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Best Coast"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0097",
+      "sequence_position": 56,
+      "qwen_claim": "footballer",
+      "qwen_trust": 0.819672131147541,
+      "b5_claim": "Cameron Murray",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0104",
+      "sequence_position": 60,
+      "qwen_claim": "3 July 1750",
+      "qwen_trust": 0.8307692307692308,
+      "b5_claim": "12 December 1750",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "3 July 1750",
+        "3 September 1717"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "sequence_position": 79,
+      "qwen_claim": "instructor of physics",
+      "qwen_trust": 0.8255813953488372,
+      "b5_claim": "John H. Williams",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "sequence_position": 89,
+      "qwen_claim": "Badminton player",
+      "qwen_trust": 0.8247422680412371,
+      "b5_claim": "Kim So-yeong",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0164",
+      "sequence_position": 92,
+      "qwen_claim": "operatic mezzo-soprano",
+      "qwen_trust": 0.82,
+      "b5_claim": "Christa Mayer",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Operatic mezzo-soprano",
+        "Painter and artist"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "sequence_position": 122,
+      "qwen_claim": "American chef",
+      "qwen_trust": 0.7954545454545454,
+      "b5_claim": "Jon Hill (chef)",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "sequence_position": 132,
+      "qwen_claim": "drama",
+      "qwen_trust": 0.795774647887324,
+      "b5_claim": "Comedy",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Drama",
+        "Documentary film"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "sequence_position": 197,
+      "qwen_claim": "conservative",
+      "qwen_trust": 0.8093023255813954,
+      "b5_claim": "Fascism",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "sequence_position": 199,
+      "qwen_claim": "1,417",
+      "qwen_trust": 0.8119266055045872,
+      "b5_claim": "1,637",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "sequence_position": 207,
+      "qwen_claim": "1,971",
+      "qwen_trust": 0.8114035087719298,
+      "b5_claim": "9,117",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0496",
+      "sequence_position": 248,
+      "qwen_claim": "Honduras",
+      "qwen_trust": 0.8109090909090909,
+      "b5_claim": "Canada Supreme Electoral Tribunal",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Brazil",
+        "Republic of Honduras",
+        "Guatemala"
+      ]
+    }
+  ],
+  "qwen_wrong_rescued_by_b5": [
+    "ramdocs_0144",
+    "ramdocs_0324",
+    "ramdocs_0350",
+    "ramdocs_0390",
+    "ramdocs_0450"
+  ]
+}

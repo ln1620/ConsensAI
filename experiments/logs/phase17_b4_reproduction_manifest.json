@@ -1,0 +1,25 @@
+{
+  "experiment_name": "phase17_b4_reproduction",
+  "created_at": "2026-08-13T20:04:14.156744+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "reimplementation": "consensai.system.run_sequential_simulation, composed from unmodified TrustStore/compute_b4_decision",
+  "reference_artifact": "experiments/logs/b4_persistent_trust_test.jsonl",
+  "input_files_sha256_before": {
+    "b4_persistent_trust_test.jsonl": "1948aab0451fdf73b9b200b3e1b95e1d6d68dd646f816448d1fd518274345ee4",
+    "phase4_independent_test_agent_a.jsonl": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_independent_test_agent_b.jsonl": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_independent_test_agent_c.jsonl": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "phase5_clustering_test_full.jsonl": "514f7056f51d2d4fd42c3e504f593252ebb974fb37ef5b355bfbc71902506e92"
+  },
+  "input_files_sha256_after": {
+    "b4_persistent_trust_test.jsonl": "1948aab0451fdf73b9b200b3e1b95e1d6d68dd646f816448d1fd518274345ee4",
+    "phase4_independent_test_agent_a.jsonl": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_independent_test_agent_b.jsonl": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_independent_test_agent_c.jsonl": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "phase5_clustering_test_full.jsonl": "514f7056f51d2d4fd42c3e504f593252ebb974fb37ef5b355bfbc71902506e92"
+  },
+  "frozen_inputs_unchanged": true,
+  "output_summary": "experiments/logs/phase17_b4_reproduction_summary.json"
+}

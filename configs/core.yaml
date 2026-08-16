@@ -1,0 +1,76 @@
+# Core mechanism experiment — the controlled configuration every baseline
+# and ablation in RESEARCH_PLAN.md Section 5 runs against, for a fair
+# comparison. See RESEARCH_PLAN.md for the mechanism this implements.
+
+experiment_name: core_v1
+seed: 42
+method: ours   # the proposed mechanism — see configs/baselines/*.yaml for B0-B5
+
+agents:
+  # One distinct model family per agent — this IS the core config, not the
+  # model-diversity experiment (configs/model_diversity/*.yaml).
+  - id: agent_a
+    provider: ollama
+    model: llama3.2:3b
+  - id: agent_b
+    provider: ollama
+    model: qwen2.5:7b        # not pulled yet — Phase 4 will `ollama pull` it
+  - id: agent_c
+    provider: ollama
+    model: gemma3:4b
+
+dataset:
+  name: ramdocs
+  path: data/ramdocs/RAMDocs_test.jsonl
+  # RAMDocs has no train/val split of its own — we carve one out and freeze
+  # it, per RESEARCH_PLAN.md Section "avoid data leakage".
+  calibration_fraction: 0.2   # held out to fit trust-model params (β, τ_high, ε)
+  test_subset_size: 250
+  split_path: data/ramdocs/splits_seed42.json   # frozen by scripts/inspect_ramdocs.py — do not regenerate casually
+  # RAMDocs has no noise_level/misinfo_level field (checked against the raw
+  # data, not assumed) — the real, natural axes are ambiguity_level =
+  # len(gold_answers) and misinfo_level = len(wrong_answers). See consensai/data.py.
+  stratify_by: [ambiguity_level, misinfo_level]
+
+retrieval:
+  corpus_partition: per_agent   # each agent sees a different slice of documents
+  targeted_challenge_retrieval: true  # a challenge must fetch new evidence, not just re-argue
+
+evidence_weight:
+  # w_i = sigmoid(b1*entailment + b2*credibility + b3*freshness + b4*trust)
+  # Placeholder coefficients — calibrated on the held-out split in Phase 9,
+  # not hand-picked. These values are what "uncalibrated" looks like.
+  beta_entailment: 1.0
+  beta_credibility: 1.0
+  beta_freshness: 0.5
+  beta_trust: 1.0
+  nli_model: cross-encoder/nli-roberta-large   # verifier, not another LLM call
+
+trust:
+  persistent: true            # MUST survive across queries — see Section 9
+  store_path: experiments/trust_store.json
+  initial_value: 0.5
+  update:
+    verified_challenge_bonus: 0.1
+    failed_challenge_penalty: 0.15
+
+rounds:
+  max_rounds: 4
+  stopping:
+    mode: deterministic       # deterministic | llm_judge — see Section 14 ablation
+    tau_high: 0.6             # agreement margin to stop confidently
+    epsilon_new_information: 0.1
+    plateau_rounds: 2         # consecutive low-new-info rounds before forced stop
+
+abstention:
+  enabled: true
+  # ABSTAIN if agreement < tau_high when max_rounds is reached
+
+logging:
+  log_dir: experiments/logs
+  log_every_round: true       # full trajectory, not just final answer — Section 6
+
+cloud:
+  enabled: false              # local-only until the core pipeline is validated
+  budget_limit_usd: 40.0      # hard cap, well under the ~$90 available
+  confirm_above_fraction_of_remaining: 0.10   # ask before any call that could burn >10% of what's left

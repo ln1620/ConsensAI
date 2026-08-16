@@ -1,0 +1,96 @@
+{
+  "n": 250,
+  "b2_accuracy": 0.752,
+  "mean_gold_coverage": 0.41666666666666524,
+  "n_no_decision": 11,
+  "no_decision_rate": 0.044,
+  "n_ties": 11,
+  "n_all_abstained": 0,
+  "n_clear_decisions": 239,
+  "decision_type_counts": {
+    "unanimous": 121,
+    "weighted_decision": 118,
+    "tie_no_decision": 11
+  },
+  "individual_accuracy": {
+    "agent_a": 0.712,
+    "agent_b": 0.832,
+    "agent_c": 0.68
+  },
+  "b1_accuracy": 0.744,
+  "b2_minus_agent_a_llama": 0.040000000000000036,
+  "b2_minus_agent_b_qwen": -0.07999999999999996,
+  "b2_minus_agent_c_gemma": 0.07199999999999995,
+  "b2_minus_b1": 0.008000000000000007,
+  "confusion_vs_each_agent": {
+    "agent_a": {
+      "correct_b2_correct": 164,
+      "correct_b2_wrong": 14,
+      "wrong_b2_correct": 24,
+      "wrong_b2_wrong": 48,
+      "net_gain": 10,
+      "implied_accuracy_delta": 0.04
+    },
+    "agent_b": {
+      "correct_b2_correct": 179,
+      "correct_b2_wrong": 29,
+      "wrong_b2_correct": 9,
+      "wrong_b2_wrong": 33,
+      "net_gain": -20,
+      "implied_accuracy_delta": -0.08
+    },
+    "agent_c": {
+      "correct_b2_correct": 165,
+      "correct_b2_wrong": 5,
+      "wrong_b2_correct": 23,
+      "wrong_b2_wrong": 57,
+      "net_gain": 18,
+      "implied_accuracy_delta": 0.072
+    }
+  },
+  "confusion_vs_b1": {
+    "correct_b2_correct": 183,
+    "correct_b2_wrong": 3,
+    "wrong_b2_correct": 5,
+    "wrong_b2_wrong": 59,
+    "net_gain": 2,
+    "implied_accuracy_delta": 0.008
+  },
+  "n_b2_differs_from_b1": 50,
+  "confidence_vs_correctness_by_agent": {
+    "agent_a": {
+      "label": "Llama3.2-3B",
+      "accuracy": 0.712,
+      "mean_confidence_overall": 8.42,
+      "mean_confidence_when_correct": 8.51123595505618,
+      "mean_confidence_when_wrong": 8.194444444444445,
+      "confidence_correct_wrong_gap": 0.3167915106117345
+    },
+    "agent_b": {
+      "label": "Qwen2.5-7B",
+      "accuracy": 0.832,
+      "mean_confidence_overall": 9.092,
+      "mean_confidence_when_correct": 9.153846153846153,
+      "mean_confidence_when_wrong": 8.785714285714286,
+      "confidence_correct_wrong_gap": 0.3681318681318668
+    },
+    "agent_c": {
+      "label": "Gemma3-4B",
+      "accuracy": 0.68,
+      "mean_confidence_overall": 9.676,
+      "mean_confidence_when_correct": 9.723529411764705,
+      "mean_confidence_when_wrong": 9.575,
+      "confidence_correct_wrong_gap": 0.1485294117647058
+    }
+  },
+  "pooled_confidence_correctness_correlation": 0.07225922837629026,
+  "n_b1_error_corrected_by_b2": 5,
+  "n_b1_correct_broken_by_b2": 3,
+  "n_qwen_correct_overridden_by_higher_confidence_weaker_agent": 12,
+  "n_gemma_swing_cases": 9,
+  "gemma_swing_cases_accuracy": 0.3333333333333333,
+  "wall_time_s": 0.038085222244262695,
+  "n_new_model_calls": 0,
+  "n_new_nli_calls": 0,
+  "n_new_cost_usd": 0.0
+}

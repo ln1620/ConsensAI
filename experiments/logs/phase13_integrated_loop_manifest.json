@@ -1,0 +1,32 @@
+{
+  "experiment_name": "phase13_integrated_loop",
+  "created_at": "2026-08-13T01:43:32.806873+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "methodology_version": "phase13_v1 -- see loop.py module docstring for the full same-round-effect, stopping, and trust-update-stack rules",
+  "max_rounds": 4,
+  "verification_threshold": 0.6476,
+  "verification_threshold_source": "unchanged from Phase 12 (pooled p95 of Phase 11 scores)",
+  "trust_algorithm": "Beta(1,1) posterior mean, no decay, cold start at 0.5, fresh store independent of B4/B5",
+  "sequence_order": "sorted(example_id), identical to Phase 9-12",
+  "stopping_rule": "no actionable challenge, OR round did not change the leader, OR max_rounds reached",
+  "test_suite_result_before_and_after": "124/124 passing",
+  "input_files_sha256": {
+    "phase4_agent_a": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_agent_b": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_agent_c": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "phase5_clustering": "514f7056f51d2d4fd42c3e504f593252ebb974fb37ef5b355bfbc71902506e92",
+    "phase11_retrieval": "24c0659f3a150865e2144462841cd2cfd85ff55f3a749a74911d52fcbfb62453",
+    "b1": "44959278bb62b6fc368429df1bb213197b13ef73b24e2bdcab9cfa8f6e813642",
+    "b2": "6ff8681adef23b3ac2e651fdaebfb6724e2549d9f460767101a8ecbaa207f016",
+    "b3": "d8b13ba5a6ee8e5fa1bc38ce392e2cdf97dbea6ed7ab36a55a17cb99f100ab91",
+    "b4": "1948aab0451fdf73b9b200b3e1b95e1d6d68dd646f816448d1fd518274345ee4",
+    "ramdocs_test": "c67f699c97349f00cf1bd08d1dbf8ca1d0cc38c306715c93a10a4f961dcf28b7",
+    "split": "f1fd4fa3da5b184ff51be61cc61ef79aa4f366cf42a1dd511a4e109b85cbcb18"
+  },
+  "output_files": {
+    "run_B": "experiments/logs/phase13_integrated_loop_runB.jsonl",
+    "run_C": "experiments/logs/phase13_integrated_loop_runC.jsonl"
+  }
+}

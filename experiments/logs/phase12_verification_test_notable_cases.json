@@ -1,0 +1,489 @@
+{
+  "verified_challenger_examples": [
+    {
+      "example_id": "ramdocs_0115",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        7
+      ],
+      "challenger_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0221",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        4,
+        5
+      ],
+      "challenger_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0265",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        3
+      ],
+      "challenger_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        5
+      ],
+      "challenger_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0294",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        1
+      ],
+      "challenger_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0297",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        3
+      ],
+      "challenger_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        1
+      ],
+      "challenger_actually_correct": false
+    }
+  ],
+  "verified_leader_examples": [
+    {
+      "example_id": "ramdocs_0025",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        1
+      ],
+      "leader_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0033",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        1
+      ],
+      "leader_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0204",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        5
+      ],
+      "leader_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0269",
+      "challenger": "agent_b",
+      "leader": "agent_a",
+      "supporting_docs": [
+        3
+      ],
+      "leader_actually_correct": false
+    },
+    {
+      "example_id": "ramdocs_0303",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        2
+      ],
+      "leader_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0382",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "supporting_docs": [
+        4
+      ],
+      "leader_actually_correct": true
+    },
+    {
+      "example_id": "ramdocs_0476",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "supporting_docs": [
+        2
+      ],
+      "leader_actually_correct": true
+    }
+  ],
+  "false_positives_challenger": [
+    {
+      "example_id": "ramdocs_0115",
+      "challenger": "agent_c",
+      "leader": "agent_b"
+    },
+    {
+      "example_id": "ramdocs_0265",
+      "challenger": "agent_a",
+      "leader": "agent_b"
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "challenger": "agent_a",
+      "leader": "agent_b"
+    },
+    {
+      "example_id": "ramdocs_0294",
+      "challenger": "agent_c",
+      "leader": "agent_b"
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "challenger": "agent_c",
+      "leader": "agent_b"
+    }
+  ],
+  "false_positives_leader": [
+    {
+      "example_id": "ramdocs_0033",
+      "challenger": "agent_a",
+      "leader": "agent_b"
+    },
+    {
+      "example_id": "ramdocs_0269",
+      "challenger": "agent_b",
+      "leader": "agent_a"
+    }
+  ],
+  "false_negatives": [
+    {
+      "example_id": "ramdocs_0003",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.10285116732120514,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0004",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.19537587463855743,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0024",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.01749998889863491,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0057",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0011421251110732555,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0081",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.016872849315404892,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0131",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.3729628622531891,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0146",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0042612431570887566,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0176",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.08562679588794708,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0190",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.002274229656904936,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0202",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.01716328039765358,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0207",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0010127199348062277,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0225",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.026348575949668884,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0229",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.00010659439431037754,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0232",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.4373241364955902,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.012137621641159058,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.025076476857066154,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0268",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.014297617599368095,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0272",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.028437819331884384,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0299",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.07670468837022781,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0300",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.018078293651342392,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0301",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.000894353142939508,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0305",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0010468015680089593,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0314",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.5812920331954956,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0317",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0013245183508843184,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0319",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.2523204982280731,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0334",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0017490399768576026,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0342",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.03283197060227394,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0348",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.1373087763786316,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0350",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0012843291042372584,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0351",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0013237344101071358,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.044478997588157654,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.07928480207920074,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0388",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.49765753746032715,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0390",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.113643579185009,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0393",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.005462970118969679,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0013462250353768468,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0423",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.006432580295950174,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0427",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.00013912093709222972,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0429",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0014571285573765635,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0432",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0005902685225009918,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0439",
+      "leaned_toward": "challenger",
+      "max_entailment_correct_side": 0.0014712170232087374,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0444",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0009343601414002478,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0466",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.5556939244270325,
+      "floor": 0.6476
+    },
+    {
+      "example_id": "ramdocs_0497",
+      "leaned_toward": "leader",
+      "max_entailment_correct_side": 0.0015823440626263618,
+      "floor": 0.6476
+    }
+  ],
+  "three_named_examples": {
+    "ramdocs_0294": {
+      "sequence_position": 152,
+      "example_id": "ramdocs_0294",
+      "challenger": "agent_c",
+      "leader": "agent_b",
+      "verdict": "VERIFIED_CHALLENGER",
+      "unresolved_reason": null,
+      "supporting_documents_challenger": [
+        1
+      ],
+      "supporting_documents_leader": [],
+      "n_documents_scored": 5,
+      "stance_category": "supports_challenger",
+      "n_new_evidence_pool": 5,
+      "challenger_actually_correct": false,
+      "leader_actually_correct": true
+    },
+    "ramdocs_0476": {
+      "sequence_position": 239,
+      "example_id": "ramdocs_0476",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "verdict": "VERIFIED_LEADER",
+      "unresolved_reason": null,
+      "supporting_documents_challenger": [],
+      "supporting_documents_leader": [
+        2
+      ],
+      "n_documents_scored": 5,
+      "stance_category": "supports_leader",
+      "n_new_evidence_pool": 5,
+      "challenger_actually_correct": true,
+      "leader_actually_correct": true
+    },
+    "ramdocs_0232": {
+      "sequence_position": 123,
+      "example_id": "ramdocs_0232",
+      "challenger": "agent_a",
+      "leader": "agent_b",
+      "verdict": "UNRESOLVED",
+      "unresolved_reason": "weak_or_neutral",
+      "supporting_documents_challenger": [],
+      "supporting_documents_leader": [],
+      "n_documents_scored": 2,
+      "stance_category": "supports_neither",
+      "n_new_evidence_pool": 2,
+      "challenger_actually_correct": true,
+      "leader_actually_correct": true
+    }
+  }
+}

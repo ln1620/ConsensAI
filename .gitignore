@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+.pytest_cache/
+# Raw vendor dataset dump — re-fetchable via scripts/fetch_ramdocs.py.
+# The derived split (splits_seed*.json) and STATS.md ARE tracked: they're
+# small, deterministic, and central to reproducibility / no-leakage.
+data/ramdocs/RAMDocs_test.jsonl
+data/ramdocs/LICENSE
+experiments/logs/*.jsonl
+experiments/results/*
+experiments/trust_store.json
+experiments/*/manifest.json
+!experiments/logs/.gitkeep
+!experiments/results/.gitkeep
+.DS_Store

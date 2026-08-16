@@ -1,0 +1,27 @@
+# B0 — single-agent RAG, all documents pooled into one context, one LLM call.
+# Uses a model already pulled locally (llama3.2:3b) — no new pull needed.
+
+experiment_name: b0_single_agent
+seed: 42
+method: b0
+
+agents:
+  - id: solo
+    provider: ollama
+    model: llama3.2:3b
+
+dataset:
+  name: ramdocs
+  path: data/ramdocs/RAMDocs_test.jsonl
+  calibration_fraction: 0.2
+  test_subset_size: 250
+  split_path: data/ramdocs/splits_seed42.json
+  stratify_by: [ambiguity_level, misinfo_level]
+
+logging:
+  log_dir: experiments/logs
+
+cloud:
+  enabled: false
+  budget_limit_usd: 40.0
+  confirm_above_fraction_of_remaining: 0.10

@@ -1,0 +1,20 @@
+{
+  "n_examples": 250,
+  "seconds": 16.43,
+  "n_examples_with_conflict": 129,
+  "fraction_with_conflict": 0.516,
+  "n_examples_with_contradiction": 118,
+  "n_examples_with_partial_entailment": 11,
+  "pairwise_relation_counts": {
+    "equivalent": 462,
+    "contradiction": 239,
+    "unrelated": 33,
+    "partial_entailment": 16
+  },
+  "pairwise_method_counts": {
+    "lexical": 456,
+    "nli": 294
+  },
+  "nli_model": "cross-encoder/nli-deberta-v3-base",
+  "nli_snapshot": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+}

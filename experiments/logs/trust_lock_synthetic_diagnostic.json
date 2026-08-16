@@ -1,0 +1,1013 @@
+{
+  "scenario": "90% correct for 100 obs, then 10% correct for 100 obs",
+  "trust_at_regime_change": 0.9019607843137255,
+  "trust_20_observations_after_regime_change": 0.7622950819672131,
+  "trust_50_observations_after_regime_change": 0.6447368421052632,
+  "trust_at_end_of_bad_regime": 0.5099009900990099,
+  "true_rate_in_bad_regime": 0.1,
+  "gap_from_true_rate_at_end": 0.40990099009900993,
+  "observations_needed_for_trust_to_drop_below_0.5": null,
+  "interpretation": "With no decay, trust is still 0.510 (vs. true current rate ~0.10) after never bad observations were needed to cross 0.5 -- the mechanism visibly lags a real performance collapse. This is the quantified lock-in failure mode: an agent that degrades will continue to be OVER-trusted relative to its current true reliability for a substantial stretch, precisely because 'updated not reset' means every early good observation permanently outweighs later ones as n grows.",
+  "trajectory": [
+    {
+      "position": 0,
+      "phase": "good_regime",
+      "trust": 0.6666666666666666
+    },
+    {
+      "position": 1,
+      "phase": "good_regime",
+      "trust": 0.75
+    },
+    {
+      "position": 2,
+      "phase": "good_regime",
+      "trust": 0.8
+    },
+    {
+      "position": 3,
+      "phase": "good_regime",
+      "trust": 0.8333333333333334
+    },
+    {
+      "position": 4,
+      "phase": "good_regime",
+      "trust": 0.8571428571428571
+    },
+    {
+      "position": 5,
+      "phase": "good_regime",
+      "trust": 0.875
+    },
+    {
+      "position": 6,
+      "phase": "good_regime",
+      "trust": 0.8888888888888888
+    },
+    {
+      "position": 7,
+      "phase": "good_regime",
+      "trust": 0.9
+    },
+    {
+      "position": 8,
+      "phase": "good_regime",
+      "trust": 0.9090909090909091
+    },
+    {
+      "position": 9,
+      "phase": "good_regime",
+      "trust": 0.9166666666666666
+    },
+    {
+      "position": 10,
+      "phase": "good_regime",
+      "trust": 0.9230769230769231
+    },
+    {
+      "position": 11,
+      "phase": "good_regime",
+      "trust": 0.9285714285714286
+    },
+    {
+      "position": 12,
+      "phase": "good_regime",
+      "trust": 0.9333333333333333
+    },
+    {
+      "position": 13,
+      "phase": "good_regime",
+      "trust": 0.9375
+    },
+    {
+      "position": 14,
+      "phase": "good_regime",
+      "trust": 0.9411764705882353
+    },
+    {
+      "position": 15,
+      "phase": "good_regime",
+      "trust": 0.9444444444444444
+    },
+    {
+      "position": 16,
+      "phase": "good_regime",
+      "trust": 0.9473684210526315
+    },
+    {
+      "position": 17,
+      "phase": "good_regime",
+      "trust": 0.95
+    },
+    {
+      "position": 18,
+      "phase": "good_regime",
+      "trust": 0.9523809523809523
+    },
+    {
+      "position": 19,
+      "phase": "good_regime",
+      "trust": 0.9545454545454546
+    },
+    {
+      "position": 20,
+      "phase": "good_regime",
+      "trust": 0.9565217391304348
+    },
+    {
+      "position": 21,
+      "phase": "good_regime",
+      "trust": 0.9583333333333334
+    },
+    {
+      "position": 22,
+      "phase": "good_regime",
+      "trust": 0.96
+    },
+    {
+      "position": 23,
+      "phase": "good_regime",
+      "trust": 0.9615384615384616
+    },
+    {
+      "position": 24,
+      "phase": "good_regime",
+      "trust": 0.9259259259259259
+    },
+    {
+      "position": 25,
+      "phase": "good_regime",
+      "trust": 0.9285714285714286
+    },
+    {
+      "position": 26,
+      "phase": "good_regime",
+      "trust": 0.9310344827586207
+    },
+    {
+      "position": 27,
+      "phase": "good_regime",
+      "trust": 0.9333333333333333
+    },
+    {
+      "position": 28,
+      "phase": "good_regime",
+      "trust": 0.9354838709677419
+    },
+    {
+      "position": 29,
+      "phase": "good_regime",
+      "trust": 0.9375
+    },
+    {
+      "position": 30,
+      "phase": "good_regime",
+      "trust": 0.9393939393939394
+    },
+    {
+      "position": 31,
+      "phase": "good_regime",
+      "trust": 0.9411764705882353
+    },
+    {
+      "position": 32,
+      "phase": "good_regime",
+      "trust": 0.9428571428571428
+    },
+    {
+      "position": 33,
+      "phase": "good_regime",
+      "trust": 0.9166666666666666
+    },
+    {
+      "position": 34,
+      "phase": "good_regime",
+      "trust": 0.918918918918919
+    },
+    {
+      "position": 35,
+      "phase": "good_regime",
+      "trust": 0.9210526315789473
+    },
+    {
+      "position": 36,
+      "phase": "good_regime",
+      "trust": 0.9230769230769231
+    },
+    {
+      "position": 37,
+      "phase": "good_regime",
+      "trust": 0.925
+    },
+    {
+      "position": 38,
+      "phase": "good_regime",
+      "trust": 0.926829268292683
+    },
+    {
+      "position": 39,
+      "phase": "good_regime",
+      "trust": 0.9285714285714286
+    },
+    {
+      "position": 40,
+      "phase": "good_regime",
+      "trust": 0.9302325581395349
+    },
+    {
+      "position": 41,
+      "phase": "good_regime",
+      "trust": 0.9318181818181818
+    },
+    {
+      "position": 42,
+      "phase": "good_regime",
+      "trust": 0.9333333333333333
+    },
+    {
+      "position": 43,
+      "phase": "good_regime",
+      "trust": 0.9347826086956522
+    },
+    {
+      "position": 44,
+      "phase": "good_regime",
+      "trust": 0.9361702127659575
+    },
+    {
+      "position": 45,
+      "phase": "good_regime",
+      "trust": 0.9375
+    },
+    {
+      "position": 46,
+      "phase": "good_regime",
+      "trust": 0.9387755102040817
+    },
+    {
+      "position": 47,
+      "phase": "good_regime",
+      "trust": 0.94
+    },
+    {
+      "position": 48,
+      "phase": "good_regime",
+      "trust": 0.9411764705882353
+    },
+    {
+      "position": 49,
+      "phase": "good_regime",
+      "trust": 0.9423076923076923
+    },
+    {
+      "position": 50,
+      "phase": "good_regime",
+      "trust": 0.9433962264150944
+    },
+    {
+      "position": 51,
+      "phase": "good_regime",
+      "trust": 0.9444444444444444
+    },
+    {
+      "position": 52,
+      "phase": "good_regime",
+      "trust": 0.9454545454545454
+    },
+    {
+      "position": 53,
+      "phase": "good_regime",
+      "trust": 0.9285714285714286
+    },
+    {
+      "position": 54,
+      "phase": "good_regime",
+      "trust": 0.9298245614035088
+    },
+    {
+      "position": 55,
+      "phase": "good_regime",
+      "trust": 0.9310344827586207
+    },
+    {
+      "position": 56,
+      "phase": "good_regime",
+      "trust": 0.9322033898305084
+    },
+    {
+      "position": 57,
+      "phase": "good_regime",
+      "trust": 0.9333333333333333
+    },
+    {
+      "position": 58,
+      "phase": "good_regime",
+      "trust": 0.9344262295081968
+    },
+    {
+      "position": 59,
+      "phase": "good_regime",
+      "trust": 0.9354838709677419
+    },
+    {
+      "position": 60,
+      "phase": "good_regime",
+      "trust": 0.9206349206349206
+    },
+    {
+      "position": 61,
+      "phase": "good_regime",
+      "trust": 0.921875
+    },
+    {
+      "position": 62,
+      "phase": "good_regime",
+      "trust": 0.9230769230769231
+    },
+    {
+      "position": 63,
+      "phase": "good_regime",
+      "trust": 0.9242424242424242
+    },
+    {
+      "position": 64,
+      "phase": "good_regime",
+      "trust": 0.9253731343283582
+    },
+    {
+      "position": 65,
+      "phase": "good_regime",
+      "trust": 0.9264705882352942
+    },
+    {
+      "position": 66,
+      "phase": "good_regime",
+      "trust": 0.927536231884058
+    },
+    {
+      "position": 67,
+      "phase": "good_regime",
+      "trust": 0.9285714285714286
+    },
+    {
+      "position": 68,
+      "phase": "good_regime",
+      "trust": 0.9295774647887324
+    },
+    {
+      "position": 69,
+      "phase": "good_regime",
+      "trust": 0.9305555555555556
+    },
+    {
+      "position": 70,
+      "phase": "good_regime",
+      "trust": 0.9315068493150684
+    },
+    {
+      "position": 71,
+      "phase": "good_regime",
+      "trust": 0.918918918918919
+    },
+    {
+      "position": 72,
+      "phase": "good_regime",
+      "trust": 0.92
+    },
+    {
+      "position": 73,
+      "phase": "good_regime",
+      "trust": 0.9210526315789473
+    },
+    {
+      "position": 74,
+      "phase": "good_regime",
+      "trust": 0.922077922077922
+    },
+    {
+      "position": 75,
+      "phase": "good_regime",
+      "trust": 0.9230769230769231
+    },
+    {
+      "position": 76,
+      "phase": "good_regime",
+      "trust": 0.9113924050632911
+    },
+    {
+      "position": 77,
+      "phase": "good_regime",
+      "trust": 0.9125
+    },
+    {
+      "position": 78,
+      "phase": "good_regime",
+      "trust": 0.9135802469135802
+    },
+    {
+      "position": 79,
+      "phase": "good_regime",
+      "trust": 0.9146341463414634
+    },
+    {
+      "position": 80,
+      "phase": "good_regime",
+      "trust": 0.9156626506024096
+    },
+    {
+      "position": 81,
+      "phase": "good_regime",
+      "trust": 0.9166666666666666
+    },
+    {
+      "position": 82,
+      "phase": "good_regime",
+      "trust": 0.9176470588235294
+    },
+    {
+      "position": 83,
+      "phase": "good_regime",
+      "trust": 0.9186046511627907
+    },
+    {
+      "position": 84,
+      "phase": "good_regime",
+      "trust": 0.9195402298850575
+    },
+    {
+      "position": 85,
+      "phase": "good_regime",
+      "trust": 0.9204545454545454
+    },
+    {
+      "position": 86,
+      "phase": "good_regime",
+      "trust": 0.9101123595505618
+    },
+    {
+      "position": 87,
+      "phase": "good_regime",
+      "trust": 0.9111111111111111
+    },
+    {
+      "position": 88,
+      "phase": "good_regime",
+      "trust": 0.9120879120879121
+    },
+    {
+      "position": 89,
+      "phase": "good_regime",
+      "trust": 0.9130434782608695
+    },
+    {
+      "position": 90,
+      "phase": "good_regime",
+      "trust": 0.9139784946236559
+    },
+    {
+      "position": 91,
+      "phase": "good_regime",
+      "trust": 0.9148936170212766
+    },
+    {
+      "position": 92,
+      "phase": "good_regime",
+      "trust": 0.9157894736842105
+    },
+    {
+      "position": 93,
+      "phase": "good_regime",
+      "trust": 0.9166666666666666
+    },
+    {
+      "position": 94,
+      "phase": "good_regime",
+      "trust": 0.9175257731958762
+    },
+    {
+      "position": 95,
+      "phase": "good_regime",
+      "trust": 0.9183673469387755
+    },
+    {
+      "position": 96,
+      "phase": "good_regime",
+      "trust": 0.9090909090909091
+    },
+    {
+      "position": 97,
+      "phase": "good_regime",
+      "trust": 0.91
+    },
+    {
+      "position": 98,
+      "phase": "good_regime",
+      "trust": 0.900990099009901
+    },
+    {
+      "position": 99,
+      "phase": "good_regime",
+      "trust": 0.9019607843137255
+    },
+    {
+      "position": 100,
+      "phase": "bad_regime",
+      "trust": 0.9029126213592233
+    },
+    {
+      "position": 101,
+      "phase": "bad_regime",
+      "trust": 0.8942307692307693
+    },
+    {
+      "position": 102,
+      "phase": "bad_regime",
+      "trust": 0.8857142857142857
+    },
+    {
+      "position": 103,
+      "phase": "bad_regime",
+      "trust": 0.8773584905660378
+    },
+    {
+      "position": 104,
+      "phase": "bad_regime",
+      "trust": 0.8691588785046729
+    },
+    {
+      "position": 105,
+      "phase": "bad_regime",
+      "trust": 0.8611111111111112
+    },
+    {
+      "position": 106,
+      "phase": "bad_regime",
+      "trust": 0.8532110091743119
+    },
+    {
+      "position": 107,
+      "phase": "bad_regime",
+      "trust": 0.8454545454545455
+    },
+    {
+      "position": 108,
+      "phase": "bad_regime",
+      "trust": 0.8378378378378378
+    },
+    {
+      "position": 109,
+      "phase": "bad_regime",
+      "trust": 0.8303571428571429
+    },
+    {
+      "position": 110,
+      "phase": "bad_regime",
+      "trust": 0.8230088495575221
+    },
+    {
+      "position": 111,
+      "phase": "bad_regime",
+      "trust": 0.8157894736842105
+    },
+    {
+      "position": 112,
+      "phase": "bad_regime",
+      "trust": 0.808695652173913
+    },
+    {
+      "position": 113,
+      "phase": "bad_regime",
+      "trust": 0.8017241379310345
+    },
+    {
+      "position": 114,
+      "phase": "bad_regime",
+      "trust": 0.7948717948717948
+    },
+    {
+      "position": 115,
+      "phase": "bad_regime",
+      "trust": 0.788135593220339
+    },
+    {
+      "position": 116,
+      "phase": "bad_regime",
+      "trust": 0.7815126050420168
+    },
+    {
+      "position": 117,
+      "phase": "bad_regime",
+      "trust": 0.775
+    },
+    {
+      "position": 118,
+      "phase": "bad_regime",
+      "trust": 0.768595041322314
+    },
+    {
+      "position": 119,
+      "phase": "bad_regime",
+      "trust": 0.7622950819672131
+    },
+    {
+      "position": 120,
+      "phase": "bad_regime",
+      "trust": 0.7560975609756098
+    },
+    {
+      "position": 121,
+      "phase": "bad_regime",
+      "trust": 0.75
+    },
+    {
+      "position": 122,
+      "phase": "bad_regime",
+      "trust": 0.744
+    },
+    {
+      "position": 123,
+      "phase": "bad_regime",
+      "trust": 0.7380952380952381
+    },
+    {
+      "position": 124,
+      "phase": "bad_regime",
+      "trust": 0.7401574803149606
+    },
+    {
+      "position": 125,
+      "phase": "bad_regime",
+      "trust": 0.734375
+    },
+    {
+      "position": 126,
+      "phase": "bad_regime",
+      "trust": 0.7364341085271318
+    },
+    {
+      "position": 127,
+      "phase": "bad_regime",
+      "trust": 0.7307692307692307
+    },
+    {
+      "position": 128,
+      "phase": "bad_regime",
+      "trust": 0.7251908396946565
+    },
+    {
+      "position": 129,
+      "phase": "bad_regime",
+      "trust": 0.7196969696969697
+    },
+    {
+      "position": 130,
+      "phase": "bad_regime",
+      "trust": 0.7142857142857143
+    },
+    {
+      "position": 131,
+      "phase": "bad_regime",
+      "trust": 0.7164179104477612
+    },
+    {
+      "position": 132,
+      "phase": "bad_regime",
+      "trust": 0.7111111111111111
+    },
+    {
+      "position": 133,
+      "phase": "bad_regime",
+      "trust": 0.7058823529411765
+    },
+    {
+      "position": 134,
+      "phase": "bad_regime",
+      "trust": 0.708029197080292
+    },
+    {
+      "position": 135,
+      "phase": "bad_regime",
+      "trust": 0.7028985507246377
+    },
+    {
+      "position": 136,
+      "phase": "bad_regime",
+      "trust": 0.7050359712230215
+    },
+    {
+      "position": 137,
+      "phase": "bad_regime",
+      "trust": 0.7
+    },
+    {
+      "position": 138,
+      "phase": "bad_regime",
+      "trust": 0.6950354609929078
+    },
+    {
+      "position": 139,
+      "phase": "bad_regime",
+      "trust": 0.6901408450704225
+    },
+    {
+      "position": 140,
+      "phase": "bad_regime",
+      "trust": 0.6853146853146853
+    },
+    {
+      "position": 141,
+      "phase": "bad_regime",
+      "trust": 0.6805555555555556
+    },
+    {
+      "position": 142,
+      "phase": "bad_regime",
+      "trust": 0.6758620689655173
+    },
+    {
+      "position": 143,
+      "phase": "bad_regime",
+      "trust": 0.6712328767123288
+    },
+    {
+      "position": 144,
+      "phase": "bad_regime",
+      "trust": 0.6666666666666666
+    },
+    {
+      "position": 145,
+      "phase": "bad_regime",
+      "trust": 0.6621621621621622
+    },
+    {
+      "position": 146,
+      "phase": "bad_regime",
+      "trust": 0.6577181208053692
+    },
+    {
+      "position": 147,
+      "phase": "bad_regime",
+      "trust": 0.6533333333333333
+    },
+    {
+      "position": 148,
+      "phase": "bad_regime",
+      "trust": 0.6490066225165563
+    },
+    {
+      "position": 149,
+      "phase": "bad_regime",
+      "trust": 0.6447368421052632
+    },
+    {
+      "position": 150,
+      "phase": "bad_regime",
+      "trust": 0.6405228758169934
+    },
+    {
+      "position": 151,
+      "phase": "bad_regime",
+      "trust": 0.6363636363636364
+    },
+    {
+      "position": 152,
+      "phase": "bad_regime",
+      "trust": 0.632258064516129
+    },
+    {
+      "position": 153,
+      "phase": "bad_regime",
+      "trust": 0.6282051282051282
+    },
+    {
+      "position": 154,
+      "phase": "bad_regime",
+      "trust": 0.6242038216560509
+    },
+    {
+      "position": 155,
+      "phase": "bad_regime",
+      "trust": 0.620253164556962
+    },
+    {
+      "position": 156,
+      "phase": "bad_regime",
+      "trust": 0.6163522012578616
+    },
+    {
+      "position": 157,
+      "phase": "bad_regime",
+      "trust": 0.6125
+    },
+    {
+      "position": 158,
+      "phase": "bad_regime",
+      "trust": 0.6086956521739131
+    },
+    {
+      "position": 159,
+      "phase": "bad_regime",
+      "trust": 0.6049382716049383
+    },
+    {
+      "position": 160,
+      "phase": "bad_regime",
+      "trust": 0.6073619631901841
+    },
+    {
+      "position": 161,
+      "phase": "bad_regime",
+      "trust": 0.6036585365853658
+    },
+    {
+      "position": 162,
+      "phase": "bad_regime",
+      "trust": 0.6
+    },
+    {
+      "position": 163,
+      "phase": "bad_regime",
+      "trust": 0.5963855421686747
+    },
+    {
+      "position": 164,
+      "phase": "bad_regime",
+      "trust": 0.592814371257485
+    },
+    {
+      "position": 165,
+      "phase": "bad_regime",
+      "trust": 0.5952380952380952
+    },
+    {
+      "position": 166,
+      "phase": "bad_regime",
+      "trust": 0.591715976331361
+    },
+    {
+      "position": 167,
+      "phase": "bad_regime",
+      "trust": 0.5882352941176471
+    },
+    {
+      "position": 168,
+      "phase": "bad_regime",
+      "trust": 0.5847953216374269
+    },
+    {
+      "position": 169,
+      "phase": "bad_regime",
+      "trust": 0.5813953488372093
+    },
+    {
+      "position": 170,
+      "phase": "bad_regime",
+      "trust": 0.5780346820809249
+    },
+    {
+      "position": 171,
+      "phase": "bad_regime",
+      "trust": 0.5747126436781609
+    },
+    {
+      "position": 172,
+      "phase": "bad_regime",
+      "trust": 0.5714285714285714
+    },
+    {
+      "position": 173,
+      "phase": "bad_regime",
+      "trust": 0.5681818181818182
+    },
+    {
+      "position": 174,
+      "phase": "bad_regime",
+      "trust": 0.5649717514124294
+    },
+    {
+      "position": 175,
+      "phase": "bad_regime",
+      "trust": 0.5617977528089888
+    },
+    {
+      "position": 176,
+      "phase": "bad_regime",
+      "trust": 0.5642458100558659
+    },
+    {
+      "position": 177,
+      "phase": "bad_regime",
+      "trust": 0.5611111111111111
+    },
+    {
+      "position": 178,
+      "phase": "bad_regime",
+      "trust": 0.5580110497237569
+    },
+    {
+      "position": 179,
+      "phase": "bad_regime",
+      "trust": 0.554945054945055
+    },
+    {
+      "position": 180,
+      "phase": "bad_regime",
+      "trust": 0.5519125683060109
+    },
+    {
+      "position": 181,
+      "phase": "bad_regime",
+      "trust": 0.5489130434782609
+    },
+    {
+      "position": 182,
+      "phase": "bad_regime",
+      "trust": 0.5459459459459459
+    },
+    {
+      "position": 183,
+      "phase": "bad_regime",
+      "trust": 0.5483870967741935
+    },
+    {
+      "position": 184,
+      "phase": "bad_regime",
+      "trust": 0.5454545454545454
+    },
+    {
+      "position": 185,
+      "phase": "bad_regime",
+      "trust": 0.5425531914893617
+    },
+    {
+      "position": 186,
+      "phase": "bad_regime",
+      "trust": 0.5396825396825397
+    },
+    {
+      "position": 187,
+      "phase": "bad_regime",
+      "trust": 0.5368421052631579
+    },
+    {
+      "position": 188,
+      "phase": "bad_regime",
+      "trust": 0.5340314136125655
+    },
+    {
+      "position": 189,
+      "phase": "bad_regime",
+      "trust": 0.53125
+    },
+    {
+      "position": 190,
+      "phase": "bad_regime",
+      "trust": 0.5284974093264249
+    },
+    {
+      "position": 191,
+      "phase": "bad_regime",
+      "trust": 0.5257731958762887
+    },
+    {
+      "position": 192,
+      "phase": "bad_regime",
+      "trust": 0.5230769230769231
+    },
+    {
+      "position": 193,
+      "phase": "bad_regime",
+      "trust": 0.5204081632653061
+    },
+    {
+      "position": 194,
+      "phase": "bad_regime",
+      "trust": 0.5177664974619289
+    },
+    {
+      "position": 195,
+      "phase": "bad_regime",
+      "trust": 0.5151515151515151
+    },
+    {
+      "position": 196,
+      "phase": "bad_regime",
+      "trust": 0.5125628140703518
+    },
+    {
+      "position": 197,
+      "phase": "bad_regime",
+      "trust": 0.515
+    },
+    {
+      "position": 198,
+      "phase": "bad_regime",
+      "trust": 0.5124378109452736
+    },
+    {
+      "position": 199,
+      "phase": "bad_regime",
+      "trust": 0.5099009900990099
+    }
+  ]
+}

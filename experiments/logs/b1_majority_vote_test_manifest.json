@@ -1,0 +1,20 @@
+{
+  "experiment_name": "b1_majority_vote",
+  "created_at": "2026-08-12T15:48:04.561628+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "agent_priority_order": [
+    "agent_a",
+    "agent_b",
+    "agent_c"
+  ],
+  "strongest_agent_for_comparison": "agent_b",
+  "input_files_sha256": {
+    "phase4_agent_a": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_agent_b": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_agent_c": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "phase5_clustering": "514f7056f51d2d4fd42c3e504f593252ebb974fb37ef5b355bfbc71902506e92"
+  },
+  "output_file": "experiments/logs/b1_majority_vote_test.jsonl"
+}

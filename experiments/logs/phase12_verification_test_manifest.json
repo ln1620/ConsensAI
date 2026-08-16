@@ -1,0 +1,18 @@
+{
+  "experiment_name": "phase12_verification",
+  "created_at": "2026-08-13T00:27:43.909952+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "methodology_version": "phase12_v1 -- argmax-and-floor rule, ENTAILMENT_FLOOR=0.6476 (pooled p95 of Phase 11 scores), symmetric, contradiction-only never decisive",
+  "threshold_derivation": "pooled 95th percentile across all 804 Phase 11 entailment scores (challenger-side and leader-side pooled) -- computed from the score distribution only, never from correctness/gold labels",
+  "input_files_sha256": {
+    "phase11_retrieval": "24c0659f3a150865e2144462841cd2cfd85ff55f3a749a74911d52fcbfb62453",
+    "phase4_agent_a": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_agent_b": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_agent_c": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "b5_challenge_phase10": "1a29ef3c9b3581d2d2d830ef4bbc80eccae37a9c3f3d96d26bf338142295b092",
+    "b3_evidence_quality_phase8": "d8b13ba5a6ee8e5fa1bc38ce392e2cdf97dbea6ed7ab36a55a17cb99f100ab91"
+  },
+  "output_file": "experiments/logs/phase12_verification_test.jsonl"
+}

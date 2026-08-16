@@ -1,0 +1,34 @@
+[project]
+name = "consensai"
+version = "0.1.0"
+description = "Evidence-grounded, persistent-trust, bounded multi-round consensus for conflict-prone multi-agent RAG"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "requests>=2.31",
+    "jsonlines>=4.0",
+]
+
+[project.optional-dependencies]
+# Phase 5+ (claim clustering / NLI verification). Deferred until needed —
+# torch + transformers are the heavy part of the disk footprint.
+ml = [
+    "torch>=2.2",
+    "transformers>=4.40",
+    "sentence-transformers>=3.0",
+]
+# Phase 19+ cloud spot-checks only.
+cloud = [
+    "openai>=1.30",           # Azure OpenAI-compatible client
+    "google-genai>=0.3",      # Gemini API client
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["consensai*"]

@@ -1,0 +1,949 @@
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[top=0.7in, bottom=0.75in, left=0.62in, right=0.62in, columnsep=0.28in]{geometry}
+\usepackage{times}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{natbib}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{enumitem}
+\setlist{noitemsep, topsep=2pt, leftmargin=1.4em}
+
+\setcitestyle{authoryear,round}
+\setlength{\bibsep}{2pt}
+
+\renewcommand{\thesection}{\Roman{section}}
+\titleformat{\section}{\centering\normalsize\bfseries}{\thesection.}{0.6em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{8pt}{6pt}
+\titleformat{\subsection}{\bfseries\itshape}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{4pt}
+
+\title{\vspace{-1.6em}\bfseries Persistent Trust, Not Multi-Round Debate,\\
+Resolves Conflicting Evidence in Multi-Agent RAG\vspace{-0.3em}}
+\author{
+  \normalsize Lakshmi Narayana\thanks{Correspondence: \texttt{lakshminarayana@usf.edu}. Code, logs,
+  and manifests for full reproducibility: \url{https://github.com/your-org/consensai}
+  (update before submission).}\\
+  \small University of South Florida\\
+  \small Tampa, Florida 33620, USA
+}
+\date{\small\today}
+
+\begin{document}
+
+\twocolumn[
+    \maketitle
+    \begin{center}
+    \begin{minipage}{0.92\textwidth}
+    \small
+    \noindent\textbf{Abstract---}
+    Multi-agent retrieval-augmented generation systems have to resolve
+    conflicting evidence from heterogeneous agents, but it is not obvious
+    which combination signal---agreement, confidence, evidence quality, or
+    reliability---actually helps, or whether grounding additional debate
+    rounds in new evidence pays for its own cost. I study this on RAMDocs
+    \citep{wang2025ramdocs}, a benchmark built on AmbigDocs
+    \citep{lee2024ambigdocs} with controlled misinformation and ambiguity,
+    using three small open models (Llama 3.2-3B \citep{dubey2024llama3},
+    Qwen2.5-7B \citep{qwen2024technical}, Gemma3-4B
+    \citep{gemmateam2025gemma3}) as independent agents. I isolate five
+    weighting signals as separate, minimal mechanisms instead of one
+    combined formula: majority vote, self-reported confidence,
+    entailment-based evidence quality (scored with a DeBERTa-based NLI
+    classifier, \citealp{he2021deberta}), and a persistent, gold-blind,
+    per-agent reliability estimator (Beta(1,1), updated online,
+    cold-started uniformly). Only reliability weighting improves over
+    majority vote (79.2\% vs.\ 74.4\%, $+4.8$ points); evidence-quality
+    weighting alone is worse than the naive baseline it was meant to beat.
+    The reliability estimator's advantage replicates on one independent
+    holdout ($+4.0$ points, exact McNemar $p=0.031$) and is statistically
+    null on a second, smaller one ($n=92$), a result I report as-is rather
+    than selectively. I further test whether grounding subsequent rounds
+    in genuinely new retrieved evidence, verified by an NLI classifier,
+    improves on single-round reliability weighting, and find it does not
+    (77.6\% vs.\ 79.2\%): every decision the multi-round mechanism changes
+    is neutral or actively harmful, traced to an evidence-verification
+    step whose precision (28.6\%) sits below the rate of doing nothing at
+    all. A follow-up calibration sweep across five entailment thresholds
+    fails to find any threshold with acceptable challenger-side precision,
+    and a separate study of decayed and windowed trust estimators shows
+    they fix a synthetic non-stationarity failure mode but never beat the
+    plain estimator on real data, while introducing a new stability
+    problem of their own. This lines up with the martingale property of
+    information-free debate \citep{choi2025debate} even though my rounds
+    genuinely carry new retrieved evidence, and, in contrast to a
+    similarly-structured courtroom-style debate system whose own pipeline
+    beat its single-call baseline \citep{chowdhury2026proclaim}, points to
+    verifier calibration rather than multi-round structure itself as the
+    deciding factor. Taken together, these results argue for a simple,
+    persistent trust signal over more elaborate multi-round machinery on
+    this benchmark, and identify verification precision as the concrete
+    target future work should address before revisiting multi-round
+    debate.
+    \end{minipage}
+    \end{center}
+    \vspace{1.1em}
+]
+
+\section{Introduction}
+
+When several language-model agents independently answer the same question
+over a shared, conflict-prone document pool, their claims disagree for at
+least three distinct reasons: genuine ambiguity in the question, retrieved
+misinformation, and plain model error. A consensus mechanism has to decide,
+per query, whose claim to trust, and there is a large design space for how
+to weight agents: by raw agreement (majority vote), by how confident each
+agent claims to be, by how well each agent's cited evidence entails its own
+claim, or by each agent's historical track record of being right. Ensemble
+and self-verification signals of this kind have improved single-model
+reasoning \citep{wang2022selfconsistency,kadavath2022know}, and
+multi-agent frameworks now make it easy to compose several independently
+acting agents \citep{park2023generative,wu2023autogen,li2023camel}. What
+those frameworks do not settle is which combination signal transfers to a
+setting where agents must resolve genuinely conflicting retrieved evidence
+rather than merely diverse reasoning paths over the same input.
+
+A further design question, raised prominently by recent multi-round debate
+systems, is whether letting agents challenge each other and retrieve new
+evidence over several rounds improves on a single round of well-weighted
+aggregation, or whether it just adds cost without adding accuracy. Two
+recent findings motivate skepticism. \citet{choi2025debate} show that
+undirected multi-agent debate induces a martingale over belief
+trajectories: talk alone, without new information, provably does not
+improve expected correctness, and majority voting captures most of the
+benefit usually attributed to debate. Separately, efficiency-focused
+voting schemes \citep{liu2026ems} and meta-classifiers for overturning
+majority opinion \citep{he2026minoritysentinel} suggest that deciding
+\emph{which} minority opinions deserve to win is itself a hard, learnable
+problem, not something debate resolves for free. On the other hand,
+\citet{chowdhury2026proclaim} build a considerably more elaborate six-role
+courtroom-style debate system with per-round progressive retrieval and
+find it \emph{does} beat a single-call retrieval-augmented baseline on
+their benchmark, so the general question is not settled and appears to
+depend on pipeline specifics. Neither result directly tests the case I
+study here: multi-round debate genuinely grounded in new retrieved
+evidence each round, not just re-argument, combined with a
+\emph{persistent}, cross-query reliability signal for each agent rather
+than reliability recomputed from scratch per claim.
+
+This paper reports a small, transparent, fully-logged empirical study
+addressing both questions on RAMDocs \citep{wang2025ramdocs}, a benchmark
+built on AmbigDocs \citep{lee2024ambigdocs} and purpose-designed for
+conflicting-evidence question answering with controlled ambiguity and
+misinformation. The contributions:
+
+\begin{itemize}
+  \item I isolate five weighting signals (count, confidence, evidence
+    quality, persistent trust, and a challenge mechanism) as separate,
+    minimal baselines instead of one combined formula, so any accuracy
+    difference is attributable to exactly one variable at a time.
+  \item I show a simple, gold-blind, online-updated persistent trust
+    estimator is the only signal that improves over majority voting, and I
+    replicate this finding on one independent holdout while honestly
+    reporting a null result on a second, smaller one.
+  \item I build and test a bounded multi-round retrieval-and-verification
+    loop grounded in genuinely new evidence per round, and show it
+    \emph{underperforms} single-round trust weighting, tracing the cause
+    to insufficient verification precision rather than to the absence of
+    new information or to multi-round structure by itself.
+  \item I sweep five entailment thresholds for the verifier and find none
+    of them produce acceptable challenger-side precision, ruling out a
+    simple threshold fix.
+  \item I test whether decayed and windowed variants of the trust
+    estimator recover faster from a regime change, confirm that they do
+    on synthetic data, and show that this benefit does not transfer to
+    the real benchmark and comes with a new stationary-instability
+    problem for the decayed variant specifically.
+  \item I reproduce a known failure mode of the trust estimator, lock-in
+    under non-stationary agent performance, synthetically, while showing
+    the real benchmark does not appear to trigger it in practice.
+  \item I package the full primary decision path into a single tested
+    module and confirm it reproduces the original 250-example result
+    exactly, record for record, and stays deterministic across repeated
+    runs and a live re-execution performed months after the original
+    experiments.
+\end{itemize}
+
+Every reported number comes from a logged, reproducible experiment run.
+Every decision-making function in the implementation is structurally
+prevented from accessing gold labels, verified by automated tests rather
+than left to convention, and gold answers are consulted only after a
+decision is finalized.
+
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Retrieval-augmented generation}
+RAG \citep{lewis2020rag} combines a parametric language model with
+non-parametric retrieval; Fusion-in-Decoder \citep{izacard2021fid} extends
+this to aggregate evidence across many retrieved passages, and Self-RAG
+\citep{asai2023selfrag} adds self-critique over retrieved content. These
+formulations largely assume a single, reasonably clean evidence pool.
+AmbigDocs \citep{lee2024ambigdocs} instead studies documents that disagree
+because they concern different entities sharing a name, and RAMDocs
+\citep{wang2025ramdocs} extends this to deliberately conflicting evidence
+more broadly: documents that disagree due to genuine ambiguity, injected
+misinformation, or noise. That paper introduces MADAM-RAG, a multi-agent,
+equal-weight, free-form debate aggregator, as its proposed method. I use
+RAMDocs as my benchmark and equal-weight majority voting, analogous in
+spirit to MADAM-RAG's aggregation, as my primary baseline.
+
+\subsection{Multi-agent LLM systems}
+General-purpose multi-agent frameworks
+\citep{park2023generative,wu2023autogen,li2023camel} make it
+straightforward to compose several independently acting language-model
+agents, but leave open how their outputs should be combined when they
+conflict. \citet{wang2022selfconsistency} show that sampling diverse
+reasoning paths from a single model and marginalizing over them improves
+accuracy; I study the analogous question across genuinely different agents
+(different model families) rather than resampled paths from one model.
+Self-reported confidence and related calibration signals have been shown
+to be partially informative of correctness \citep{kadavath2022know}; I test
+whether this transfers to inter-agent weighting and find it does, modestly,
+though not as much as the persistent-trust signal.
+
+\subsection{Multi-agent debate and its limits}
+\citet{du2024multiagent} show that multiple LLM instances debating and
+revising answers over several rounds improve factual accuracy and
+reasoning relative to a single instance. \citet{choi2025debate}
+subsequently decompose multi-agent debate into majority voting and
+inter-agent debate as separate components, and prove that debate alone,
+without new information entering the belief update, induces a martingale
+that cannot improve expected correctness; they find majority voting
+captures most of the practical benefit. \citet{liu2026ems} instead focus
+on the efficiency side, modeling multi-agent voting as a scheduling
+problem with agent-reliability modeling and early stopping.
+\citet{he2026minoritysentinel} show that correlated errors across agents
+sharing similar pretraining data cause majorities to systematically
+suppress correct minority answers, and train a supervised meta-classifier
+on debate-log features to decide when to overturn a majority.
+\citet{morandi2026sequential} propose a Wald-SPRT-style compute governor
+that halts debate once an LLM-judge consensus score crosses a calibrated
+boundary, trading a small accuracy loss for large call-count savings, and
+note explicitly that the judge's calibration, not the stopping rule
+itself, is the more fragile component in deployment. My multi-round
+mechanism differs from all of these in that later rounds are grounded in
+genuinely new \emph{retrieved} evidence, not re-argument or resampling
+over the same evidence, precisely the condition Choi et al.'s martingale
+result does not by itself rule out as helpful. I find it still does not
+help on my benchmark, and, consistent with Morandi's observation about
+judge calibration being the fragile link, I trace this to verification
+precision rather than to the presence of new evidence.
+
+\subsection{Courtroom-style and role-based debate}
+\citet{chowdhury2026proclaim} propose PROClaim, a six-role
+(Plaintiff/Defense/Judge/Critic/Expert/Panel) courtroom-style debate system
+with progressive per-round retrieval for claim verification. On their
+benchmark (Check-COVID), their full pipeline (81.7\%) outperforms a
+single-call retrieval-augmented baseline (80.0\%) in-domain, and by a
+wider margin (9 points) cross-domain: in their setting, structured
+multi-round deliberation does pay for itself. My result is the opposite on
+my benchmark: single-round persistent-trust weighting beats my multi-round
+retrieval-and-verification loop. I read this as complementary rather than
+contradictory evidence. It suggests the deciding factor between debate
+helping and debate not helping is the precision of whatever mechanism
+decides which new evidence should overturn an existing decision, not
+multi-round structure in the abstract. Judges and evaluators of LLM output
+are themselves known to be imperfect \citep{zheng2023judge}; PROClaim's
+richer judge and evidence-negotiation machinery may simply be better
+calibrated for its domain than my single NLI-entailment-threshold verifier
+is for mine, a possibility Section~\ref{sec:calibration} tests directly by
+sweeping the threshold and finding no fix within that family of rules.
+
+\subsection{Trust and reliability in multi-agent LLM systems}
+\citet{jamshidi2026gtmcp} propose a controller that selects among
+heterogeneous agents using a trust score combining causal consistency,
+cross-agent agreement, and distributional drift, primarily for
+prompt-injection robustness rather than conflicting-evidence QA. I
+deliberately exclude raw cross-agent agreement from my own weighting
+signal, since two weaker agents agreeing with each other is not itself
+evidence of correctness, and my results back that choice up: the two
+lowest-accuracy agents in this study agree with each other more often than
+either agrees with the strongest agent, without that agreement being
+predictive of correctness (Section~\ref{sec:complementarity}).
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Data and splits}
+RAMDocs \citep{wang2025ramdocs} provides 500 questions, each paired with a
+pooled, conflict-prone document set containing correct, misinformation, and
+noise documents, and one or more gold answers. Across the whole dataset the
+document pool totals 1{,}918 correct, 307 misinformation, and 541 noise
+documents, with between 1 and 12 documents per question. I draw a single,
+seeded, stratified split at the start of the project and freeze it: 250
+examples for the main development/test sequence, 150 reserved as an
+independent holdout, and the remaining 100 set aside as a calibration
+pool, stratified jointly by ambiguity level (the number of valid gold
+answers, 1 to 3) and misinformation level (the number of distinct wrong
+answers seeded into the pool, 0 to 2), since RAMDocs does not ship an
+explicit difficulty field and these two derived axes are what the
+underlying construction actually varies. Table~\ref{tab:strata} gives the
+resulting distribution across the whole dataset. An early smoke test
+during initial pipeline development consumed 8 of the 100 calibration
+examples to validate the agent-calling and parsing infrastructure before
+any mechanism comparison began; the remaining 92 later served as a second
+independent holdout (Section~\ref{sec:holdouts}), after I confirmed
+programmatically that those 92 example IDs never appeared in any earlier
+log file.
+
+\begin{table}[t]
+\centering
+\caption{RAMDocs stratification by ambiguity level (number of gold
+answers) and misinformation level (number of wrong answers), whole
+dataset, $n=500$.}
+\label{tab:strata}
+\small
+\begin{tabular}{ccr}
+\toprule
+Ambiguity & Misinfo. & $n$ \\
+\midrule
+1 & 0 & 34 \\
+1 & 1 & 37 \\
+1 & 2 & 29 \\
+2 & 0 & 82 \\
+2 & 1 & 73 \\
+2 & 2 & 45 \\
+3 & 0 & 78 \\
+3 & 1 & 71 \\
+3 & 2 & 51 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Agents and prompting}
+I use three small, locally-hosted open models, chosen to keep the study
+reproducible at zero API cost: Llama\,3.2-3B \citep{dubey2024llama3},
+Qwen2.5-7B \citep{qwen2024technical}, and Gemma3-4B
+\citep{gemmateam2025gemma3}. Each agent receives an identical prompt
+containing the question and the full pooled document set (no corpus
+partitioning across agents, so any accuracy difference between agents is
+attributable to the model rather than to what documents it happened to
+see), and is asked to return a short claim, the indices of documents it
+cites as evidence, a one-to-three-sentence justification, and a
+self-reported confidence from 1 to 10, formatted as JSON. Generation uses a
+fixed seed per model, verified to produce byte-identical output across
+repeated runs and, separately, across a live re-execution performed months
+after the original experiments (Section~\ref{sec:validation}). Output
+parsing uses a three-tier fallback (strict JSON, then a brace-scoped regex
+extraction, then per-field regex matching) since a small fraction of raw
+model output is not strictly valid JSON; a genuinely empty claim (the
+model effectively declining to answer) is scored as a normal, if usually
+incorrect, answer rather than treated as a parse failure, keeping those two
+outcomes statistically distinct.
+
+\subsection{Claim clustering}
+Before any weighting is applied, claims are grouped into equivalence
+classes. A pure NLI-based clustering step turns out to misclassify some
+clearly-equivalent pairs (for example, ``4,411'' and ``4,411 people'' were
+scored as neutral rather than entailing by the NLI model alone, with the
+model reporting fairly high confidence in that neutral label), so
+clustering uses a two-stage process: a lexical containment pre-check
+resolves obvious cases first, and only ambiguous pairs are passed to a
+DeBERTa-based NLI cross-encoder \citep{he2021deberta} for a five-way
+relation judgment (equivalent, contradiction, partial entailment,
+unrelated, not comparable). Only the equivalent relation merges two agents
+into the same cluster; partial entailment and unrelated relations never
+contribute to a cluster, which keeps the clustering step conservative by
+construction.
+
+\subsection{Combination mechanisms}
+Five mechanisms differ \emph{only} in how a cluster's weight is computed;
+clustering, aggregation, and tie-breaking are held identical across all
+five. For a cluster $C$ of active agents, the general form is
+\begin{equation}
+  \mathrm{Weight}(C) = \sum_{i \in C} s_i,
+  \qquad
+  \hat{C} = \operatorname*{arg\,max}_{C} \mathrm{Weight}(C),
+  \label{eq:weight}
+\end{equation}
+with a strict tie among maximizers, or no cluster reaching a majority
+where required, producing a structural \emph{no-decision} rather than an
+arbitrary tiebreak. Each mechanism substitutes a different per-agent
+signal $s_i$:
+
+\begin{description}[leftmargin=1.6em]
+  \item[B1 --- Majority vote.] $s_i = 1$ for every active agent.
+  \item[B2 --- Confidence-weighted.] $s_i =$ agent $i$'s self-reported
+    confidence.
+  \item[B3 --- Evidence-quality.] $s_i =$ the NLI entailment probability
+    between agent $i$'s cited evidence and its own claim.
+  \item[B4 --- Persistent trust (primary mechanism).] $s_i =
+    \mathrm{trust}_i$, described below.
+  \item[B5 --- Challenge.] As B4, but active agents outside the leading
+    cluster may issue a structural challenge, which perturbs only the
+    challenger's own subsequent trust update, not the current decision.
+\end{description}
+
+An earlier plan called for a single combined signal, $s_i = \sigma(\beta_1
+\cdot \text{Entailment} + \beta_2 \cdot \text{SourceCredibility} + \beta_3
+\cdot \text{Freshness} + \beta_4 \cdot R_i(t))$. I dropped
+SourceCredibility and Freshness before implementation: RAMDocs documents
+carry no source or publication-date metadata, and the one field that could
+substitute, the RAMDocs-internal document \texttt{type} label, is itself
+gold-derived, so using it would leak the answer into the decision function.
+B3 therefore implements only the entailment term, and B4 the reliability
+term $R_i(t)$, as two separate mechanisms rather than one weighted sum,
+which is what makes it possible to attribute the accuracy difference
+between them to a single variable in Section~\ref{sec:results}.
+
+\subsection{Persistent trust}
+Each agent's trust is a Beta(1,1) posterior mean over its own running
+correctness history, updated online and never reset:
+\begin{equation}
+  \mathrm{trust}_i = \frac{1 + n_i^{\text{correct}}}{2 + n_i^{\text{correct}} + n_i^{\text{incorrect}}},
+  \label{eq:trust}
+\end{equation}
+with every agent cold-started at $\mathrm{trust}_i = 0.5$. For each
+example, the decision function reads a trust snapshot taken strictly
+\emph{before} that example is scored; trust is updated only \emph{after}
+the example's outcome is known, following a leakage-safe protocol
+enforced by the implementation and covered by automated tests
+(Section~\ref{sec:blindness}). A direct consequence of
+Equation~\ref{eq:trust} is that the marginal effect of one more
+observation on trust shrinks as
+\begin{equation}
+  \left|\frac{\partial\, \mathrm{trust}_i}{\partial\, n_i}\right| \le \frac{1}{n_i + 2},
+  \label{eq:marginal}
+\end{equation}
+where $n_i = n_i^{\text{correct}} + n_i^{\text{incorrect}}$: a single new
+observation can move trust by at most a third at $n_i=1$, but by less than
+half a percentage point once $n_i$ reaches 250. This bound is the
+mathematical source of the lock-in behavior characterized in
+Section~\ref{sec:trust-robustness}. B4 is deliberately the simplest
+possible reliability estimator: no decay, no windowing, no learned
+parameters, and no cross-agent interaction term.
+
+\subsection{Multi-round retrieval-and-verification loop}
+On top of B4/B5, I build a bounded multi-round mechanism. An agent
+challenging the current leading cluster triggers a targeted re-retrieval
+query specific to the disputed claim; an NLI classifier then checks
+whether the new evidence entails the challenger's claim, the leader's
+claim, both, or neither, using a floor threshold derived from the pooled
+95th percentile of entailment scores observed in-distribution across 804
+scored documents (not tuned against correctness). A verified challenge
+removes the leading cluster from consideration and the decision is
+recomputed over the remaining clusters; an unresolved or leader-favoring
+verdict leaves the round's decision unchanged. A round is bounded to at
+most 4 iterations and stops early once a round changes nothing. Trust
+updates from the base per-example outcome and from challenge outcomes are
+kept as separate, labeled update types in the trust store, but use the
+identical Equation~\ref{eq:trust} update rule either way.
+
+\subsection{Evaluation protocol}
+Accuracy is exact or normalized string match against one or more gold
+answers (RAMDocs specifies more than one valid answer for genuinely
+ambiguous questions). Gold coverage is a softer, secondary signal: the
+fraction of examples where the final answer overlaps at least one gold
+answer, reported but never optimized for directly. The no-decision rate is
+the fraction of examples where no cluster reaches a strict majority
+weight, reported as a structural outcome rather than resolved by an
+arbitrary tiebreak.
+
+\subsection{Gold-blindness protocol}
+\label{sec:blindness}
+Every decision-making function (majority vote, confidence weighting,
+evidence weighting, trust weighting, clustering, challenge derivation,
+verification) is structurally prevented from accepting gold answers,
+wrong-answer distractors, or any gold-derived metadata as an argument.
+This is checked two ways, not just asserted: automated introspection tests
+inspect every relevant function signature and fail if a
+gold-shaped parameter name ever appears on a decision function, and a
+second, behavioral test constructs two callers, one that consults gold
+before calling the decision function and one that only consults gold
+after, and asserts the two produce byte-identical decisions regardless.
+Gold is consulted in exactly one place in the whole pipeline: a scoring
+call made strictly after a decision has already been returned, whose
+result is then, and only then, allowed to update the trust store.
+
+\section{Experimental Setup}
+
+Sequential mechanisms (B4, B5, the multi-round loop) process the
+250-example development/test sequence in a fixed, deterministic order
+(sorted by example ID), updating trust online after each example. Both
+independent holdouts (Section~\ref{sec:holdouts}) use a fresh, cold-started
+trust store rather than continuing from the development/test sequence's
+final state, so each holdout is evaluated as its own self-contained
+sequential run. All experiments ran on local hardware with the three
+open models served through Ollama and the NLI classifier run locally;
+total cost across every phase of this project was \$0 in API spend.
+
+For paired comparisons on a holdout of $n$ examples with $b$ rescues and
+$c$ regressions, I use the exact two-sided McNemar test,
+\begin{equation}
+  p = \min\!\left(1,\; 2\sum_{k=0}^{\min(b,c)} \binom{b+c}{k} 0.5^{\,b+c}\right),
+  \label{eq:mcnemar}
+\end{equation}
+and report Wilson score intervals for individual accuracies,
+\begin{equation}
+  \hat p \pm \frac{z\sqrt{\hat p(1-\hat p)/n + z^2/(4n^2)}}{1 + z^2/n},
+  \quad \hat p = \frac{n_{\text{correct}}}{n},
+  \label{eq:wilson}
+\end{equation}
+with $z = 1.96$ for a 95\% interval, since both are exact or well-behaved
+at the small-to-moderate sample sizes of my holdouts, and neither
+introduces a normal-approximation assumption that would be shaky at
+$n=92$.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Mechanism comparison}
+
+Table~\ref{tab:comparison} reports accuracy on the 250-example
+development/test sequence for individual agents, all five mechanisms, and
+the multi-round loop.
+
+\begin{table}[t]
+\centering
+\caption{Accuracy on the 250-example RAMDocs development/test sequence.}
+\label{tab:comparison}
+\small
+\begin{tabular}{lr}
+\toprule
+System & Accuracy \\
+\midrule
+Gemma3-4B (individual) & 68.0\% \\
+Llama3.2-3B (individual) & 71.2\% \\
+B3 --- evidence-quality weighting & 73.2\% \\
+B1 --- majority vote & 74.4\% \\
+B2 --- confidence weighting & 75.2\% \\
+Multi-round retrieval+verification loop & 77.6\% \\
+Qwen2.5-7B (individual, strongest agent) & 83.2\% \\
+\midrule
+\textbf{B4 --- persistent trust (primary)} & \textbf{79.2\%} \\
+B5 --- challenge (decision-identical to B4) & 79.2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+B4 persistent trust is the strongest multi-agent mechanism ($+4.8$ points
+over B1), though it does not reach the strongest individual agent, Qwen,
+on its own. B3 (evidence-quality weighting) is worse than the naive B1
+baseline it was meant to improve on: an agent's cited evidence entailing
+its own claim turns out not to be very informative about whether the claim
+is actually correct. B5 produces decision-for-decision identical output to
+B4 across all 250 examples. The challenge mechanism, as implemented,
+structurally never changes a final decision, only the challenger's own
+subsequent trust update, since the same-round weight the challenge could
+in principle affect only ever perturbs the challenger's own future trust,
+never the current cluster weights.
+
+\subsection{Why B4 beats B1}
+
+A gain/loss decomposition against B1 shows 13 rescues (B1 wrong,
+B4 correct) against 1 regression (B1 correct, B4 wrong), a net of 12
+examples, $+4.8$ accuracy points, consistent with the aggregate
+difference. The effect is concentrated rather than broad: only 14 of 250
+examples, 5.6\%, change correctness at all under B4 relative to B1. On the
+21 examples where no majority cluster exists at all, so B1 structurally
+cannot produce a correct answer, B4 answers correctly on 12, or 57.1\%,
+consistent with He et al.'s (\citeyear{he2026minoritysentinel})
+observation that a meaningful share of majority-vote failures are
+recoverable minority-correct cases, though I recover them through a
+persistent reliability prior rather than a supervised debate-log
+classifier. Individual-agent accuracy on those same 21 minority-truth
+cases is 47.6\% for Llama, 57.1\% for Qwen, and 19.0\% for Gemma, so B4's
+57.1\% on this subset roughly tracks its strongest single contributor
+rather than exceeding every individual agent on the hardest cases.
+
+\subsection{Agent complementarity}
+\label{sec:complementarity}
+Whether any weighting scheme can help at all depends on how independent
+the three agents' errors are. The oracle rate, the fraction of examples
+where at least one agent is correct, is 90.8\%, well above Qwen's own
+83.2\%, so real headroom exists. All three agents agree with each other on
+44.4\% of examples and are simultaneously correct on 54.4\%. Pairwise, the
+probability that one agent is also wrong given that another agent is wrong
+ranges from 43.1\% (Llama and Qwen) to 59.7\% (Llama and Gemma) to 69.0\%
+(Qwen and Gemma), meaning the two weaker agents' errors overlap
+considerably more than either overlaps with the strongest agent's errors.
+None of these numbers are close to 1, so agent errors are correlated but
+not redundant, which is the condition under which a reliability-weighting
+scheme has something to exploit in the first place; if the three agents
+failed on exactly the same examples, no combination rule could do better
+than the best individual agent.
+
+\subsection{Effect on the strongest individual agent}
+Because Qwen alone (83.2\%) outperforms every multi-agent mechanism
+tested, it is worth asking how much of B4's behavior consists of
+correctly deferring to Qwen versus overriding it. Across the 250
+examples, B4 agrees with a correct Qwen answer 193 times, overrides a
+correct Qwen answer 15 times (6.0\%), defers to an incorrect Qwen answer
+37 times, and rescues an incorrect Qwen answer only 5 times (2.0\%). The
+net effect specifically on Qwen's own cases is $-10$ examples: B4's
+overall gain over B1 does not come from protecting or rescuing the
+strongest agent, it comes from how the mechanism combines all three
+agents generally, and it costs some of Qwen's individual accuracy along
+the way in exchange for a larger net gain elsewhere.
+
+\subsection{Trust convergence}
+Table~\ref{tab:trustconv} tracks each agent's trust against its own
+running empirical accuracy at several points in the sequence. Cold-start
+uncertainty is largest in the first 10 to 25 examples, where trust error
+(the absolute gap between current trust and current running accuracy)
+reaches 5.0 percentage points for Qwen and Gemma, but by position 100 all
+three agents are within 0.6 points of their own running accuracy, and by
+the end of the sequence within 0.3 points. The final trust ordering,
+Qwen above Gemma above Llama, exactly matches the final empirical accuracy
+ordering.
+
+\begin{table}[t]
+\centering
+\caption{Trust error (|trust $-$ running accuracy|) at several positions
+in the 250-example sequence.}
+\label{tab:trustconv}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Position & Llama & Qwen & Gemma \\
+\midrule
+10  & .033 & .050 & .050 \\
+25  & .007 & .022 & .010 \\
+50  & .005 & .013 & .008 \\
+100 & .003 & .006 & .003 \\
+250 & .002 & .003 & .001 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Case studies}
+\label{sec:casestudies}
+Two of the 13 rescues illustrate the most common pattern directly: on
+\emph{ramdocs\_0025}, the three agents produce three different claims
+(Whig, Republican, Democratic Party) with no majority, so B1 abstains;
+B4 selects agent\_b's claim, Republican, correct, because agent\_b's
+trust at that point (0.778) exceeds the other two agents' trust (0.611
+each). On \emph{ramdocs\_0145}, the same pattern repeats with an
+underwear-manufacturer question that has no majority cluster and where
+B4's highest-trust agent happens to be right. A third case,
+\emph{ramdocs\_0152}, shows a subtler effect: all three agents' claims
+(``Belorusskaya,'' ``Koltsevaya line,'' and ``Belorusskaya (Koltsevaya
+line)'') are clustered as equivalent by the NLI step, so both B1 and B4
+treat this as unanimous and only differ in which member's exact wording
+represents the cluster. B1 picks the fixed-priority agent's wording,
+``Belorusskaya''; B4 picks the highest-trust agent's wording,
+``Koltsevaya line,'' which is what the evaluator matches against gold.
+Trust, in other words, can change the outcome even inside a fully
+unanimous cluster, purely through which member's phrasing gets reported,
+not only through cluster-weight competition. The single regression,
+\emph{ramdocs\_0458}, shows the failure side of the same mechanism: B1's
+lower-trust representative reports the vaguer ``1848,'' which the
+evaluator credits as overlapping the gold answer ``1 August 1848,'' while
+B4's higher-trust representative reports the more specific but wrong
+``2 August 1848,'' which matches none of the three gold dates exactly.
+A more confident, more specific wrong answer can score worse under exact
+matching than a vaguer one that happens to overlap gold, an outcome the
+trust weighting does not distinguish from a genuine improvement in
+specificity.
+
+\subsection{Decision margin}
+Restricting to the 128 examples where B4's decision has a well-defined
+margin between the winning and runner-up cluster weights, accuracy is
+85.1\% in the top margin tercile versus 46.3\% combined in the bottom two,
+though the middle tercile is not itself strictly worse than the smallest
+one. Errors concentrate away from large-margin decisions, but not in a
+perfectly monotonic way, so I report this as a directional pattern rather
+than a clean threshold effect, and did not build an abstention rule on top
+of it.
+
+\subsection{Independent holdout replication}
+\label{sec:holdouts}
+Table~\ref{tab:holdout} reports B1 vs.\ B4 on two additional, disjoint,
+never-previously-touched samples drawn from the same RAMDocs pool: 150
+examples set aside from the start as an independent holdout, and, later,
+the 92 calibration examples confirmed never to have appeared in any prior
+log file (Section~\ref{sec:blindness}'s introspection discipline applies
+identically to both).
+
+\begin{table}[t]
+\centering
+\caption{B4 vs.\ B1 across three independent samples (mutually disjoint).}
+\label{tab:holdout}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lrrrr}
+\toprule
+Sample & $n$ & B1 & B4 & $\Delta$ ($p$) \\
+\midrule
+Dev/test & 250 & 74.4\% & 79.2\% & $+4.8$ \\
+Holdout 1 & 150 & 73.3\% & 77.3\% & $+4.0$ (.031) \\
+Holdout 2 & 92 & 76.1\% & 76.1\% & $0.0$ (1.0) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The second, smaller holdout rests on only 4 discordant examples, 2
+rescues and 2 regressions, and lands exactly null. I report this
+honestly: it neither strongly confirms nor refutes the mechanism, and is
+consistent with a real but modest, sample-sensitive effect rather than a
+uniformly large one. Holdout 2 also exhausts the entire 500-example
+RAMDocs pool for this study; no further independent holdout is available
+without reusing data already seen.
+
+\section{The Multi-Round Retrieval-and-Verification Extension}
+
+\subsection{Verification diagnostic}
+Across 127 challenge events collected on the development/test sequence,
+the verifier returns UNRESOLVED 88.98\% of the time, VERIFIED\_CHALLENGER
+5.51\% of the time, and VERIFIED\_LEADER 5.51\% of the time. Among the
+unresolved cases, 92 are weak-or-neutral evidence, 10 show conflicting
+strong evidence on both sides, and 11 have no new evidence to check at
+all. Looking at how the newly retrieved document relates to each side's
+claim: 58 events contradict both the challenger and the leader, 17
+support neither, 12 support both, and only a combined 22 events show a
+clean, one-sided signal (10 supporting the challenger only, 8 supporting
+the leader only, 4 and 7 contradicting one side only, respectively). Most
+retrieved evidence, in other words, is not clean enough to adjudicate a
+dispute at all, and the mechanism only acts on the minority of cases where
+it appears to be.
+
+\subsection{Integrated loop result}
+The multi-round retrieval-and-verification loop scores 77.6\%, a $-1.6$
+point regression from B4. Of the 7 decisions it changes relative to B4, 0
+are rescues, 4 are regressions, and 3 change the specific wrong answer
+without changing correctness. The bottleneck is verification precision:
+among challenge events where the verifier declared the challenger
+correct, only 28.6\% actually were, 7 events with 5 false positives,
+against a 44.1\% base rate of a challenger simply being right with no
+verification involved at all. Acting on a signal less reliable than the
+prior it is meant to improve on is worse than ignoring it.
+
+\subsection{Ablation control}
+An ablation control with verification disabled reproduces B4's 79.2\%
+exactly, ruling out an architectural artifact, such as a bug in how
+rounds are threaded together, as the explanation for the loop's
+underperformance. The regression is attributable specifically to acting
+on the verification signal, not to anything else the multi-round
+machinery does.
+
+\subsection{A calibration attempt that did not work}
+\label{sec:calibration}
+\label{sec:calibration-attempt}
+Before concluding the verifier's precision is simply too low, I swept
+five entailment-floor thresholds (the pooled 90th, 93rd, 95th, 97th, and
+99th percentiles of the same 804 in-distribution scores) against the same
+127 events, reported in Table~\ref{tab:calib}. No independent calibration
+set exists for this sweep: the 100 calibration examples set aside at the
+start of the project never had agents, clustering, or challenges computed
+for them, so every number in Table~\ref{tab:calib} is exploratory,
+evaluated on the same events the threshold was swept against, and I treat
+it accordingly, as a diagnostic rather than a validated fix.
+
+\begin{table}[t]
+\centering
+\caption{Challenger-side precision across five entailment-floor thresholds.
+Coverage is the fraction of the 127 events with any verdict.}
+\label{tab:calib}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Percentile & Coverage & Chal.\ prec. & Leader prec. \\
+\midrule
+90th & 14.2\% & 20.0\% & 87.5\% \\
+93rd & 14.2\% & 20.0\% & 87.5\% \\
+95th (used) & 11.0\% & 28.6\% & 71.4\% \\
+97th & 7.9\%  & 14.3\% & 100\% \\
+99th & 6.3\%  & 33.3\% & 100\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Challenger-side precision is non-monotonic in the threshold, 20\%, 20\%,
+28.6\%, 14.3\%, 33.3\% moving from the loosest to the tightest floor, and
+never exceeds a third even at the strictest setting tested, while coverage
+drops to a bare 6.3\% of events at that point. Leader-side precision, by
+contrast, is consistently high and mostly improves with a tighter
+threshold. I also tried two structural rules instead of a threshold: requiring
+at least two independent supporting documents, which helps almost nothing
+because nearly every verdict in this dataset is driven by a single
+supporting document; and rejecting a verdict when another document shows
+asymmetric counter-evidence against the winning side, which correctly
+rejects one previously-seen false positive but does not generalize into a
+reliable rule across the full event set. I did not find a gold-blind rule,
+threshold-based or structural, within this family that would make the
+challenger-side signal precise enough to safely act on.
+
+\section{Trust Robustness: Does a More Adaptive Estimator Help?}
+\label{sec:trust-robustness}
+
+Equation~\ref{eq:marginal} implies B4's trust becomes progressively less
+responsive to new evidence as an agent accumulates observations. This
+section asks whether a bounded-memory estimator can retain B4's
+demonstrated advantage over B1 while responding faster to a genuine change
+in an agent's reliability, without introducing gold labels, retrieval, or
+NLI verification into the trust update itself.
+
+\subsection{Candidate estimators}
+Two single-parameter generalizations of Equation~\ref{eq:trust} were
+built and compared against the frozen B4 estimator as a control. A
+decayed variant replaces the running counts with exponentially discounted
+ones, $\mathrm{ec} \leftarrow \lambda \cdot \mathrm{ec} + [\text{correct}]$
+and correspondingly for incorrect counts, where $\lambda=1$ reduces
+exactly to Equation~\ref{eq:trust}. A windowed variant computes the same
+Beta(1,1) ratio over only the most recent $W$ observations instead of the
+full history. Two more elaborate candidates from the original design,
+a hybrid of long-term and recent trust, and a change-point-triggered
+reset, were considered and not built: the hybrid needs two new parameters
+instead of one, and change-point detection needs its own detection
+machinery with its own sensitivity thresholds, more added complexity than
+either candidate above.
+
+\subsection{Synthetic regime-change recovery}
+Reproducing the exact synthetic setup used to characterize B4's lock-in
+(100 observations at 90\% correct, then 100 at 10\% correct), the frozen
+control ends at trust 0.5099 and never crosses below 0.5. Every decayed
+and windowed variant tested, at four memory horizons each (10, 25, 50, and
+100 observations), does cross below 0.5, in as few as 5 to 6 observations
+into the new regime at the shortest horizon, and ends the regime
+substantially lower, between 0.12 and 0.32 depending on horizon, than the
+frozen control's 0.51.
+
+\subsection{Stationary stability and a new failure mode}
+The same estimators were also run on stationary synthetic sequences at
+50\% true accuracy, where nothing is actually changing and a good
+estimator should sit near 0.5 without oscillating. The frozen control
+never crosses the 0.5 line. The windowed variant is similarly stable at
+three of four horizons tested. The decayed variant, at every horizon
+tested, crosses the 0.5 line 199 times out of 199 possible transitions:
+under a purely stationary process with no real regime change to detect, it
+oscillates back and forth across the ``trust it'' threshold on almost
+every single observation. This is a genuine, previously uncharacterized
+cost of the decayed design specifically, not a property shared by the
+windowed variant or by B4 itself.
+
+\subsection{Real-data diagnostic}
+Applying all eight candidate configurations to the real 250-example
+sequence, using only base per-example trust updates and reusing the exact
+same decision function as B4, no candidate exceeds B4's 79.2\% accuracy.
+Short-memory variants score measurably worse, down to 76.4\% at the
+shortest windowed horizon, and every candidate's accuracy rises back
+toward 79.2\% as its memory horizon lengthens, which is exactly what
+Equation~\ref{eq:trust} predicts, since a long enough horizon makes any of
+these variants numerically indistinguishable from B4. More strikingly,
+across every one of the 25 decisions that differ from B4 among all eight
+candidates combined, not one converts a B4-wrong example into a
+candidate-correct one; several convert a B4-correct example into a
+candidate-wrong one instead. The synthetic regime-change benefit
+characterized above simply does not show up as a real-data benefit,
+because the real sequence, unlike the synthetic stress test, does not
+appear to contain a genuine regime change for a faster estimator to catch.
+
+\subsection{Why B4 remains the primary mechanism}
+Taken together, an estimator that responds faster to every observation
+trades away stability it does not need on this benchmark for
+responsiveness the benchmark never calls for, and in the decayed
+estimator's case adds a real new instability under exactly the
+stationary conditions this data most resembles. No hyperparameter used
+in this section was fit against accuracy; all are illustrative values at
+matched memory horizons, since no legitimate independent calibration set
+existed for this purpose either. B4, unmodified, remains the primary
+supported mechanism.
+
+\section{System Validation and Reproducibility}
+\label{sec:validation}
+
+\subsection{Packaging the primary path}
+The primary decision path, trust store, clustering, and the B4 decision
+rule, was packaged into a single importable module composed entirely from
+already-existing, unmodified components; no new decision logic was
+written to do this. The module structurally excludes the challenge,
+retrieval, and verification code from the primary path: those modules are
+simply never imported by it, so the exclusion established in
+Section~\ref{sec:results} cannot be silently undone by a later change
+elsewhere in the codebase.
+
+\subsection{Exact reproduction test}
+Running this packaged module over the full frozen 250-example sequence,
+using only already-frozen inputs and zero new model or NLI calls,
+reproduces the original result exactly: all 250 examples match the
+original run record for record, on winning cluster, final claim, decision
+type, and every trust-before and trust-after value, and the resulting
+accuracy (79.2\%), mean gold coverage, and no-decision rate match to full
+floating-point precision.
+
+\subsection{Reproducibility across repeated and live runs}
+Running the packaged module twice from the same frozen inputs produces
+byte-identical output on every field, including the full final trust
+state, confirming the pipeline is deterministic and not merely
+coincidentally matching on the reported summary statistics. As a further,
+stronger check, I re-ran the live agent-calling pipeline, not the frozen
+replay, on one example several months after the original experiments,
+using the same seed, same models, and same prompt: all three agents
+reproduced their original claims exactly, character for character,
+confirming that determinism holds across time and not only within a
+single session.
+
+\section{Discussion}
+
+The overall picture is that a very simple signal, an online, gold-blind,
+per-agent posterior mean of past correctness, is the only weighting
+scheme in this comparison that reliably improves over majority voting,
+and it does so by resolving a specific, identifiable subset of cases,
+no-majority splits, rather than by uniformly shifting many decisions. Two
+more elaborate extensions built and tested in the same isolated-ablation
+style, evidence-quality weighting and the multi-round
+retrieval-and-verification loop, both failed to improve on simpler
+baselines, and in both cases I was able to localize why: raw entailment
+between an agent's own claim and its own cited evidence is not
+informative of whether the claim is actually correct, and the multi-round
+loop's verification step is not precise enough to be worth acting on,
+across a five-point threshold sweep and two structural alternatives. A
+third extension, making the trust estimator itself more adaptive, fixes a
+real synthetic weakness but does not transfer that fix into a real-data
+benefit and introduces a new one. None of these are general claims that
+evidence-grounding, multi-round debate, or adaptive trust can never help;
+they are specific, falsifiable claims about \emph{this} implementation.
+PROClaim's own positive result on a different benchmark is direct evidence
+that a better-calibrated pipeline can make multi-round structure pay off,
+and calibration-aware stopping rules \citep{morandi2026sequential} point
+at one plausible route toward closing that gap on this one.
+
+\section{Limitations}
+
+This is a single-author, single-benchmark study using small, 3 to 7
+billion parameter, open models; I do not test larger or frontier models,
+and do not know whether the relative ordering of mechanisms would hold
+there. The calibrated-abstention question raised by the decision-margin
+pattern in Section~\ref{sec:results} was never implemented as its own
+mechanism, only observed descriptively, and remains open. The second
+independent holdout result is null, and at $n=92$ with only 4 discordant
+pairs, has limited power to detect an effect of the size seen elsewhere;
+I report it plainly rather than treating the larger, earlier holdout as
+the real result. The trust-lock-in limitation is demonstrated only
+synthetically; I cannot rule out that a different, non-stationary
+real-world deployment would trigger it, and the adaptive-trust study in
+Section~\ref{sec:trust-robustness} only tested two of five originally
+considered candidate designs, since the other three needed either
+additional unjustified parameters or dedicated change-point-detection
+machinery. Finally, the related-work comparison against
+\citet{chowdhury2026proclaim} required me to independently re-verify their
+reported numbers, since an earlier draft of my own research notes had
+mischaracterized their result; I recommend any reader independently check
+numbers from any paper, including this one, before relying on them.
+
+\section{Conclusion}
+
+On RAMDocs, a simple, persistent, gold-blind trust estimator beats
+majority voting, confidence weighting, and evidence-quality weighting,
+and this advantage replicates, imperfectly, and I report the
+imperfection, on an independent holdout. A considerably more elaborate
+multi-round retrieval-and-verification extension does not improve on this
+simple mechanism, and I trace the shortfall to a specific, measurable
+cause, insufficient verification precision across every threshold and
+structural rule tested, not the absence of new evidence or multi-round
+structure by itself. A separate attempt to make the trust estimator more
+adaptive fixes a real synthetic weakness without producing a real-data
+benefit, and introduces a new stability problem of its own. I view the
+honest, localized negative results here as being as valuable as the
+positive one, and release all code, logs, and manifests for full
+reproducibility.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

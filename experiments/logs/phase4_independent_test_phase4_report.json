@@ -1,0 +1,65 @@
+{
+  "per_agent_summary": {
+    "agent_c": {
+      "n": 250,
+      "accuracy": 0.68,
+      "parse_error_rate": 0.0,
+      "mean_gold_coverage": 0.3833333333333333,
+      "mean_latency_s": 10.477990949630737,
+      "total_input_tokens": 259948,
+      "total_output_tokens": 24133,
+      "total_cost_usd": 0.0,
+      "mean_confidence_self_reported": 9.676
+    },
+    "agent_a": {
+      "n": 250,
+      "accuracy": 0.712,
+      "parse_error_rate": 0.0,
+      "mean_gold_coverage": 0.392,
+      "mean_latency_s": 17.38543532848358,
+      "total_input_tokens": 251026,
+      "total_output_tokens": 19710,
+      "total_cost_usd": 0.0,
+      "mean_confidence_self_reported": 8.42
+    },
+    "agent_b": {
+      "n": 250,
+      "accuracy": 0.832,
+      "parse_error_rate": 0.0,
+      "mean_gold_coverage": 0.4686666666666667,
+      "mean_latency_s": 15.823458064079285,
+      "total_input_tokens": 268267,
+      "total_output_tokens": 14680,
+      "total_cost_usd": 0.0,
+      "mean_confidence_self_reported": 9.092
+    }
+  },
+  "complementary_errors": {
+    "n_examples": 250,
+    "individual_accuracy": {
+      "agent_c": 0.68,
+      "agent_a": 0.712,
+      "agent_b": 0.832
+    },
+    "oracle_at_least_one_correct_rate": 0.908,
+    "all_agents_correct_rate": 0.544,
+    "all_agents_claim_agreement_rate": 0.444,
+    "pairwise_error_overlap": {
+      "agent_c_vs_agent_a": {
+        "n_a_wrong": 80,
+        "p_b_also_wrong_given_a_wrong": 0.5375,
+        "claim_agreement_rate": 0.6
+      },
+      "agent_c_vs_agent_b": {
+        "n_a_wrong": 80,
+        "p_b_also_wrong_given_a_wrong": 0.3625,
+        "claim_agreement_rate": 0.612
+      },
+      "agent_a_vs_agent_b": {
+        "n_a_wrong": 72,
+        "p_b_also_wrong_given_a_wrong": 0.4305555555555556,
+        "claim_agreement_rate": 0.612
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "n": 250,
+  "b1_accuracy": 0.744,
+  "mean_gold_coverage": 0.41533333333333194,
+  "n_abstained": 22,
+  "abstention_rate": 0.088,
+  "n_no_majority": 22,
+  "no_majority_rate": 0.088,
+  "n_clear_majority_or_unanimous": 228,
+  "majority_type_counts": {
+    "unanimous": 121,
+    "majority": 107,
+    "no_majority": 22
+  },
+  "individual_accuracy": {
+    "agent_a": 0.712,
+    "agent_b": 0.832,
+    "agent_c": 0.68
+  },
+  "b1_minus_agent_a_llama": 0.03200000000000003,
+  "b1_minus_agent_b_qwen": -0.08799999999999997,
+  "b1_minus_agent_c_gemma": 0.06399999999999995,
+  "confusion_vs_each_agent": {
+    "agent_a": {
+      "agent_a_correct_b1_correct": 166,
+      "agent_a_correct_b1_wrong": 12,
+      "agent_a_wrong_b1_correct": 20,
+      "agent_a_wrong_b1_wrong": 52,
+      "net_gain_over_agent": 8,
+      "implied_accuracy_delta": 0.032
+    },
+    "agent_b": {
+      "agent_b_correct_b1_correct": 180,
+      "agent_b_correct_b1_wrong": 28,
+      "agent_b_wrong_b1_correct": 6,
+      "agent_b_wrong_b1_wrong": 36,
+      "net_gain_over_agent": -22,
+      "implied_accuracy_delta": -0.088
+    },
+    "agent_c": {
+      "agent_c_correct_b1_correct": 160,
+      "agent_c_correct_b1_wrong": 10,
+      "agent_c_wrong_b1_correct": 26,
+      "agent_c_wrong_b1_wrong": 54,
+      "net_gain_over_agent": 16,
+      "implied_accuracy_delta": 0.064
+    }
+  },
+  "n_differs_from_agent": {
+    "agent_a": 61,
+    "agent_b": 56,
+    "agent_c": 56
+  },
+  "n_minority_correct_majority_wrong": 19,
+  "n_qwen_correct_overruled_by_b1": 14,
+  "n_qwen_wrong_rescued_by_b1": 6,
+  "wall_time_s": 0.03212690353393555,
+  "n_new_model_calls": 0,
+  "n_new_nli_calls": 0,
+  "n_new_cost_usd": 0.0,
+  "note_on_cost": "B1 makes zero new LLM or NLI calls -- it re-reads Phase 4 claims and Phase 5 precomputed clusters only. wall_time_s is pure Python bookkeeping over 250 examples."
+}

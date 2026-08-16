@@ -1,0 +1,18 @@
+{
+  "methodology_version": "phase17_v1",
+  "n": 250,
+  "n_record_level_mismatches_vs_frozen_b4": 0,
+  "mismatched_example_ids": [],
+  "reproduced_accuracy": 0.792,
+  "reference_accuracy": 0.792,
+  "accuracy_matches_exactly": true,
+  "reproduced_mean_gold_coverage": 0.4386666666666652,
+  "reference_mean_gold_coverage": 0.4386666666666652,
+  "coverage_matches_exactly": true,
+  "reproduced_no_decision_rate": 0.004,
+  "reference_no_decision_rate": 0.004,
+  "no_decision_rate_matches_exactly": true,
+  "reproduction_successful": true,
+  "n_new_model_calls": 0,
+  "n_new_nli_calls": 0
+}

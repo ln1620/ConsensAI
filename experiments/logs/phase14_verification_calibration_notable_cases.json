@@ -1,0 +1,300 @@
+{
+  "forensic_three_named_cases": {
+    "ramdocs_0294": [
+      {
+        "example_id": "ramdocs_0294",
+        "challenger": "agent_c",
+        "leader": "agent_b",
+        "n_documents": 5,
+        "challenger_actually_correct": false,
+        "leader_actually_correct": true,
+        "rules": {
+          "threshold_p90": {
+            "rule_name": "p90",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          },
+          "threshold_p93": {
+            "rule_name": "p93",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          },
+          "threshold_p95_current": {
+            "rule_name": "p95_current",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          },
+          "threshold_p97": {
+            "rule_name": "p97",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          },
+          "threshold_p99": {
+            "rule_name": "p99",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          },
+          "min_2_docs": {
+            "rule_name": "min_2_supporting_docs",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "insufficient_corroboration",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "no_counter_evidence": {
+            "rule_name": "no_counter_evidence",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_countered",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "margin_0.3": {
+            "rule_name": "margin_0.3",
+            "verdict": "VERIFIED_CHALLENGER",
+            "unresolved_reason": null,
+            "supporting_challenger": [
+              1
+            ],
+            "supporting_leader": []
+          }
+        }
+      }
+    ],
+    "ramdocs_0476": [
+      {
+        "example_id": "ramdocs_0476",
+        "challenger": "agent_a",
+        "leader": "agent_b",
+        "n_documents": 5,
+        "challenger_actually_correct": true,
+        "leader_actually_correct": true,
+        "rules": {
+          "threshold_p90": {
+            "rule_name": "p90",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "threshold_p93": {
+            "rule_name": "p93",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "threshold_p95_current": {
+            "rule_name": "p95_current",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "threshold_p97": {
+            "rule_name": "p97",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "threshold_p99": {
+            "rule_name": "p99",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "min_2_docs": {
+            "rule_name": "min_2_supporting_docs",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "insufficient_corroboration",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "no_counter_evidence": {
+            "rule_name": "no_counter_evidence",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          },
+          "margin_0.3": {
+            "rule_name": "margin_0.3",
+            "verdict": "VERIFIED_LEADER",
+            "unresolved_reason": null,
+            "supporting_challenger": [],
+            "supporting_leader": [
+              2
+            ]
+          }
+        }
+      }
+    ],
+    "ramdocs_0232": [
+      {
+        "example_id": "ramdocs_0232",
+        "challenger": "agent_a",
+        "leader": "agent_b",
+        "n_documents": 2,
+        "challenger_actually_correct": true,
+        "leader_actually_correct": true,
+        "rules": {
+          "threshold_p90": {
+            "rule_name": "p90",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p93": {
+            "rule_name": "p93",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p95_current": {
+            "rule_name": "p95_current",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p97": {
+            "rule_name": "p97",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p99": {
+            "rule_name": "p99",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "min_2_docs": {
+            "rule_name": "min_2_supporting_docs",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "no_counter_evidence": {
+            "rule_name": "no_counter_evidence",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_countered",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "margin_0.3": {
+            "rule_name": "margin_0.3",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          }
+        }
+      },
+      {
+        "example_id": "ramdocs_0232",
+        "challenger": "agent_c",
+        "leader": "agent_b",
+        "n_documents": 1,
+        "challenger_actually_correct": false,
+        "leader_actually_correct": true,
+        "rules": {
+          "threshold_p90": {
+            "rule_name": "p90",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p93": {
+            "rule_name": "p93",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p95_current": {
+            "rule_name": "p95_current",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p97": {
+            "rule_name": "p97",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "threshold_p99": {
+            "rule_name": "p99",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "min_2_docs": {
+            "rule_name": "min_2_supporting_docs",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "no_counter_evidence": {
+            "rule_name": "no_counter_evidence",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_countered",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          },
+          "margin_0.3": {
+            "rule_name": "margin_0.3",
+            "verdict": "UNRESOLVED",
+            "unresolved_reason": "weak_or_neutral",
+            "supporting_challenger": [],
+            "supporting_leader": []
+          }
+        }
+      }
+    ]
+  }
+}

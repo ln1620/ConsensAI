@@ -1,0 +1,462 @@
+{
+  "minority_correct_majority_wrong": [
+    {
+      "example_id": "ramdocs_0003",
+      "minority_agent": "agent_b",
+      "minority_claim": "AFL",
+      "b1_claim": "Ryan Davis",
+      "gold_answers": [
+        "AFL"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0020",
+      "minority_agent": "agent_c",
+      "minority_claim": "Fontbonne Academy",
+      "b1_claim": "University",
+      "gold_answers": [
+        "academy"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "minority_agent": "agent_b",
+      "minority_claim": "David S. Ware",
+      "b1_claim": "John Coltrane",
+      "gold_answers": [
+        "David S. Ware"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "minority_agent": "agent_b",
+      "minority_claim": "Best Coast",
+      "b1_claim": "Bethany Cosentino",
+      "gold_answers": [
+        "Best Coast"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0067",
+      "minority_agent": "agent_c",
+      "minority_claim": "Joe Boyd",
+      "b1_claim": "Elton John",
+      "gold_answers": [
+        "Joe Boyd"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0097",
+      "minority_agent": "agent_b",
+      "minority_claim": "footballer",
+      "b1_claim": "Cameron Murray",
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0104",
+      "minority_agent": "agent_b",
+      "minority_claim": "3 July 1750",
+      "b1_claim": "12 December 1750",
+      "gold_answers": [
+        "3 July 1750",
+        "3 September 1717"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "minority_agent": "agent_b",
+      "minority_claim": "instructor of physics",
+      "b1_claim": "John Hartley Williams",
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "minority_agent": "agent_b",
+      "minority_claim": "Badminton player",
+      "b1_claim": "Kim So-yeong",
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0164",
+      "minority_agent": "agent_b",
+      "minority_claim": "operatic mezzo-soprano",
+      "b1_claim": "Christa Mayer",
+      "gold_answers": [
+        "Operatic mezzo-soprano",
+        "Painter and artist"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0229",
+      "minority_agent": "agent_a",
+      "minority_claim": "24 February 1919",
+      "b1_claim": "12 March 1920",
+      "gold_answers": [
+        "24 February 1919",
+        "March 4, 1918"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "minority_agent": "agent_b",
+      "minority_claim": "American chef",
+      "b1_claim": "Jon Hill (chef)",
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0250",
+      "minority_agent": "agent_a",
+      "minority_claim": "Bob Evans",
+      "b1_claim": "Kevin Mitchell",
+      "gold_answers": [
+        "Bob Evans",
+        "Mark Wills"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "minority_agent": "agent_b",
+      "minority_claim": "drama",
+      "b1_claim": "Comedy",
+      "gold_answers": [
+        "Drama",
+        "Documentary film"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0309",
+      "minority_agent": "agent_c",
+      "minority_claim": "Vocal Cord Dysfunction",
+      "b1_claim": "VCD",
+      "gold_answers": [
+        "Vibrational circular dichroism",
+        "Voice command device",
+        "Vocal cord dysfunction"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "minority_agent": "agent_b",
+      "minority_claim": "conservative",
+      "b1_claim": "Fascism",
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "minority_agent": "agent_b",
+      "minority_claim": "1,417",
+      "b1_claim": "1,637",
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "minority_agent": "agent_b",
+      "minority_claim": "1,971",
+      "b1_claim": "9,117",
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0496",
+      "minority_agent": "agent_b",
+      "minority_claim": "Honduras",
+      "b1_claim": "Canada Supreme Electoral Tribunal",
+      "gold_answers": [
+        "Brazil",
+        "Republic of Honduras",
+        "Guatemala"
+      ]
+    }
+  ],
+  "qwen_correct_overruled_by_b1": [
+    {
+      "example_id": "ramdocs_0003",
+      "qwen_claim": "AFL",
+      "b1_claim": "Ryan Davis",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "AFL"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "qwen_claim": "David S. Ware",
+      "b1_claim": "John Coltrane",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "David S. Ware"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "qwen_claim": "Best Coast",
+      "b1_claim": "Bethany Cosentino",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Best Coast"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0097",
+      "qwen_claim": "footballer",
+      "b1_claim": "Cameron Murray",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0104",
+      "qwen_claim": "3 July 1750",
+      "b1_claim": "12 December 1750",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "3 July 1750",
+        "3 September 1717"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "qwen_claim": "instructor of physics",
+      "b1_claim": "John Hartley Williams",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "qwen_claim": "Badminton player",
+      "b1_claim": "Kim So-yeong",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0164",
+      "qwen_claim": "operatic mezzo-soprano",
+      "b1_claim": "Christa Mayer",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Operatic mezzo-soprano",
+        "Painter and artist"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "qwen_claim": "American chef",
+      "b1_claim": "Jon Hill (chef)",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "qwen_claim": "drama",
+      "b1_claim": "Comedy",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Drama",
+        "Documentary film"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "qwen_claim": "conservative",
+      "b1_claim": "Fascism",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "qwen_claim": "1,417",
+      "b1_claim": "1,637",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "qwen_claim": "1,971",
+      "b1_claim": "9,117",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0496",
+      "qwen_claim": "Honduras",
+      "b1_claim": "Canada Supreme Electoral Tribunal",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Brazil",
+        "Republic of Honduras",
+        "Guatemala"
+      ]
+    }
+  ],
+  "qwen_wrong_rescued_by_b1": [
+    {
+      "example_id": "ramdocs_0144",
+      "qwen_claim": "835",
+      "b1_claim": "681",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "681",
+        "2,355"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0324",
+      "qwen_claim": "diving",
+      "b1_claim": "gymnastics",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Artistic gymnastics",
+        "Bowling",
+        "SAT testing"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0350",
+      "qwen_claim": "Salem, Massachusetts",
+      "b1_claim": "Raymond, New Hampshire",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Raymond, New Hampshire",
+        "Stoneham, Massachusetts",
+        "Contoocook Village"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0390",
+      "qwen_claim": "8,734",
+      "b1_claim": "8,930",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "8,930 people",
+        "8,695 people",
+        "11,947"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0450",
+      "qwen_claim": "1979",
+      "b1_claim": "1980",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1980",
+        "2010",
+        "1989"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0458",
+      "qwen_claim": "2 August 1848",
+      "b1_claim": "1848",
+      "winning_cluster": [
+        "agent_a",
+        "agent_b"
+      ],
+      "gold_answers": [
+        "1 August 1848",
+        "2 December 1848",
+        "23 September 1854"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "strongest_challenger_supported": {
+    "sequence_position": 152,
+    "example_id": "ramdocs_0294",
+    "challenger": "agent_c",
+    "leader": "agent_b",
+    "cited_by_challenger": [
+      0,
+      4
+    ],
+    "cited_by_leader": [
+      0
+    ],
+    "already_cited_filtered": [
+      0,
+      4
+    ],
+    "new_evidence_pool": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "scored_documents": [
+      {
+        "doc_index": 1,
+        "entailment_vs_challenger": 0.9755066633224487,
+        "contradiction_vs_challenger": 0.0027676040772348642,
+        "entailment_vs_leader": 0.3058805465698242,
+        "contradiction_vs_leader": 0.25520655512809753
+      },
+      {
+        "doc_index": 2,
+        "entailment_vs_challenger": 0.004539039451628923,
+        "contradiction_vs_challenger": 0.9517189860343933,
+        "entailment_vs_leader": 0.00012209877604618669,
+        "contradiction_vs_leader": 0.0011807535775005817
+      },
+      {
+        "doc_index": 3,
+        "entailment_vs_challenger": 0.06316587328910828,
+        "contradiction_vs_challenger": 0.9154496192932129,
+        "entailment_vs_leader": 0.019283613190054893,
+        "contradiction_vs_leader": 0.6881312727928162
+      },
+      {
+        "doc_index": 5,
+        "entailment_vs_challenger": 0.0030357635114341974,
+        "contradiction_vs_challenger": 0.011863598600029945,
+        "entailment_vs_leader": 0.06457269936800003,
+        "contradiction_vs_leader": 0.7325724363327026
+      },
+      {
+        "doc_index": 6,
+        "entailment_vs_challenger": 0.0001994653866859153,
+        "contradiction_vs_challenger": 0.00031441543251276016,
+        "entailment_vs_leader": 0.0003441332373768091,
+        "contradiction_vs_leader": 0.00029804144287481904
+      }
+    ],
+    "challenger_claim": "Andrew McFarlane",
+    "leader_claim": "Judge",
+    "n_documents_total": 7
+  },
+  "strongest_leader_supported": {
+    "sequence_position": 239,
+    "example_id": "ramdocs_0476",
+    "challenger": "agent_a",
+    "leader": "agent_b",
+    "cited_by_challenger": [
+      3,
+      4
+    ],
+    "cited_by_leader": [
+      0,
+      1
+    ],
+    "already_cited_filtered": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "new_evidence_pool": [
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "scored_documents": [
+      {
+        "doc_index": 2,
+        "entailment_vs_challenger": 0.11368723213672638,
+        "contradiction_vs_challenger": 0.8206830024719238,
+        "entailment_vs_leader": 0.9888777136802673,
+        "contradiction_vs_leader": 0.0012504071928560734
+      },
+      {
+        "doc_index": 5,
+        "entailment_vs_challenger": 2.764917917374987e-05,
+        "contradiction_vs_challenger": 0.9989457726478577,
+        "entailment_vs_leader": 3.573469803086482e-05,
+        "contradiction_vs_leader": 0.997283935546875
+      },
+      {
+        "doc_index": 6,
+        "entailment_vs_challenger": 0.00032460331567563117,
+        "contradiction_vs_challenger": 0.9319538474082947,
+        "entailment_vs_leader": 0.00019003651686944067,
+        "contradiction_vs_leader": 0.9870538115501404
+      },
+      {
+        "doc_index": 7,
+        "entailment_vs_challenger": 0.001723032328300178,
+        "contradiction_vs_challenger": 0.0024987049400806427,
+        "entailment_vs_leader": 0.001199923106469214,
+        "contradiction_vs_leader": 0.0027315658517181873
+      },
+      {
+        "doc_index": 8,
+        "entailment_vs_challenger": 0.0002986710169352591,
+        "contradiction_vs_challenger": 0.015079814940690994,
+        "entailment_vs_leader": 0.00029479191289283335,
+        "contradiction_vs_leader": 0.014038965106010437
+      }
+    ],
+    "challenger_claim": "1874",
+    "leader_claim": "1872",
+    "n_documents_total": 9
+  },
+  "strongest_neutral_or_irrelevant": {
+    "sequence_position": 123,
+    "example_id": "ramdocs_0232",
+    "challenger": "agent_c",
+    "leader": "agent_b",
+    "cited_by_challenger": [
+      0,
+      1,
+      2
+    ],
+    "cited_by_leader": [
+      1
+    ],
+    "already_cited_filtered": [
+      0,
+      1,
+      2
+    ],
+    "new_evidence_pool": [
+      3
+    ],
+    "scored_documents": [
+      {
+        "doc_index": 3,
+        "entailment_vs_challenger": 5.0972266762983054e-05,
+        "contradiction_vs_challenger": 0.956631064414978,
+        "entailment_vs_leader": 2.8770491553586908e-05,
+        "contradiction_vs_leader": 0.004541971255093813
+      }
+    ],
+    "challenger_claim": "Jason Atkinson",
+    "leader_claim": "Republican",
+    "n_documents_total": 4
+  },
+  "sample_no_new_evidence_example_ids": [
+    "ramdocs_0027",
+    "ramdocs_0034",
+    "ramdocs_0056",
+    "ramdocs_0064",
+    "ramdocs_0073",
+    "ramdocs_0195",
+    "ramdocs_0195",
+    "ramdocs_0200",
+    "ramdocs_0243",
+    "ramdocs_0259"
+  ],
+  "diagnostic_top_positive_deltas": [
+    {
+      "example_id": "ramdocs_0294",
+      "challenger": "agent_c",
+      "phase8_original_score": 0.0008415589109063148,
+      "phase11_new_max_entailment": 0.9755066633224487,
+      "delta": 0.9746651044115424
+    },
+    {
+      "example_id": "ramdocs_0297",
+      "challenger": "agent_a",
+      "phase8_original_score": 0.0002554433885961771,
+      "phase11_new_max_entailment": 0.9736044406890869,
+      "delta": 0.9733489973004907
+    },
+    {
+      "example_id": "ramdocs_0338",
+      "challenger": "agent_a",
+      "phase8_original_score": 0.0002757186011876911,
+      "phase11_new_max_entailment": 0.9417755603790283,
+      "delta": 0.9414998417778406
+    },
+    {
+      "example_id": "ramdocs_0273",
+      "challenger": "agent_a",
+      "phase8_original_score": 0.026677513495087624,
+      "phase11_new_max_entailment": 0.9654526710510254,
+      "delta": 0.9387751575559378
+    },
+    {
+      "example_id": "ramdocs_0115",
+      "challenger": "agent_c",
+      "phase8_original_score": 0.01613624021410942,
+      "phase11_new_max_entailment": 0.9442558288574219,
+      "delta": 0.9281195886433125
+    }
+  ],
+  "diagnostic_top_negative_deltas": [
+    {
+      "example_id": "ramdocs_0272",
+      "challenger": "agent_a",
+      "phase8_original_score": 0.9968973398208618,
+      "phase11_new_max_entailment": 0.0023871164303272963,
+      "delta": -0.9945102233905345
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "challenger": "agent_c",
+      "phase8_original_score": 0.9935778379440308,
+      "phase11_new_max_entailment": 0.00020029603911098093,
+      "delta": -0.9933775419049198
+    },
+    {
+      "example_id": "ramdocs_0308",
+      "challenger": "agent_a",
+      "phase8_original_score": 0.9917089343070984,
+      "phase11_new_max_entailment": 0.0008959335973486304,
+      "delta": -0.9908130007097498
+    },
+    {
+      "example_id": "ramdocs_0116",
+      "challenger": "agent_c",
+      "phase8_original_score": 0.9672074913978577,
+      "phase11_new_max_entailment": 0.0052216434851288795,
+      "delta": -0.9619858479127288
+    },
+    {
+      "example_id": "ramdocs_0423",
+      "challenger": "agent_c",
+      "phase8_original_score": 0.9609724283218384,
+      "phase11_new_max_entailment": 0.006432580295950174,
+      "delta": -0.9545398480258882
+    }
+  ]
+}

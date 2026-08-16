@@ -1,0 +1,38 @@
+{
+  "methodology_version": "phase16_v1",
+  "n": 150,
+  "n_unused_ids_total": 150,
+  "n_missing_from_holdout": 0,
+  "b1_accuracy": 0.7333333333333333,
+  "b1_accuracy_wilson_95ci": [
+    0.6573840257093969,
+    0.7976294426892675
+  ],
+  "b4_accuracy": 0.7733333333333333,
+  "b4_accuracy_wilson_95ci": [
+    0.6999966119167443,
+    0.8330191653502627
+  ],
+  "individual_accuracy": {
+    "agent_a": 0.66,
+    "agent_b": 0.82,
+    "agent_c": 0.7066666666666667
+  },
+  "b4_minus_b1": 0.040000000000000036,
+  "b4_minus_each_agent": {
+    "agent_a": 0.11333333333333329,
+    "agent_b": -0.046666666666666634,
+    "agent_c": 0.06666666666666665
+  },
+  "b4_vs_b1_discordant_pairs": {
+    "a_rescues": 6,
+    "b_regressions": 0
+  },
+  "b4_vs_b1_exact_mcnemar_two_sided_p_value": 0.03125,
+  "final_trust": {
+    "agent_a": 0.6578947368421053,
+    "agent_b": 0.8157894736842105,
+    "agent_c": 0.7039473684210527
+  },
+  "note_on_significance": "n=150, discordant pairs=6 -- small-sample exact McNemar test; do not over-interpret a single holdout run of this size as a strong significance claim."
+}

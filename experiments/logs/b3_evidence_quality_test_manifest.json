@@ -1,0 +1,26 @@
+{
+  "experiment_name": "b3_evidence_quality",
+  "created_at": "2026-08-12T23:27:06.192113+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "methodology_version": "w_i = Entailment(E_i, c_i) only (SourceCredibility/Freshness not computable from RAMDocs; R_i(t) out of Phase 8 scope by design) -- see Phase 8 report",
+  "nli_model": "cross-encoder/nli-deberta-v3-base",
+  "nli_snapshot": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "agent_priority_order_tiebreak_only": [
+    "agent_a",
+    "agent_b",
+    "agent_c"
+  ],
+  "strongest_agent_for_comparison": "agent_b",
+  "input_files_sha256": {
+    "phase4_agent_a": "712c4daffb892c0e48d25fe19d37976c71cee32d3d694a25debf8a39a82a7070",
+    "phase4_agent_b": "9a219fcf3ed5eec39024274e3708d980195e93e58eec3523b7aedb7057e5aeeb",
+    "phase4_agent_c": "e0d53af0de5b756d56bf0c43c611da36c805d45e2d4a538dbc94393be73fa42b",
+    "phase5_clustering": "514f7056f51d2d4fd42c3e504f593252ebb974fb37ef5b355bfbc71902506e92",
+    "b1_majority_vote": "44959278bb62b6fc368429df1bb213197b13ef73b24e2bdcab9cfa8f6e813642",
+    "b2_confidence_weighted": "6ff8681adef23b3ac2e651fdaebfb6724e2549d9f460767101a8ecbaa207f016",
+    "ramdocs_test": "c67f699c97349f00cf1bd08d1dbf8ca1d0cc38c306715c93a10a4f961dcf28b7"
+  },
+  "output_file": "experiments/logs/b3_evidence_quality_test.jsonl"
+}

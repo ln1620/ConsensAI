@@ -1,0 +1,22 @@
+{
+  "experiment_name": "phase16_independent_holdout",
+  "created_at": "2026-08-13T14:07:57.118798+00:00",
+  "git_commit": null,
+  "python_version": "3.10.12",
+  "platform": "macOS-15.7.7-arm64-arm-64bit",
+  "trust_algorithm": "Beta(1,1) posterior mean, no decay, cold start at 0.5 -- IDENTICAL to Phase 9 TrustStore",
+  "b4_decision_rule": "compute_b4_decision imported unchanged from consensai.baselines.persistent_trust",
+  "b1_decision_rule": "compute_b1_decision imported unchanged from consensai.baselines.majority_vote",
+  "sequence_order": "sorted(example_id), deterministic",
+  "holdout_source": "data/ramdocs/splits_seed42.json unused_ids -- 0 prior appearances in any Phase 1-15 artifact",
+  "n_new_model_calls": "450 (Phase 4-identical independent-agent calls over the holdout)",
+  "n_new_nli_calls": "clustering calls over the holdout, Phase 5-identical",
+  "tuning_after_holdout_evaluation": "NONE -- this script computes B1/B4 exactly once and does not rerun with different parameters",
+  "input_files_sha256": {
+    "holdout_agent_a": "db78d9c4c31f631f609f7629c9dbbec261a2eccf7cf3c385f5e1cef2c2fee69c",
+    "holdout_agent_b": "06a56de32a18990ca2af8f2f79356eaa28200be2d94eb777be3f86ad6e0f5798",
+    "holdout_agent_c": "677194d687c9314da48fb64a3c4abac2bc45ccb0044d08f78e165cfe6c1859b6"
+  },
+  "split_file_sha256": "f1fd4fa3da5b184ff51be61cc61ef79aa4f366cf42a1dd511a4e109b85cbcb18",
+  "output_file": "experiments/logs/phase16_independent_holdout.jsonl"
+}

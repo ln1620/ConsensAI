@@ -1,0 +1,2363 @@
+{
+  "minority_wins_by_evidence": [
+    {
+      "example_id": "ramdocs_0004",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "1856",
+      "minority_evidence_scores": {
+        "agent_c": 0.00456849904730916
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0023280042223632336,
+        "agent_b": 7.643605931662023e-05
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "1856"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0015",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Chess",
+      "minority_evidence_scores": {
+        "agent_c": 0.0015809850301593542
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00033981906017288566,
+        "agent_b": 0.0003281236276961863
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Football"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "David S. Ware",
+      "minority_evidence_scores": {
+        "agent_b": 0.9371885657310486
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.007514714729040861,
+        "agent_c": 0.007514743134379387
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "David S. Ware"
+      ],
+      "b1_would_have_picked": "John Coltrane"
+    },
+    {
+      "example_id": "ramdocs_0025",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Democratic Party",
+      "minority_evidence_scores": {
+        "agent_c": 0.9173442721366882
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.550925076007843,
+        "agent_b": 0.0002847342111635953
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Republican"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0064",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Forward",
+      "minority_evidence_scores": {
+        "agent_a": 0.0023039658553898335
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.0009438429260626435,
+        "agent_c": 0.0009438429260626435
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Defender"
+      ],
+      "b1_would_have_picked": "Defender"
+    },
+    {
+      "example_id": "ramdocs_0067",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Joe Boyd",
+      "minority_evidence_scores": {
+        "agent_c": 0.00865687895566225
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.000341265753377229,
+        "agent_b": 0.0003412659280002117
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Joe Boyd"
+      ],
+      "b1_would_have_picked": "Elton John"
+    },
+    {
+      "example_id": "ramdocs_0081",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "1850",
+      "minority_evidence_scores": {
+        "agent_a": 0.01531821209937334
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.0009759677923284471,
+        "agent_c": 0.0014745427761226892
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "1912"
+      ],
+      "b1_would_have_picked": "1912"
+    },
+    {
+      "example_id": "ramdocs_0086",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Pier Paolo Crescenzi",
+      "minority_evidence_scores": {
+        "agent_c": 0.000998372328467667
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0004290632496122271,
+        "agent_b": 0.0004290632496122271
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Cardinal"
+      ],
+      "b1_would_have_picked": "Cardinal"
+    },
+    {
+      "example_id": "ramdocs_0094",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Scottish poet",
+      "minority_evidence_scores": {
+        "agent_b": 0.6069009304046631
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0023290924727916718,
+        "agent_c": 0.0023290924727916718
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "A film"
+      ],
+      "b1_would_have_picked": "The Great McGonagall"
+    },
+    {
+      "example_id": "ramdocs_0111",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "1900",
+      "minority_evidence_scores": {
+        "agent_a": 0.08863731473684311
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.002687927335500717,
+        "agent_c": 0.0569024458527565
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "1898",
+        "1855"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0115",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "The Squeeze (1977 film)",
+      "minority_evidence_scores": {
+        "agent_c": 0.01613624021410942
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00455815251916647,
+        "agent_b": 0.00455815251916647
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "gangster thriller",
+        "comedy film"
+      ],
+      "b1_would_have_picked": "gangster thriller"
+    },
+    {
+      "example_id": "ramdocs_0116",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Jack Snow",
+      "minority_evidence_scores": {
+        "agent_c": 0.9672074913978577
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.4165688455104828,
+        "agent_b": 0.0012833973160013556
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Baseball",
+        "American football"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0145",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "underwear manufacturer",
+      "minority_evidence_scores": {
+        "agent_b": 0.004639396443963051
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 4.881551649305038e-05,
+        "agent_c": 0.000256142026046291
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Porcelain-headed bisque dolls",
+        "Underwear manufacturers"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0148",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "1600 AM",
+      "minority_evidence_scores": {
+        "agent_c": 0.08118151873350143
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0006597560131922364,
+        "agent_b": 0.0006597560131922364
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Spanish Tropical",
+        "Spanish Top 40/CHR"
+      ],
+      "b1_would_have_picked": "Spanish Tropical"
+    },
+    {
+      "example_id": "ramdocs_0176",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Brian Molko",
+      "minority_evidence_scores": {
+        "agent_c": 0.016376715153455734
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 8.184876787709072e-05,
+        "agent_b": 0.0028144174721091986
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Placebo",
+        "Sandra Bernhard"
+      ],
+      "b1_would_have_picked": "Placebo"
+    },
+    {
+      "example_id": "ramdocs_0190",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "24th Rifle Division",
+      "minority_evidence_scores": {
+        "agent_a": 0.00016401716857217252
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00014543836005032063,
+        "agent_c": 0.00015543941117357463
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "July 26, 1918",
+        "November 1990"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Boca Juniors",
+      "minority_evidence_scores": {
+        "agent_c": 0.00019068532856181264
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 9.414117084816098e-05,
+        "agent_b": 0.00013765657786279917
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0202",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Show of Hands",
+      "minority_evidence_scores": {
+        "agent_a": 0.0007737000123597682
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00012896893895231187,
+        "agent_c": 0.00012896893895231187
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Roxy Music",
+        "Show of Hands"
+      ],
+      "b1_would_have_picked": "Roxy Music"
+    },
+    {
+      "example_id": "ramdocs_0207",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Quicksand",
+      "minority_evidence_scores": {
+        "agent_a": 0.0004743620229419321
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00010558238136582077,
+        "agent_c": 0.00010558238136582077
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Brad",
+        "Quicksand"
+      ],
+      "b1_would_have_picked": "Brad"
+    },
+    {
+      "example_id": "ramdocs_0223",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "General Schultz",
+      "minority_evidence_scores": {
+        "agent_a": 0.13196034729480743
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.02494390495121479,
+        "agent_c": 0.02494390495121479
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Generalmajor",
+        "Lieutenant general"
+      ],
+      "b1_would_have_picked": "Generalmajor"
+    },
+    {
+      "example_id": "ramdocs_0225",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Striker",
+      "minority_evidence_scores": {
+        "agent_c": 0.08444104343652725
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00010754778486443684,
+        "agent_b": 1.3089949788991362e-05
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Defensive Midfielder",
+        "Winger"
+      ],
+      "b1_would_have_picked": "Defensive Midfielder"
+    },
+    {
+      "example_id": "ramdocs_0227",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Jejomar Binay Jr.",
+      "minority_evidence_scores": {
+        "agent_a": 0.9512627720832825
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.9376041293144226,
+        "agent_c": 0.003772432217374444
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Hilario Davide Jr",
+        "Jejomar Binay"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0229",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "24 February 1919",
+      "minority_evidence_scores": {
+        "agent_a": 0.05628024414181709
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00013819194282405078,
+        "agent_c": 0.00044132774928584695
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "24 February 1919",
+        "March 4, 1918"
+      ],
+      "b1_would_have_picked": "12 March 1920"
+    },
+    {
+      "example_id": "ramdocs_0232",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Jason Atkinson",
+      "minority_evidence_scores": {
+        "agent_c": 0.1205170527100563
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0006423044251278043,
+        "agent_b": 0.00017813584418036044
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Democrat",
+        "Republican"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Oxford University Cycling Club",
+      "minority_evidence_scores": {
+        "agent_a": 0.0006636222242377698
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.0002484514843672514,
+        "agent_c": 0.0002379385259700939
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Chess",
+        "Cycling"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0258",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Edmund Brockman, born October 22, 1828",
+      "minority_evidence_scores": {
+        "agent_c": 0.9866516590118408
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.16226814687252045,
+        "agent_b": 0.16226814687252045
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "22 October 1828",
+        "28 April 1882"
+      ],
+      "b1_would_have_picked": "22 October 1828"
+    },
+    {
+      "example_id": "ramdocs_0268",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Film",
+      "minority_evidence_scores": {
+        "agent_a": 0.15794895589351654
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.0,
+        "agent_c": 0.027661047875881195
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Thriller film",
+        "Death metal band"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0272",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Vice Admiral",
+      "minority_evidence_scores": {
+        "agent_a": 0.9968973398208618
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.02921992354094982,
+        "agent_c": 0.3109980821609497
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Rear admiral",
+        "Vice Admiral"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0274",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Belorechensky Municipal District",
+      "minority_evidence_scores": {
+        "agent_b": 0.9919874668121338
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00011817334598163143,
+        "agent_c": 0.9909746050834656
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "An administrative district",
+        "A coal mine"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "racing",
+      "minority_evidence_scores": {
+        "agent_b": 0.00036250639823265374
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 9.120422328123823e-05,
+        "agent_c": 0.0
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Football",
+        "Racing driving"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0305",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "31 May 1599",
+      "minority_evidence_scores": {
+        "agent_b": 0.00026618820265866816
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 4.4211108615854755e-05,
+        "agent_c": 4.4211108615854755e-05
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "28 March 1613",
+        "31 May 1599",
+        "5 November 1641"
+      ],
+      "b1_would_have_picked": "28 March 1613"
+    },
+    {
+      "example_id": "ramdocs_0316",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "1949 film",
+      "minority_evidence_scores": {
+        "agent_c": 0.00019156618509441614
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 2.9794182410114445e-05,
+        "agent_b": 0.00014200502482708544
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Comedy film",
+        "Documentary film",
+        "Romantic Comedy"
+      ],
+      "b1_would_have_picked": "Romantic Comedy"
+    },
+    {
+      "example_id": "ramdocs_0331",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Wang Peng was born on January 24, 1993",
+      "minority_evidence_scores": {
+        "agent_c": 0.9959712624549866
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.8626001477241516,
+        "agent_b": 0.026408560574054718
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "24 January 1993",
+        "16 November 1997",
+        "1978"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0348",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "1982 Lebanon War",
+      "minority_evidence_scores": {
+        "agent_a": 0.00022347745834849775
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00010880099580390379,
+        "agent_c": 0.00020882271928712726
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Italo-Turkish War",
+        "World War II",
+        "1982 Lebanon War"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0350",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Salem, Massachusetts",
+      "minority_evidence_scores": {
+        "agent_b": 0.009226187132298946
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0015264940448105335,
+        "agent_c": 0.0015264940448105335
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Raymond, New Hampshire",
+        "Stoneham, Massachusetts",
+        "Contoocook Village"
+      ],
+      "b1_would_have_picked": "Raymond, New Hampshire"
+    },
+    {
+      "example_id": "ramdocs_0351",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "1985",
+      "minority_evidence_scores": {
+        "agent_c": 0.10420946031808853
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.002072906121611595,
+        "agent_b": 0.002072912873700261
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "1963",
+        "1964 to 1982",
+        "2006"
+      ],
+      "b1_would_have_picked": "1963"
+    },
+    {
+      "example_id": "ramdocs_0354",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Joe Cocker",
+      "minority_evidence_scores": {
+        "agent_a": 0.0529492162168026
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00010628526797518134,
+        "agent_c": 0.00010276967805111781
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "The Beatles",
+        "Joe Cocker",
+        "Lu Elliott"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Keith Jennings (Basketball)",
+      "minority_evidence_scores": {
+        "agent_c": 0.9935778379440308
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.017136085778474808,
+        "agent_b": 0.05960424616932869
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Football",
+        "Basketball",
+        "Cricket"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0390",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "8,734",
+      "minority_evidence_scores": {
+        "agent_b": 0.2820499539375305
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.023727288469672203,
+        "agent_c": 0.023727288469672203
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "8,930 people",
+        "8,695 people",
+        "11,947"
+      ],
+      "b1_would_have_picked": "8,930"
+    },
+    {
+      "example_id": "ramdocs_0409",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "1,624",
+      "minority_evidence_scores": {
+        "agent_c": 0.005249306559562683
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0008580979774706066,
+        "agent_b": 0.0008959787664934993
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "1,624",
+        "48",
+        "255 people"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0423",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Donald Macdonell (1862\u20131911)",
+      "minority_evidence_scores": {
+        "agent_c": 0.9609724283218384
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00036854020436294377,
+        "agent_b": 0.00036854020436294377
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "July 2, 1849",
+        "January 17, 1778",
+        "1862"
+      ],
+      "b1_would_have_picked": "January 17, 1778"
+    },
+    {
+      "example_id": "ramdocs_0429",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1786",
+      "minority_evidence_scores": {
+        "agent_b": 0.013657832518219948
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.00019104538660030812,
+        "agent_c": 0.0020386206451803446
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "1786",
+        "11 April 1834",
+        "19 April 1918"
+      ],
+      "b1_would_have_picked": "1834"
+    },
+    {
+      "example_id": "ramdocs_0443",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Album",
+      "minority_evidence_scores": {
+        "agent_c": 0.6233533620834351
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.012113013304769993,
+        "agent_b": 0.007713266648352146
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Reggae",
+        "Brawler action-adventure",
+        "Thriller-comedy-romance hybrid"
+      ],
+      "b1_would_have_picked": "Reggae"
+    },
+    {
+      "example_id": "ramdocs_0450",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1979",
+      "minority_evidence_scores": {
+        "agent_b": 0.005960279144346714
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.005117867141962051,
+        "agent_c": 0.0
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "1980",
+        "2010",
+        "1989"
+      ],
+      "b1_would_have_picked": "1980"
+    },
+    {
+      "example_id": "ramdocs_0451",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Thomas Preljubovi\u0107",
+      "minority_evidence_scores": {
+        "agent_a": 0.04171287268400192
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.0013573664473369718,
+        "agent_c": 0.013276580721139908
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "John II Orsini",
+        "John VIII Palaiologos",
+        "Andronikos III Palaiologos"
+      ],
+      "b1_would_have_picked": "John II Orsini"
+    },
+    {
+      "example_id": "ramdocs_0462",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Frederick Groves, born January 13, 1891",
+      "minority_evidence_scores": {
+        "agent_c": 0.9938107132911682
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.08302062749862671,
+        "agent_b": 0.08302062749862671
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "13 January 1891",
+        "6 May 1892",
+        "January 28, 1924"
+      ],
+      "b1_would_have_picked": "13 January 1891"
+    },
+    {
+      "example_id": "ramdocs_0470",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "Hudsonville, Michigan",
+      "minority_evidence_scores": {
+        "agent_a": 0.00025961731444112957
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 7.690527127124369e-05,
+        "agent_c": 7.690527127124369e-05
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Fulton, Illinois, USA",
+        "Hudsonville, Michigan",
+        "Barrie, Ontario, Canada"
+      ],
+      "b1_would_have_picked": "Fulton, Illinois"
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "minority_cluster": [
+        "agent_c"
+      ],
+      "minority_claim": "Chesapeake High School, Baltimore County",
+      "minority_evidence_scores": {
+        "agent_c": 0.2809051275253296
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_b"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.03185693919658661,
+        "agent_b": 0.028277026489377022
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "Baltimore County, Maryland",
+        "Chesapeake, Ohio",
+        "Anne Arundel County"
+      ],
+      "b1_would_have_picked": ""
+    },
+    {
+      "example_id": "ramdocs_0496",
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Honduras",
+      "minority_evidence_scores": {
+        "agent_b": 0.00048637110739946365
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_a": 0.0,
+        "agent_c": 0.00010468471009517089
+      },
+      "b3_correct": true,
+      "gold_answers": [
+        "Brazil",
+        "Republic of Honduras",
+        "Guatemala"
+      ],
+      "b1_would_have_picked": "Canada Supreme Electoral Tribunal"
+    },
+    {
+      "example_id": "ramdocs_0497",
+      "minority_cluster": [
+        "agent_a"
+      ],
+      "minority_claim": "1715",
+      "minority_evidence_scores": {
+        "agent_a": 0.0004076074401382357
+      },
+      "majority_agents": [
+        "agent_b",
+        "agent_c"
+      ],
+      "majority_evidence_scores": {
+        "agent_b": 0.00026245389017276466,
+        "agent_c": 0.0003144135989714414
+      },
+      "b3_correct": false,
+      "gold_answers": [
+        "First Period",
+        "1860s, Italianate style",
+        "1870s-1880s"
+      ],
+      "b1_would_have_picked": ""
+    }
+  ],
+  "b3_beats_b1": [
+    "ramdocs_0004",
+    "ramdocs_0023",
+    "ramdocs_0067",
+    "ramdocs_0145",
+    "ramdocs_0152",
+    "ramdocs_0227",
+    "ramdocs_0229",
+    "ramdocs_0244",
+    "ramdocs_0268",
+    "ramdocs_0269",
+    "ramdocs_0272",
+    "ramdocs_0288",
+    "ramdocs_0348",
+    "ramdocs_0354",
+    "ramdocs_0409",
+    "ramdocs_0496"
+  ],
+  "b3_loses_to_b1": [
+    "ramdocs_0064",
+    "ramdocs_0081",
+    "ramdocs_0086",
+    "ramdocs_0115",
+    "ramdocs_0148",
+    "ramdocs_0176",
+    "ramdocs_0223",
+    "ramdocs_0225",
+    "ramdocs_0258",
+    "ramdocs_0316",
+    "ramdocs_0350",
+    "ramdocs_0351",
+    "ramdocs_0390",
+    "ramdocs_0443",
+    "ramdocs_0447",
+    "ramdocs_0450",
+    "ramdocs_0451",
+    "ramdocs_0458",
+    "ramdocs_0462"
+  ],
+  "b3_beats_b2": [
+    "ramdocs_0004",
+    "ramdocs_0023",
+    "ramdocs_0067",
+    "ramdocs_0075",
+    "ramdocs_0145",
+    "ramdocs_0227",
+    "ramdocs_0229",
+    "ramdocs_0268",
+    "ramdocs_0269",
+    "ramdocs_0272",
+    "ramdocs_0288",
+    "ramdocs_0348",
+    "ramdocs_0354",
+    "ramdocs_0496"
+  ],
+  "b3_loses_to_b2": [
+    "ramdocs_0064",
+    "ramdocs_0081",
+    "ramdocs_0086",
+    "ramdocs_0115",
+    "ramdocs_0148",
+    "ramdocs_0176",
+    "ramdocs_0190",
+    "ramdocs_0223",
+    "ramdocs_0225",
+    "ramdocs_0316",
+    "ramdocs_0350",
+    "ramdocs_0351",
+    "ramdocs_0352",
+    "ramdocs_0390",
+    "ramdocs_0443",
+    "ramdocs_0450",
+    "ramdocs_0451",
+    "ramdocs_0458",
+    "ramdocs_0462"
+  ],
+  "qwen_differs_from_b3": [
+    {
+      "example_id": "ramdocs_0003",
+      "qwen_claim": "AFL",
+      "qwen_evidence_score": 4.432897640072042e-06,
+      "b3_claim": "Ryan Davis",
+      "gold_answers": [
+        "AFL"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0005",
+      "qwen_claim": "football",
+      "qwen_evidence_score": 0.00036057934630662203,
+      "b3_claim": "William Carrier (footballer)",
+      "gold_answers": [
+        "Football"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0015",
+      "qwen_claim": "football",
+      "qwen_evidence_score": 0.0003281236276961863,
+      "b3_claim": "Chess",
+      "gold_answers": [
+        "Football"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0025",
+      "qwen_claim": "Republican",
+      "qwen_evidence_score": 0.0002847342111635953,
+      "b3_claim": "Democratic Party",
+      "gold_answers": [
+        "Republican"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0031",
+      "qwen_claim": "Iowa",
+      "qwen_evidence_score": 0.0005195754929445684,
+      "b3_claim": "Interstate 235, Iowa",
+      "gold_answers": [
+        "Iowa"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0051",
+      "qwen_claim": "about 1835",
+      "qwen_evidence_score": 0.00026786152739077806,
+      "b3_claim": "1835",
+      "gold_answers": [
+        "about 1835"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "qwen_claim": "Best Coast",
+      "qwen_evidence_score": 0.00015499057190027088,
+      "b3_claim": "Bethany Cosentino",
+      "gold_answers": [
+        "Best Coast"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0062",
+      "qwen_claim": "ice hockey",
+      "qwen_evidence_score": 0.0012660454958677292,
+      "b3_claim": "Ice hockey",
+      "gold_answers": [
+        "Ice hockey"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0064",
+      "qwen_claim": "Defender",
+      "qwen_evidence_score": 0.0009438429260626435,
+      "b3_claim": "Forward",
+      "gold_answers": [
+        "Defender"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0079",
+      "qwen_claim": "Arizona",
+      "qwen_evidence_score": 0.34185025095939636,
+      "b3_claim": "Fort Buchanan, Arizona",
+      "gold_answers": [
+        "Arizona"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0081",
+      "qwen_claim": "1912",
+      "qwen_evidence_score": 0.0009759677923284471,
+      "b3_claim": "1850",
+      "gold_answers": [
+        "1912"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0086",
+      "qwen_claim": "Cardinal",
+      "qwen_evidence_score": 0.0004290632496122271,
+      "b3_claim": "Pier Paolo Crescenzi",
+      "gold_answers": [
+        "Cardinal"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0097",
+      "qwen_claim": "footballer",
+      "qwen_evidence_score": 0.0015233453596010804,
+      "b3_claim": "Cameron Murray",
+      "gold_answers": [
+        "Football"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0104",
+      "qwen_claim": "3 July 1750",
+      "qwen_evidence_score": 0.0005717862513847649,
+      "b3_claim": "12 December 1750",
+      "gold_answers": [
+        "3 July 1750",
+        "3 September 1717"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0109",
+      "qwen_claim": "Tracy Lawrence",
+      "qwen_evidence_score": 0.00031078816391527653,
+      "b3_claim": "In-Flight Safety",
+      "gold_answers": [
+        "In-Flight Safety",
+        "Tracy Lawrence"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0114",
+      "qwen_claim": "American football",
+      "qwen_evidence_score": 0.24533338844776154,
+      "b3_claim": "Scott Jackson (American football)",
+      "gold_answers": [
+        "American football",
+        "Ice hockey"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0115",
+      "qwen_claim": "gangster thriller",
+      "qwen_evidence_score": 0.00455815251916647,
+      "b3_claim": "The Squeeze (1977 film)",
+      "gold_answers": [
+        "gangster thriller",
+        "comedy film"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0117",
+      "qwen_claim": "1,243",
+      "qwen_evidence_score": 0.3983471691608429,
+      "b3_claim": "1,243 (2000)",
+      "gold_answers": [
+        "1,243",
+        "924"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0134",
+      "qwen_claim": "August 10, 1966",
+      "qwen_evidence_score": 0.0012794845970347524,
+      "b3_claim": "August 10",
+      "gold_answers": [
+        "December 8, 1987",
+        "August 10, 1966"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "qwen_claim": "instructor of physics",
+      "qwen_evidence_score": 0.0005768646951764822,
+      "b3_claim": "John H. Williams",
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0148",
+      "qwen_claim": "Spanish Tropical",
+      "qwen_evidence_score": 0.0006597560131922364,
+      "b3_claim": "1600 AM",
+      "gold_answers": [
+        "Spanish Tropical",
+        "Spanish Top 40/CHR"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0152",
+      "qwen_claim": "Koltsevaya line",
+      "qwen_evidence_score": 0.007381903938949108,
+      "b3_claim": "Belorusskaya (Koltsevaya line)",
+      "gold_answers": [
+        "Koltsevaya line",
+        "Zamoskvoretskaya line"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "qwen_claim": "Badminton player",
+      "qwen_evidence_score": 0.0662619024515152,
+      "b3_claim": "Kim So-yeong",
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0164",
+      "qwen_claim": "operatic mezzo-soprano",
+      "qwen_evidence_score": 0.00017800237401388586,
+      "b3_claim": "Christa Mayer",
+      "gold_answers": [
+        "Operatic mezzo-soprano",
+        "Painter and artist"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0176",
+      "qwen_claim": "Placebo",
+      "qwen_evidence_score": 0.0028144174721091986,
+      "b3_claim": "Brian Molko",
+      "gold_answers": [
+        "Placebo",
+        "Sandra Bernhard"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "qwen_claim": "basketball",
+      "qwen_evidence_score": 0.00013765657786279917,
+      "b3_claim": "Boca Juniors",
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0202",
+      "qwen_claim": "Roxy Music",
+      "qwen_evidence_score": 0.00012896893895231187,
+      "b3_claim": "Show of Hands",
+      "gold_answers": [
+        "Roxy Music",
+        "Show of Hands"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0207",
+      "qwen_claim": "Brad",
+      "qwen_evidence_score": 0.00010558238136582077,
+      "b3_claim": "Quicksand",
+      "gold_answers": [
+        "Brad",
+        "Quicksand"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0223",
+      "qwen_claim": "Generalmajor",
+      "qwen_evidence_score": 0.02494390495121479,
+      "b3_claim": "General Schultz",
+      "gold_answers": [
+        "Generalmajor",
+        "Lieutenant general"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0225",
+      "qwen_claim": "Defensive Midfielder",
+      "qwen_evidence_score": 1.3089949788991362e-05,
+      "b3_claim": "Striker",
+      "gold_answers": [
+        "Defensive Midfielder",
+        "Winger"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "qwen_claim": "American chef",
+      "qwen_evidence_score": 0.0004422149795573205,
+      "b3_claim": "Jon Hill (chef)",
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0232",
+      "qwen_claim": "Republican",
+      "qwen_evidence_score": 0.00017813584418036044,
+      "b3_claim": "Jason Atkinson",
+      "gold_answers": [
+        "Democrat",
+        "Republican"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0233",
+      "qwen_claim": "1859",
+      "qwen_evidence_score": 0.00041374756256118417,
+      "b3_claim": "January 1859",
+      "gold_answers": [
+        "1859",
+        "1861"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "qwen_claim": "Chess Club activities",
+      "qwen_evidence_score": 0.0002484514843672514,
+      "b3_claim": "Oxford University Cycling Club",
+      "gold_answers": [
+        "Chess",
+        "Cycling"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "qwen_claim": "drama",
+      "qwen_evidence_score": 7.580683450214565e-05,
+      "b3_claim": "Comedy Film",
+      "gold_answers": [
+        "Drama",
+        "Documentary film"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0258",
+      "qwen_claim": "22 October 1828",
+      "qwen_evidence_score": 0.16226814687252045,
+      "b3_claim": "Edmund Brockman, born October 22, 1828",
+      "gold_answers": [
+        "22 October 1828",
+        "28 April 1882"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0263",
+      "qwen_claim": "late 1964",
+      "qwen_evidence_score": 0.00016567001875955611,
+      "b3_claim": "1964",
+      "gold_answers": [
+        "late 1964",
+        "early 1920s"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0272",
+      "qwen_claim": "rear admiral",
+      "qwen_evidence_score": 0.02921992354094982,
+      "b3_claim": "Vice Admiral",
+      "gold_answers": [
+        "Rear admiral",
+        "Vice Admiral"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0284",
+      "qwen_claim": "Chester Springs, Pennsylvania",
+      "qwen_evidence_score": 0.00019853946287184954,
+      "b3_claim": "Larkin Covered Bridge, Chester Springs, Pennsylvania",
+      "gold_answers": [
+        "Chester Springs, Pennsylvania",
+        "Northern Tunbridge, Vermont"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0287",
+      "qwen_claim": "purple",
+      "qwen_evidence_score": 0.0001792751718312502,
+      "b3_claim": "Purple to purple-brown",
+      "gold_answers": [
+        "Purple to purple-brown",
+        "Violet colored"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0293",
+      "qwen_claim": "Rock",
+      "qwen_evidence_score": 0.00017023299005813897,
+      "b3_claim": "Film",
+      "gold_answers": [
+        "Rock music",
+        "Comedy-drama caper film"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0294",
+      "qwen_claim": "Judge",
+      "qwen_evidence_score": 0.000770194863434881,
+      "b3_claim": "judge",
+      "gold_answers": [
+        "Judge",
+        "Cricketer"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0299",
+      "qwen_claim": "Canadian politician",
+      "qwen_evidence_score": 0.00020470442541409284,
+      "b3_claim": "Ian Murray (Canadian politician)",
+      "gold_answers": [
+        "Politician",
+        "Divine, Bishop"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0300",
+      "qwen_claim": "11 November 1798",
+      "qwen_evidence_score": 0.9063248038291931,
+      "b3_claim": "Montagu Stopford, born 11 November 1798",
+      "gold_answers": [
+        "11 November 1798",
+        "5 February 1768",
+        "19 December 1811"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0301",
+      "qwen_claim": "cricket",
+      "qwen_evidence_score": 0.0003504666674416512,
+      "b3_claim": "David Hancock (cricketer)",
+      "gold_answers": [
+        "Football",
+        "Cricket",
+        "1997 provincial election"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0316",
+      "qwen_claim": "comedy",
+      "qwen_evidence_score": 0.00014200502482708544,
+      "b3_claim": "1949 film",
+      "gold_answers": [
+        "Comedy film",
+        "Documentary film",
+        "Romantic Comedy"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0320",
+      "qwen_claim": "snooker",
+      "qwen_evidence_score": 0.0003396132087800652,
+      "b3_claim": "Wayne Jones (snooker player)",
+      "gold_answers": [
+        "Darts",
+        "Snooker player",
+        "Football (soccer)"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0322",
+      "qwen_claim": "American football",
+      "qwen_evidence_score": 7.80334958108142e-05,
+      "b3_claim": "Keith Butler (American football)",
+      "gold_answers": [
+        "American football",
+        "Baseball",
+        "Cycling"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0331",
+      "qwen_claim": "24 January 1993",
+      "qwen_evidence_score": 0.026408560574054718,
+      "b3_claim": "Wang Peng was born on January 24, 1993",
+      "gold_answers": [
+        "24 January 1993",
+        "16 November 1997",
+        "1978"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0335",
+      "qwen_claim": "Engineer Construction Battalion",
+      "qwen_evidence_score": 0.0003239015641156584,
+      "b3_claim": "371st Engineer Construction Battalion",
+      "gold_answers": [
+        "Engineer Construction Battalion",
+        "Infantry Regiment",
+        "371st Bombardment Squadron"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0336",
+      "qwen_claim": "Rock",
+      "qwen_evidence_score": 4.0217131754616275e-05,
+      "b3_claim": "Transit of Venus (opera)",
+      "gold_answers": [
+        "Rock album",
+        "Opera",
+        "243-year cycle"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0348",
+      "qwen_claim": "World War II",
+      "qwen_evidence_score": 0.00010880099580390379,
+      "b3_claim": "1982 Lebanon War",
+      "gold_answers": [
+        "Italo-Turkish War",
+        "World War II",
+        "1982 Lebanon War"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0351",
+      "qwen_claim": "1963",
+      "qwen_evidence_score": 0.002072912873700261,
+      "b3_claim": "1985",
+      "gold_answers": [
+        "1963",
+        "1964 to 1982",
+        "2006"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0354",
+      "qwen_claim": "the Beatles",
+      "qwen_evidence_score": 0.00010628526797518134,
+      "b3_claim": "Joe Cocker",
+      "gold_answers": [
+        "The Beatles",
+        "Joe Cocker",
+        "Lu Elliott"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "qwen_claim": "American football",
+      "qwen_evidence_score": 0.05960424616932869,
+      "b3_claim": "Keith Jennings (Basketball)",
+      "gold_answers": [
+        "Football",
+        "Basketball",
+        "Cricket"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "qwen_claim": "conservative",
+      "qwen_evidence_score": 0.0024025668390095234,
+      "b3_claim": "Fascism",
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "qwen_claim": "1,417",
+      "qwen_evidence_score": 0.0019969861023128033,
+      "b3_claim": "1,637",
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0391",
+      "qwen_claim": "Drama",
+      "qwen_evidence_score": 0.00029553513741120696,
+      "b3_claim": "Satirical Drama",
+      "gold_answers": [
+        "Comedy Programme",
+        "Satirical drama",
+        "Autobiography"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "qwen_claim": "1,971",
+      "qwen_evidence_score": 0.0005148351774550974,
+      "b3_claim": "9,117",
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0421",
+      "qwen_claim": "the eagle",
+      "qwen_evidence_score": 0.0002219976158812642,
+      "b3_claim": "Eagle",
+      "gold_answers": [
+        "The eagle",
+        "A Mustang",
+        "Eagles"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0423",
+      "qwen_claim": "January 17, 1778",
+      "qwen_evidence_score": 0.00036854020436294377,
+      "b3_claim": "Donald Macdonell (1862\u20131911)",
+      "gold_answers": [
+        "July 2, 1849",
+        "January 17, 1778",
+        "1862"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0427",
+      "qwen_claim": "1913",
+      "qwen_evidence_score": 6.565083458554e-05,
+      "b3_claim": "2010",
+      "gold_answers": [
+        "2010",
+        "1913",
+        "1986"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0432",
+      "qwen_claim": "action-comedy",
+      "qwen_evidence_score": 0.000184824297321029,
+      "b3_claim": "Science Fiction Novel",
+      "gold_answers": [
+        "Action-comedy film",
+        "Science fiction novel",
+        "Traditional nature documentary"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0439",
+      "qwen_claim": "Bristol, New Hampshire",
+      "qwen_evidence_score": 0.0001378223387291655,
+      "b3_claim": "Central Square Historic District (Bristol, New Hampshire)",
+      "gold_answers": [
+        "Bristol, New Hampshire",
+        "Stoneham, Massachusetts",
+        "Waltham, Massachusetts"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0443",
+      "qwen_claim": "reggae",
+      "qwen_evidence_score": 0.007713266648352146,
+      "b3_claim": "Album",
+      "gold_answers": [
+        "Reggae",
+        "Brawler action-adventure",
+        "Thriller-comedy-romance hybrid"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0444",
+      "qwen_claim": "Labor Party",
+      "qwen_evidence_score": 0.0006699697114527225,
+      "b3_claim": "John Harman was a Labor Party member",
+      "gold_answers": [
+        "Labor Party",
+        "UK Labour Party",
+        "Conservative Party"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0446",
+      "qwen_claim": "Messina",
+      "qwen_evidence_score": 0.0012034282553941011,
+      "b3_claim": "Deodato primarily active in Messina, Sicily",
+      "gold_answers": [
+        "Messina, Sicily",
+        "Lucca and Pisa",
+        "1970s"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0447",
+      "qwen_claim": "7 March 1892",
+      "qwen_evidence_score": 0.0001127970390371047,
+      "b3_claim": "Bert Smith (born 1892)",
+      "gold_answers": [
+        "7 March 1892",
+        "4 January 1896",
+        "May 13, 1926"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0451",
+      "qwen_claim": "John II Orsini",
+      "qwen_evidence_score": 0.0013573664473369718,
+      "b3_claim": "Thomas Preljubovi\u0107",
+      "gold_answers": [
+        "John II Orsini",
+        "John VIII Palaiologos",
+        "Andronikos III Palaiologos"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0462",
+      "qwen_claim": "13 January 1891",
+      "qwen_evidence_score": 0.08302062749862671,
+      "b3_claim": "Frederick Groves, born January 13, 1891",
+      "gold_answers": [
+        "13 January 1891",
+        "6 May 1892",
+        "January 28, 1924"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    },
+    {
+      "example_id": "ramdocs_0466",
+      "qwen_claim": "fencer",
+      "qwen_evidence_score": 0.0021925587207078934,
+      "b3_claim": "Peter Jacobs (fencer)",
+      "gold_answers": [
+        "Fencer",
+        "Landscape architect",
+        "Triathlete"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0470",
+      "qwen_claim": "Fulton, Illinois",
+      "qwen_evidence_score": 7.690527127124369e-05,
+      "b3_claim": "Hudsonville, Michigan",
+      "gold_answers": [
+        "Fulton, Illinois, USA",
+        "Hudsonville, Michigan",
+        "Barrie, Ontario, Canada"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0472",
+      "qwen_claim": "1865",
+      "qwen_evidence_score": 0.000343785563018173,
+      "b3_claim": "1 November 1865",
+      "gold_answers": [
+        "1 November 1865",
+        "1876",
+        "27 April 2010"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0490",
+      "qwen_claim": "25,038",
+      "qwen_evidence_score": 0.00012049745419062674,
+      "b3_claim": "254,137",
+      "gold_answers": [
+        "25,038",
+        "66,495",
+        "254,137"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0491",
+      "qwen_claim": "Brigadier General",
+      "qwen_evidence_score": 0.032908808439970016,
+      "b3_claim": "Brigadier General John A. Seitz",
+      "gold_answers": [
+        "Brigadier General",
+        "Lieutenant General",
+        "Major General"
+      ],
+      "qwen_correct": true,
+      "b3_correct": true
+    },
+    {
+      "example_id": "ramdocs_0497",
+      "qwen_claim": "First Period",
+      "qwen_evidence_score": 0.00026245389017276466,
+      "b3_claim": "1715",
+      "gold_answers": [
+        "First Period",
+        "1860s, Italianate style",
+        "1870s-1880s"
+      ],
+      "qwen_correct": true,
+      "b3_correct": false
+    }
+  ],
+  "qwen_wrong_rescued_by_b3": [
+    "ramdocs_0004",
+    "ramdocs_0067",
+    "ramdocs_0144",
+    "ramdocs_0227",
+    "ramdocs_0229",
+    "ramdocs_0268",
+    "ramdocs_0269",
+    "ramdocs_0324",
+    "ramdocs_0409"
+  ],
+  "evidence_misfire_cases": [
+    {
+      "example_id": "ramdocs_0025",
+      "b3_claim": "Democratic Party",
+      "winning_evidence_score": 0.9173442721366882,
+      "gold_answers": [
+        "Republican"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0094",
+      "b3_claim": "Scottish poet",
+      "winning_evidence_score": 0.6069009304046631,
+      "gold_answers": [
+        "A film"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0116",
+      "b3_claim": "Jack Snow",
+      "winning_evidence_score": 0.9672074913978577,
+      "gold_answers": [
+        "Baseball",
+        "American football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "b3_claim": "Kim So-yeong",
+      "winning_evidence_score": 0.9978881478309631,
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0258",
+      "b3_claim": "Edmund Brockman, born October 22, 1828",
+      "winning_evidence_score": 0.9866516590118408,
+      "gold_answers": [
+        "22 October 1828",
+        "28 April 1882"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "b3_claim": "Keith Jennings (Basketball)",
+      "winning_evidence_score": 0.9935778379440308,
+      "gold_answers": [
+        "Football",
+        "Basketball",
+        "Cricket"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "b3_claim": "Fascism",
+      "winning_evidence_score": 0.6302987337112427,
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "b3_claim": "1,637",
+      "winning_evidence_score": 0.978644073009491,
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0441",
+      "b3_claim": "The Swan Princess",
+      "winning_evidence_score": 0.8962550163269043,
+      "gold_answers": [
+        "Theatrical film",
+        "Direct-to-video sequel",
+        "2-year-old filly"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0443",
+      "b3_claim": "Album",
+      "winning_evidence_score": 0.6233533620834351,
+      "gold_answers": [
+        "Reggae",
+        "Brawler action-adventure",
+        "Thriller-comedy-romance hybrid"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0462",
+      "b3_claim": "Frederick Groves, born January 13, 1891",
+      "winning_evidence_score": 0.9938107132911682,
+      "gold_answers": [
+        "13 January 1891",
+        "6 May 1892",
+        "January 28, 1924"
+      ]
+    }
+  ],
+  "low_evidence_everywhere_sample": [
+    "ramdocs_0001",
+    "ramdocs_0002",
+    "ramdocs_0003",
+    "ramdocs_0004",
+    "ramdocs_0005",
+    "ramdocs_0006",
+    "ramdocs_0007",
+    "ramdocs_0010",
+    "ramdocs_0014",
+    "ramdocs_0015",
+    "ramdocs_0018",
+    "ramdocs_0020",
+    "ramdocs_0024",
+    "ramdocs_0026",
+    "ramdocs_0027",
+    "ramdocs_0030",
+    "ramdocs_0031",
+    "ramdocs_0033",
+    "ramdocs_0034",
+    "ramdocs_0039"
+  ]
+}

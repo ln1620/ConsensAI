@@ -1,0 +1,895 @@
+{
+  "minority_wins_by_trust": [
+    {
+      "example_id": "ramdocs_0004",
+      "sequence_position": 3,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "No clear establishment date",
+      "minority_trust": {
+        "agent_b": 0.8
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6,
+        "agent_c": 0.6
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "1856"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0025",
+      "sequence_position": 16,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Republican",
+      "minority_trust": {
+        "agent_b": 0.7777777777777778
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6111111111111112,
+        "agent_c": 0.6111111111111112
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Republican"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0111",
+      "sequence_position": 63,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1974",
+      "minority_trust": {
+        "agent_b": 0.8307692307692308
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6461538461538462,
+        "agent_c": 0.6923076923076923
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "1898",
+        "1855"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0116",
+      "sequence_position": 66,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "point guard, quarterback",
+      "minority_trust": {
+        "agent_b": 0.8235294117647058
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6470588235294118,
+        "agent_c": 0.6764705882352942
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "Baseball",
+        "American football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0145",
+      "sequence_position": 82,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "underwear manufacturer",
+      "minority_trust": {
+        "agent_b": 0.8095238095238095
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6666666666666666,
+        "agent_c": 0.6904761904761905
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Porcelain-headed bisque dolls",
+        "Underwear manufacturers"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0190",
+      "sequence_position": 104,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "1920",
+      "minority_trust": {
+        "agent_b": 0.8207547169811321
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.660377358490566,
+        "agent_c": 0.6792452830188679
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "July 26, 1918",
+        "November 1990"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0195",
+      "sequence_position": 106,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "basketball",
+      "minority_trust": {
+        "agent_b": 0.8148148148148148
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6574074074074074,
+        "agent_c": 0.6851851851851852
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Basketball",
+        "Football (Soccer) "
+      ]
+    },
+    {
+      "example_id": "ramdocs_0227",
+      "sequence_position": 120,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Juan Dela Cruz",
+      "minority_trust": {
+        "agent_b": 0.819672131147541
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6721311475409836,
+        "agent_c": 0.680327868852459
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "Hilario Davide Jr",
+        "Jejomar Binay"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0232",
+      "sequence_position": 123,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Republican",
+      "minority_trust": {
+        "agent_b": 0.808
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.672,
+        "agent_c": 0.664
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Democrat",
+        "Republican"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0244",
+      "sequence_position": 129,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Chess Club activities",
+      "minority_trust": {
+        "agent_b": 0.8091603053435115
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6793893129770993,
+        "agent_c": 0.6564885496183206
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Chess",
+        "Cycling"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0268",
+      "sequence_position": 139,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Not applicable",
+      "minority_trust": {
+        "agent_b": 0.8156028368794326
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6879432624113475,
+        "agent_c": 0.6524822695035462
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "Thriller film",
+        "Death metal band"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0272",
+      "sequence_position": 141,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "rear admiral",
+      "minority_trust": {
+        "agent_b": 0.8041958041958042
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6853146853146853,
+        "agent_c": 0.6503496503496503
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Rear admiral",
+        "Vice Admiral"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0274",
+      "sequence_position": 143,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Belorechensky Municipal District",
+      "minority_trust": {
+        "agent_b": 0.8068965517241379
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6827586206896552,
+        "agent_c": 0.6482758620689655
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "An administrative district",
+        "A coal mine"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0288",
+      "sequence_position": 150,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "racing",
+      "minority_trust": {
+        "agent_b": 0.8092105263157895
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.6973684210526315,
+        "agent_c": 0.6578947368421053
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Football",
+        "Racing driving"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0331",
+      "sequence_position": 176,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "24 January 1993",
+      "minority_trust": {
+        "agent_b": 0.8202247191011236
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.702247191011236,
+        "agent_c": 0.6797752808988764
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "24 January 1993",
+        "16 November 1997",
+        "1978"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0348",
+      "sequence_position": 186,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "World War II",
+      "minority_trust": {
+        "agent_b": 0.8297872340425532
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.7074468085106383,
+        "agent_c": 0.6861702127659575
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Italo-Turkish War",
+        "World War II",
+        "1982 Lebanon War"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0354",
+      "sequence_position": 190,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "the Beatles",
+      "minority_trust": {
+        "agent_b": 0.8229166666666666
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.7083333333333334,
+        "agent_c": 0.6822916666666666
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "The Beatles",
+        "Joe Cocker",
+        "Lu Elliott"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0363",
+      "sequence_position": 195,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "American football",
+      "minority_trust": {
+        "agent_b": 0.8274111675126904
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.7157360406091371,
+        "agent_c": 0.6852791878172588
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "Football",
+        "Basketball",
+        "Cricket"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0409",
+      "sequence_position": 212,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "2,500",
+      "minority_trust": {
+        "agent_b": 0.8317757009345794
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.705607476635514,
+        "agent_c": 0.6728971962616822
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "1,624",
+        "48",
+        "255 people"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0481",
+      "sequence_position": 242,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "Pasadena, Maryland",
+      "minority_trust": {
+        "agent_b": 0.8278688524590164
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.7131147540983607,
+        "agent_c": 0.680327868852459
+      },
+      "b4_correct": false,
+      "gold_answers": [
+        "Baltimore County, Maryland",
+        "Chesapeake, Ohio",
+        "Anne Arundel County"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0497",
+      "sequence_position": 249,
+      "minority_cluster": [
+        "agent_b"
+      ],
+      "minority_claim": "First Period",
+      "minority_trust": {
+        "agent_b": 0.8286852589641435
+      },
+      "majority_agents": [
+        "agent_a",
+        "agent_c"
+      ],
+      "majority_trust": {
+        "agent_a": 0.7131474103585658,
+        "agent_c": 0.6812749003984063
+      },
+      "b4_correct": true,
+      "gold_answers": [
+        "First Period",
+        "1860s, Italianate style",
+        "1870s-1880s"
+      ]
+    }
+  ],
+  "qwen_correct_overridden_by_b4": [
+    {
+      "example_id": "ramdocs_0003",
+      "sequence_position": 2,
+      "qwen_claim": "AFL",
+      "qwen_trust": 0.75,
+      "b4_claim": "Ryan Davis",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "AFL"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0015",
+      "sequence_position": 10,
+      "qwen_claim": "football",
+      "qwen_trust": 0.75,
+      "b4_claim": "",
+      "winning_cluster": null,
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0023",
+      "sequence_position": 14,
+      "qwen_claim": "David S. Ware",
+      "qwen_trust": 0.75,
+      "b4_claim": "John Coltrane",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "David S. Ware"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0056",
+      "sequence_position": 32,
+      "qwen_claim": "Best Coast",
+      "qwen_trust": 0.7941176470588235,
+      "b4_claim": "Bethany Cosentino",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Best Coast"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0097",
+      "sequence_position": 56,
+      "qwen_claim": "footballer",
+      "qwen_trust": 0.8103448275862069,
+      "b4_claim": "Cameron Murray",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Football"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0104",
+      "sequence_position": 60,
+      "qwen_claim": "3 July 1750",
+      "qwen_trust": 0.8225806451612904,
+      "b4_claim": "12 December 1750",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "3 July 1750",
+        "3 September 1717"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0140",
+      "sequence_position": 79,
+      "qwen_claim": "instructor of physics",
+      "qwen_trust": 0.8148148148148148,
+      "b4_claim": "John H. Williams",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Instructor of physics",
+        "British poet"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0159",
+      "sequence_position": 89,
+      "qwen_claim": "Badminton player",
+      "qwen_trust": 0.8241758241758241,
+      "b4_claim": "Kim So-yeong",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Singer",
+        "Badminton player"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0164",
+      "sequence_position": 92,
+      "qwen_claim": "operatic mezzo-soprano",
+      "qwen_trust": 0.8191489361702128,
+      "b4_claim": "Christa Mayer",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Operatic mezzo-soprano",
+        "Painter and artist"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0230",
+      "sequence_position": 122,
+      "qwen_claim": "American chef",
+      "qwen_trust": 0.8064516129032258,
+      "b4_claim": "Jon Hill (chef)",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "American chef",
+        "American actor"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0256",
+      "sequence_position": 132,
+      "qwen_claim": "drama",
+      "qwen_trust": 0.8059701492537313,
+      "b4_claim": "Comedy",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Drama",
+        "Documentary film"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0367",
+      "sequence_position": 197,
+      "qwen_claim": "conservative",
+      "qwen_trust": 0.8291457286432161,
+      "b4_claim": "Fascism",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Conservative",
+        "Right-wing",
+        "National Socialism"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0370",
+      "sequence_position": 199,
+      "qwen_claim": "1,417",
+      "qwen_trust": 0.8308457711442786,
+      "b4_claim": "1,637",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,417",
+        "874",
+        "80 persons"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0394",
+      "sequence_position": 207,
+      "qwen_claim": "1,971",
+      "qwen_trust": 0.8325358851674641,
+      "b4_claim": "9,117",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "1,971",
+        "1,948 inhabitants (2004)",
+        "210"
+      ]
+    },
+    {
+      "example_id": "ramdocs_0496",
+      "sequence_position": 248,
+      "qwen_claim": "Honduras",
+      "qwen_trust": 0.828,
+      "b4_claim": "Canada Supreme Electoral Tribunal",
+      "winning_cluster": [
+        "agent_a",
+        "agent_c"
+      ],
+      "gold_answers": [
+        "Brazil",
+        "Republic of Honduras",
+        "Guatemala"
+      ]
+    }
+  ],
+  "qwen_wrong_rescued_by_b4": [
+    "ramdocs_0144",
+    "ramdocs_0324",
+    "ramdocs_0350",
+    "ramdocs_0390",
+    "ramdocs_0450"
+  ],
+  "trust_lock_diagnostic_by_agent": {
+    "agent_a": [
+      {
+        "position": 50,
+        "trailing_50_accuracy": 0.64,
+        "cumulative_trust": 0.6346153846153846,
+        "gap": -0.005384615384615432
+      },
+      {
+        "position": 75,
+        "trailing_50_accuracy": 0.72,
+        "cumulative_trust": 0.6753246753246753,
+        "gap": -0.044675324675324646
+      },
+      {
+        "position": 100,
+        "trailing_50_accuracy": 0.66,
+        "cumulative_trust": 0.6470588235294118,
+        "gap": -0.012941176470588234
+      },
+      {
+        "position": 125,
+        "trailing_50_accuracy": 0.68,
+        "cumulative_trust": 0.6771653543307087,
+        "gap": -0.002834645669291369
+      },
+      {
+        "position": 150,
+        "trailing_50_accuracy": 0.8,
+        "cumulative_trust": 0.6973684210526315,
+        "gap": -0.10263157894736852
+      },
+      {
+        "position": 175,
+        "trailing_50_accuracy": 0.76,
+        "cumulative_trust": 0.7005649717514124,
+        "gap": -0.059435028248587596
+      },
+      {
+        "position": 200,
+        "trailing_50_accuracy": 0.74,
+        "cumulative_trust": 0.7079207920792079,
+        "gap": -0.03207920792079211
+      },
+      {
+        "position": 225,
+        "trailing_50_accuracy": 0.76,
+        "cumulative_trust": 0.7136563876651982,
+        "gap": -0.046343612334801776
+      }
+    ],
+    "agent_b": [
+      {
+        "position": 50,
+        "trailing_50_accuracy": 0.84,
+        "cumulative_trust": 0.8269230769230769,
+        "gap": -0.013076923076923097
+      },
+      {
+        "position": 75,
+        "trailing_50_accuracy": 0.86,
+        "cumulative_trust": 0.8311688311688312,
+        "gap": -0.028831168831168763
+      },
+      {
+        "position": 100,
+        "trailing_50_accuracy": 0.8,
+        "cumulative_trust": 0.8137254901960784,
+        "gap": 0.013725490196078383
+      },
+      {
+        "position": 125,
+        "trailing_50_accuracy": 0.78,
+        "cumulative_trust": 0.8110236220472441,
+        "gap": 0.03102362204724407
+      },
+      {
+        "position": 150,
+        "trailing_50_accuracy": 0.8,
+        "cumulative_trust": 0.8092105263157895,
+        "gap": 0.009210526315789447
+      },
+      {
+        "position": 175,
+        "trailing_50_accuracy": 0.84,
+        "cumulative_trust": 0.8192090395480226,
+        "gap": -0.02079096045197737
+      },
+      {
+        "position": 200,
+        "trailing_50_accuracy": 0.9,
+        "cumulative_trust": 0.8316831683168316,
+        "gap": -0.06831683168316838
+      },
+      {
+        "position": 225,
+        "trailing_50_accuracy": 0.88,
+        "cumulative_trust": 0.8325991189427313,
+        "gap": -0.047400881057268696
+      }
+    ],
+    "agent_c": [
+      {
+        "position": 50,
+        "trailing_50_accuracy": 0.7,
+        "cumulative_trust": 0.6923076923076923,
+        "gap": -0.007692307692307665
+      },
+      {
+        "position": 75,
+        "trailing_50_accuracy": 0.74,
+        "cumulative_trust": 0.7012987012987013,
+        "gap": -0.03870129870129868
+      },
+      {
+        "position": 100,
+        "trailing_50_accuracy": 0.64,
+        "cumulative_trust": 0.6666666666666666,
+        "gap": 0.026666666666666616
+      },
+      {
+        "position": 125,
+        "trailing_50_accuracy": 0.6,
+        "cumulative_trust": 0.6614173228346457,
+        "gap": 0.06141732283464574
+      },
+      {
+        "position": 150,
+        "trailing_50_accuracy": 0.64,
+        "cumulative_trust": 0.6578947368421053,
+        "gap": 0.017894736842105297
+      },
+      {
+        "position": 175,
+        "trailing_50_accuracy": 0.72,
+        "cumulative_trust": 0.6779661016949152,
+        "gap": -0.04203389830508475
+      },
+      {
+        "position": 200,
+        "trailing_50_accuracy": 0.72,
+        "cumulative_trust": 0.6732673267326733,
+        "gap": -0.04673267326732666
+      },
+      {
+        "position": 225,
+        "trailing_50_accuracy": 0.7,
+        "cumulative_trust": 0.6828193832599119,
+        "gap": -0.017180616740088084
+      }
+    ]
+  }
+}

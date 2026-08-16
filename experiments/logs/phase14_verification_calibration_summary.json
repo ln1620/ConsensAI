@@ -1,0 +1,179 @@
+{
+  "n_challenge_events": 127,
+  "calibration_feasibility": {
+    "n_calibration_ids_in_split": 100,
+    "n_phase11_challenge_events": 127,
+    "n_phase11_events_from_calibration_split": 0,
+    "legitimate_independent_calibration_set_exists": false,
+    "reason": "Phase 4/5/10/11 were only ever run on the 250 frozen test_ids -- the 100 calibration_ids never had agents, clustering, challenges, or retrieval computed for them at all (confirmed: 0 overlap between Phase 11's challenge-event example_ids and calibration_ids). No equivalent 'calibration challenge events' exist to construct a genuinely independent held-out set. All threshold/rule analysis below is therefore EXPLORATORY -- computed and evaluated on the same 127 events -- not a validated, independently-confirmed calibration."
+  },
+  "threshold_sweep_pooled_percentiles_used": {
+    "p90": 0.1002,
+    "p93": 0.3489,
+    "p95": 0.6476,
+    "p97": 0.8632,
+    "p99": 0.9418
+  },
+  "rule_summaries": {
+    "threshold_p90": {
+      "n_verified_challenger": 10,
+      "n_verified_leader": 8,
+      "n_unresolved": 109,
+      "coverage": 0.14173228346456693,
+      "unresolved_rate": 0.8582677165354331,
+      "challenger_precision": {
+        "n": 10,
+        "n_correct": 2,
+        "precision": 0.2
+      },
+      "leader_precision": {
+        "n": 8,
+        "n_correct": 7,
+        "precision": 0.875
+      },
+      "n_false_positives_challenger": 8,
+      "n_false_positives_leader": 1
+    },
+    "threshold_p93": {
+      "n_verified_challenger": 10,
+      "n_verified_leader": 8,
+      "n_unresolved": 109,
+      "coverage": 0.14173228346456693,
+      "unresolved_rate": 0.8582677165354331,
+      "challenger_precision": {
+        "n": 10,
+        "n_correct": 2,
+        "precision": 0.2
+      },
+      "leader_precision": {
+        "n": 8,
+        "n_correct": 7,
+        "precision": 0.875
+      },
+      "n_false_positives_challenger": 8,
+      "n_false_positives_leader": 1
+    },
+    "threshold_p95_current": {
+      "n_verified_challenger": 7,
+      "n_verified_leader": 7,
+      "n_unresolved": 113,
+      "coverage": 0.11023622047244094,
+      "unresolved_rate": 0.889763779527559,
+      "challenger_precision": {
+        "n": 7,
+        "n_correct": 2,
+        "precision": 0.2857142857142857
+      },
+      "leader_precision": {
+        "n": 7,
+        "n_correct": 5,
+        "precision": 0.7142857142857143
+      },
+      "n_false_positives_challenger": 5,
+      "n_false_positives_leader": 2
+    },
+    "threshold_p97": {
+      "n_verified_challenger": 7,
+      "n_verified_leader": 3,
+      "n_unresolved": 117,
+      "coverage": 0.07874015748031496,
+      "unresolved_rate": 0.9212598425196851,
+      "challenger_precision": {
+        "n": 7,
+        "n_correct": 1,
+        "precision": 0.14285714285714285
+      },
+      "leader_precision": {
+        "n": 3,
+        "n_correct": 3,
+        "precision": 1.0
+      },
+      "n_false_positives_challenger": 6,
+      "n_false_positives_leader": 0
+    },
+    "threshold_p99": {
+      "n_verified_challenger": 6,
+      "n_verified_leader": 2,
+      "n_unresolved": 119,
+      "coverage": 0.06299212598425197,
+      "unresolved_rate": 0.937007874015748,
+      "challenger_precision": {
+        "n": 6,
+        "n_correct": 2,
+        "precision": 0.3333333333333333
+      },
+      "leader_precision": {
+        "n": 2,
+        "n_correct": 2,
+        "precision": 1.0
+      },
+      "n_false_positives_challenger": 4,
+      "n_false_positives_leader": 0
+    },
+    "min_2_docs": {
+      "n_verified_challenger": 2,
+      "n_verified_leader": 0,
+      "n_unresolved": 125,
+      "coverage": 0.015748031496062992,
+      "unresolved_rate": 0.984251968503937,
+      "challenger_precision": {
+        "n": 2,
+        "n_correct": 1,
+        "precision": 0.5
+      },
+      "leader_precision": {
+        "n": 0,
+        "n_correct": 0,
+        "precision": null
+      },
+      "n_false_positives_challenger": 1,
+      "n_false_positives_leader": 0
+    },
+    "no_counter_evidence": {
+      "n_verified_challenger": 7,
+      "n_verified_leader": 5,
+      "n_unresolved": 115,
+      "coverage": 0.09448818897637795,
+      "unresolved_rate": 0.905511811023622,
+      "challenger_precision": {
+        "n": 7,
+        "n_correct": 3,
+        "precision": 0.42857142857142855
+      },
+      "leader_precision": {
+        "n": 5,
+        "n_correct": 3,
+        "precision": 0.6
+      },
+      "n_false_positives_challenger": 4,
+      "n_false_positives_leader": 2
+    },
+    "margin_0.3": {
+      "n_verified_challenger": 7,
+      "n_verified_leader": 7,
+      "n_unresolved": 113,
+      "coverage": 0.11023622047244094,
+      "unresolved_rate": 0.889763779527559,
+      "challenger_precision": {
+        "n": 7,
+        "n_correct": 2,
+        "precision": 0.2857142857142857
+      },
+      "leader_precision": {
+        "n": 7,
+        "n_correct": 5,
+        "precision": 0.7142857142857143
+      },
+      "n_false_positives_challenger": 5,
+      "n_false_positives_leader": 2
+    }
+  },
+  "challenger_leader_asymmetry": {
+    "challenger_precision": 0.2857142857142857,
+    "leader_precision": 0.7142857142857143,
+    "challenger_n_docs_mean": 3.857142857142857,
+    "leader_n_docs_mean": 3.142857142857143,
+    "note": "Both verdict types are triggered by a SINGLE supporting document in nearly all cases (see min_2_docs coverage collapsing to near-zero below) -- the asymmetry in precision is not explained by challenger events having systematically less corroborating evidence than leader events; both rely on single-document maxima about equally often."
+  },
+  "note_on_labeling": "Every precision/coverage number above is an EXPLORATORY, same-127-events diagnostic, NOT a validated calibration result -- see calibration_feasibility. No threshold or rule was selected based on these numbers; all rules were fixed before gold was consulted."
+}

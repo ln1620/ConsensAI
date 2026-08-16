@@ -1,0 +1,32 @@
+{
+  "example_id": "ramdocs_0001",
+  "note": "Structural smoke test only (n=1) -- NOT a metrics-producing run.",
+  "live_claims": {
+    "agent_a": "American football",
+    "agent_b": "American football",
+    "agent_c": "Bobby Carpenter - American football"
+  },
+  "frozen_phase4_claims": {
+    "agent_a": "American football",
+    "agent_b": "American football",
+    "agent_c": "Bobby Carpenter - American football"
+  },
+  "claim_matches_frozen": {
+    "agent_a": true,
+    "agent_b": true,
+    "agent_c": true
+  },
+  "all_claims_reproduced_exactly": true,
+  "clusters": [
+    [
+      "agent_a",
+      "agent_b",
+      "agent_c"
+    ]
+  ],
+  "decision_type": "unanimous",
+  "b4_claim": "American football",
+  "pipeline_executed_successfully": true,
+  "n_new_model_calls": 3,
+  "n_new_nli_calls": 3
+}

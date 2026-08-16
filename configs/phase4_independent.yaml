@@ -1,0 +1,37 @@
+# Phase 4 — three independent agents, same pooled-document prompt, same
+# questions. Validates structured output + logging across model families
+# and measures whether they produce complementary errors, BEFORE any
+# debate/trust/stopping mechanism exists. Same agent trio + ids as
+# configs/core.yaml on purpose, so this data feeds directly into the core
+# experiment later without re-running anything.
+
+experiment_name: phase4_independent
+seed: 42
+method: independent
+
+agents:
+  - id: agent_a
+    provider: ollama
+    model: llama3.2:3b
+  - id: agent_b
+    provider: ollama
+    model: qwen2.5:7b
+  - id: agent_c
+    provider: ollama
+    model: gemma3:4b
+
+dataset:
+  name: ramdocs
+  path: data/ramdocs/RAMDocs_test.jsonl
+  calibration_fraction: 0.2
+  test_subset_size: 250
+  split_path: data/ramdocs/splits_seed42.json
+  stratify_by: [ambiguity_level, misinfo_level]
+
+logging:
+  log_dir: experiments/logs
+
+cloud:
+  enabled: false
+  budget_limit_usd: 40.0
+  confirm_above_fraction_of_remaining: 0.10

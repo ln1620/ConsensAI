@@ -1,0 +1,89 @@
+{
+  "methodology_version": "phase18_v1",
+  "n": 92,
+  "n_target": 150,
+  "n_deviation_reason": "only 92/500 RAMDocs examples have never appeared in any Phase 1-17 log; test_ids (250) and Phase 16 unused_ids (150) are 100% used, calibration_ids (100) has 8/100 used in the Phase 3/4 smoke test -- 92 remain, approved by the user before this script ran.",
+  "b1_accuracy": 0.7608695652173914,
+  "b1_accuracy_wilson_95ci": [
+    0.6643766513146702,
+    0.8364497121851046
+  ],
+  "b4_accuracy": 0.7608695652173914,
+  "b4_accuracy_wilson_95ci": [
+    0.6643766513146702,
+    0.8364497121851046
+  ],
+  "b4_minus_b1": 0.0,
+  "individual_accuracy": {
+    "agent_a": 0.717391304347826,
+    "agent_b": 0.7934782608695652,
+    "agent_c": 0.7282608695652174
+  },
+  "mean_gold_coverage": 0.3858695652173913,
+  "no_decision_rate": 0.010869565217391304,
+  "confusion_matrix": {
+    "b1_correct_b4_correct": 68,
+    "b1_correct_b4_wrong": 2,
+    "b1_wrong_b4_correct": 2,
+    "b1_wrong_b4_wrong": 20
+  },
+  "n_b4_rescues": 2,
+  "n_b4_regressions": 2,
+  "n_b1_b4_decision_disagreements": 18,
+  "exact_mcnemar_two_sided_p_value": 1.0,
+  "trust_summary": {
+    "agent_a": {
+      "initial_trust": 0.5,
+      "final_trust": 0.7127659574468085,
+      "min_trust": 0.2,
+      "max_trust": 0.7727272727272727,
+      "empirical_accuracy": 0.717391304347826,
+      "final_trust_minus_empirical_accuracy": -0.0046253469010175685
+    },
+    "agent_b": {
+      "initial_trust": 0.5,
+      "final_trust": 0.7872340425531915,
+      "min_trust": 0.4,
+      "max_trust": 0.8048780487804879,
+      "empirical_accuracy": 0.7934782608695652,
+      "final_trust_minus_empirical_accuracy": -0.006244218316373673
+    },
+    "agent_c": {
+      "initial_trust": 0.5,
+      "final_trust": 0.723404255319149,
+      "min_trust": 0.6,
+      "max_trust": 0.8125,
+      "empirical_accuracy": 0.7282608695652174,
+      "final_trust_minus_empirical_accuracy": -0.004856614246068425
+    }
+  },
+  "trust_final_order": [
+    "agent_b",
+    "agent_c",
+    "agent_a"
+  ],
+  "empirical_accuracy_order": [
+    "agent_b",
+    "agent_c",
+    "agent_a"
+  ],
+  "trust_order_matches_empirical_order": true,
+  "n_qwen_correct_overridden": 7,
+  "n_qwen_wrong_rescued": 4,
+  "comparison_to_phase16_holdout": {
+    "phase16_n": 150,
+    "phase16_b1_accuracy": 0.7333333333333333,
+    "phase16_b4_accuracy": 0.7733333333333333,
+    "phase16_delta": 0.04000000000000036,
+    "phase16_rescues": 6,
+    "phase16_regressions": 0,
+    "phase16_mcnemar_p": 0.03125
+  },
+  "comparison_to_development_test_set": {
+    "dev_n": 250,
+    "dev_b1_accuracy": 0.744,
+    "dev_b4_accuracy": 0.792,
+    "dev_delta": 0.048
+  },
+  "note_on_significance": "n=92, discordant pairs=4 -- small-sample exact McNemar test; do not over-interpret a single holdout run of this size as strong significance."
+}

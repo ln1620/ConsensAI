@@ -1,0 +1,116 @@
+{
+  "n": 250,
+  "run_B_accuracy": 0.776,
+  "run_C_accuracy_ablation_control": 0.792,
+  "run_C_matches_b4_exactly_count": 250,
+  "run_C_equals_b4_by_construction": true,
+  "mean_gold_coverage_run_B": 0.4326666666666652,
+  "round_distribution_run_B": {
+    "1": 243,
+    "2": 6,
+    "3": 1
+  },
+  "stopping_reason_counts_run_B": {
+    "no_actionable_challenge": 140,
+    "round_did_not_change_decision": 110
+  },
+  "individual_accuracy": {
+    "agent_a": 0.712,
+    "agent_b": 0.832,
+    "agent_c": 0.68
+  },
+  "b1_accuracy": 0.744,
+  "b2_accuracy": 0.752,
+  "b3_accuracy": 0.732,
+  "b4_accuracy": 0.792,
+  "run_B_minus_agent_a_llama": 0.06400000000000006,
+  "run_B_minus_agent_b_qwen": -0.05599999999999994,
+  "run_B_minus_agent_c_gemma": 0.09599999999999997,
+  "run_B_minus_b1": 0.03200000000000003,
+  "run_B_minus_b2": 0.02400000000000002,
+  "run_B_minus_b3": 0.04400000000000004,
+  "run_B_minus_b4": -0.016000000000000014,
+  "n_decisions_changed_from_b4": 7,
+  "b4_correct_run_B_correct": 194,
+  "b4_correct_run_B_wrong": 4,
+  "b4_wrong_run_B_correct": 0,
+  "b4_wrong_run_B_wrong": 52,
+  "total_challenge_events_all_rounds": 141,
+  "challenges_by_agent": {
+    "agent_b": 34,
+    "agent_a": 58,
+    "agent_c": 49
+  },
+  "verdict_counts": {
+    "UNRESOLVED": 113,
+    "VERIFIED_LEADER": 20,
+    "VERIFIED_CHALLENGER": 8
+  },
+  "n_frozen_source_events": 126,
+  "n_phase13_derived_source_events": 15,
+  "precision_when_verified_challenger": 0.25,
+  "precision_when_verified_leader": 0.45,
+  "trust_evolution": {
+    "agent_a": {
+      "initial_trust": 0.5,
+      "final_trust": 0.667741935483871,
+      "min_trust": 0.42857142857142855,
+      "max_trust": 0.75
+    },
+    "agent_b": {
+      "initial_trust": 0.5,
+      "final_trust": 0.8111888111888111,
+      "min_trust": 0.6666666666666666,
+      "max_trust": 0.8433734939759037
+    },
+    "agent_c": {
+      "initial_trust": 0.5,
+      "final_trust": 0.6179401993355482,
+      "min_trust": 0.5416666666666666,
+      "max_trust": 0.7777777777777778
+    }
+  },
+  "max_trust_divergence_from_b4_trust_before": 0.0768939393939394,
+  "n_qwen_correct_overridden": 19,
+  "n_qwen_wrong_rescued": 5,
+  "n_qwen_rescued_specifically_via_verification": 0,
+  "n_qwen_wrongly_overridden_specifically_via_verification": 4,
+  "tracked_examples": {
+    "ramdocs_0294": {
+      "run_B_final_claim": "Andrew McFarlane",
+      "run_B_correct": false,
+      "run_B_n_rounds": 2,
+      "run_B_same_round_effect_any_round": true,
+      "run_C_final_claim": "Judge",
+      "run_C_correct": true,
+      "b4_claim": "Judge",
+      "b4_correct": true
+    },
+    "ramdocs_0476": {
+      "run_B_final_claim": "1872",
+      "run_B_correct": true,
+      "run_B_n_rounds": 1,
+      "run_B_same_round_effect_any_round": false,
+      "run_C_final_claim": "1872",
+      "run_C_correct": true,
+      "b4_claim": "1872",
+      "b4_correct": true
+    },
+    "ramdocs_0232": {
+      "run_B_final_claim": "Republican",
+      "run_B_correct": true,
+      "run_B_n_rounds": 1,
+      "run_B_same_round_effect_any_round": false,
+      "run_C_final_claim": "Republican",
+      "run_C_correct": true,
+      "b4_claim": "Republican",
+      "b4_correct": true
+    }
+  },
+  "wall_time_s_run_B": 5.513264894485474,
+  "wall_time_s_run_C": 0.04302501678466797,
+  "n_new_nli_calls_run_B": 110,
+  "n_new_nli_calls_run_C": 0,
+  "n_new_model_calls": 0,
+  "n_new_cost_usd": 0.0
+}

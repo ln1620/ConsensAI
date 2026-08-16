@@ -1,0 +1,32 @@
+{
+  "n_challenge_events": 127,
+  "hit_rate": 0.9133858267716536,
+  "n_empty_retrieval": 11,
+  "mean_docs_scored_per_challenge": 3.1653543307086616,
+  "max_docs_scored_for_a_challenge": 10,
+  "mean_entailment_vs_challenger": 0.06690903436801185,
+  "max_entailment_vs_challenger": 0.9755066633224487,
+  "mean_contradiction_vs_challenger": 0.4030511106432537,
+  "max_contradiction_vs_challenger": 0.9999226331710815,
+  "mean_entailment_vs_leader": 0.059573029295578055,
+  "max_entailment_vs_leader": 0.9888777136802673,
+  "mean_contradiction_vs_leader": 0.4209340953761175,
+  "max_contradiction_vs_leader": 0.9999243021011353,
+  "n_strongest_evidence_favors_challenger": 16,
+  "n_strongest_evidence_favors_leader": 12,
+  "n_strongest_evidence_favors_neither_or_no_evidence": 99,
+  "n_documents_filtered_already_cited": 338,
+  "n_new_nli_calls": 804,
+  "wall_time_s": 45.42386293411255,
+  "n_new_model_calls": 0,
+  "n_new_cost_usd": 0.0,
+  "diagnostic": {
+    "n_comparable": 116,
+    "mean_delta": 0.07220776804110207,
+    "median_delta": 0.0021834467734151985,
+    "n_delta_positive_gt_0.05": 33,
+    "n_delta_negligible_within_0.05": 60,
+    "n_delta_negative_lt_neg0.05": 23,
+    "note": "0.05 buckets are a REPORTING convenience only, not a decision threshold -- no decision or baseline uses this diagnostic."
+  }
+}

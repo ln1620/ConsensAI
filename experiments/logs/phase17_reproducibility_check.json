@@ -1,0 +1,7 @@
+{
+  "n": 250,
+  "records_byte_identical_across_two_runs": true,
+  "trust_store_final_state_identical_across_two_runs": true,
+  "per_field_mismatch_counts": {},
+  "reproducible": true
+}

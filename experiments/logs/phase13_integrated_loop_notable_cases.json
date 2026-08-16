@@ -1,0 +1,78 @@
+{
+  "tracked_examples": {
+    "ramdocs_0294": {
+      "run_B_final_claim": "Andrew McFarlane",
+      "run_B_correct": false,
+      "run_B_n_rounds": 2,
+      "run_B_same_round_effect_any_round": true,
+      "run_C_final_claim": "Judge",
+      "run_C_correct": true,
+      "b4_claim": "Judge",
+      "b4_correct": true
+    },
+    "ramdocs_0476": {
+      "run_B_final_claim": "1872",
+      "run_B_correct": true,
+      "run_B_n_rounds": 1,
+      "run_B_same_round_effect_any_round": false,
+      "run_C_final_claim": "1872",
+      "run_C_correct": true,
+      "b4_claim": "1872",
+      "b4_correct": true
+    },
+    "ramdocs_0232": {
+      "run_B_final_claim": "Republican",
+      "run_B_correct": true,
+      "run_B_n_rounds": 1,
+      "run_B_same_round_effect_any_round": false,
+      "run_C_final_claim": "Republican",
+      "run_C_correct": true,
+      "b4_claim": "Republican",
+      "b4_correct": true
+    }
+  },
+  "qwen_correct_overridden": [
+    "ramdocs_0003",
+    "ramdocs_0015",
+    "ramdocs_0023",
+    "ramdocs_0056",
+    "ramdocs_0097",
+    "ramdocs_0104",
+    "ramdocs_0115",
+    "ramdocs_0140",
+    "ramdocs_0159",
+    "ramdocs_0164",
+    "ramdocs_0230",
+    "ramdocs_0256",
+    "ramdocs_0265",
+    "ramdocs_0288",
+    "ramdocs_0294",
+    "ramdocs_0367",
+    "ramdocs_0370",
+    "ramdocs_0394",
+    "ramdocs_0496"
+  ],
+  "qwen_wrong_rescued": [
+    "ramdocs_0144",
+    "ramdocs_0324",
+    "ramdocs_0350",
+    "ramdocs_0390",
+    "ramdocs_0450"
+  ],
+  "qwen_rescued_via_verification": [],
+  "qwen_wrongly_overridden_via_verification": [
+    "ramdocs_0115",
+    "ramdocs_0265",
+    "ramdocs_0288",
+    "ramdocs_0294"
+  ],
+  "examples_using_2plus_rounds": [
+    "ramdocs_0115",
+    "ramdocs_0221",
+    "ramdocs_0265",
+    "ramdocs_0288",
+    "ramdocs_0294",
+    "ramdocs_0297",
+    "ramdocs_0481"
+  ]
+}
